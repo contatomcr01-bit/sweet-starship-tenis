@@ -1,4 +1,4 @@
-﻿*,:before,:after {
+*,:before,:after {
     --tw-border-spacing-x: 0;
     --tw-border-spacing-y: 0;
     --tw-translate-x: 0;
@@ -3083,7 +3083,7 @@ body {
 }
 
 .border-rose-500\/20 {
-    border-color: #f43f5e33
+    border-color: #ff8a0033
 }
 
 .border-rose-600 {
@@ -3976,7 +3976,7 @@ body {
 }
 
 .bg-rose-500\/15 {
-    background-color: #f43f5e26
+    background-color: #ff8a0026
 }
 
 .bg-rose-600 {
@@ -4391,7 +4391,7 @@ body {
 }
 
 .from-rose-500 {
-    --tw-gradient-from: #f43f5e var(--tw-gradient-from-position);
+    --tw-gradient-from: #ff8a00 var(--tw-gradient-from-position);
     --tw-gradient-to: rgb(255 106 0 / 0) var(--tw-gradient-to-position);
     --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
 }
@@ -4489,7 +4489,7 @@ body {
 
 .via-rose-500 {
     --tw-gradient-to: rgb(255 106 0 / 0) var(--tw-gradient-to-position);
-    --tw-gradient-stops: var(--tw-gradient-from), #f43f5e var(--tw-gradient-via-position), var(--tw-gradient-to)
+    --tw-gradient-stops: var(--tw-gradient-from), #ff8a00 var(--tw-gradient-via-position), var(--tw-gradient-to)
 }
 
 .via-rose-500\/10 {
@@ -4636,7 +4636,7 @@ body {
 }
 
 .to-rose-500 {
-    --tw-gradient-to: #f43f5e var(--tw-gradient-to-position)
+    --tw-gradient-to: #ff8a00 var(--tw-gradient-to-position)
 }
 
 .to-rose-500\/\[0\.02\] {
