@@ -1,4 +1,4 @@
-const __vite__mapDeps = (i, m=__vite__mapDeps, d=(m.f || (m.f = ["assets/LoadingScooter-CHeN5N_U.js", "assets/LoadingPage-DJ0AGv4b.js", "assets/Rastreio-BpRU5FcL.js", "assets/clock-3-C2V-aMYO.js", "assets/Rastreio2-BTnaHJuA.js", "assets/Home-D1Wdei_P.js", "assets/tag-qilyp87r.js", "assets/PrePS5-BzmOkf4H.js", "assets/proxy-B8356WgP.js", "assets/scissors-CrlMdIds.js", "assets/flame-CZN8oJY4.js", "assets/Loading-kV6d5ZZN.js", "assets/LoadingMesa-Nl7CgkQn.js", "assets/LoadingBoombox-BvQEe4ey.js", "assets/PreTorre-VD2frOwo.js", "assets/LoadingTorre-CovmfymU.js", "assets/PreMesa-D321EoFT.js", "assets/PreCaixaDeSom-CBUzRK2c.js", "assets/ProductMesa-Bezo-hQp.js", "assets/PreBolaBanho-CMgogqBI.js", "assets/LoadingBolaBanho-BwdUJv3O.js", "assets/Dashboard-mWfXNKWF.js", "assets/button-ClqMqlK-.js", "assets/Combination-Cb6OhFZr.js", "assets/dollar-sign-Drav4DyG.js", "assets/target-C-hMryBz.js", "assets/trending-up-DKYpFwug.js", "assets/activity-DA9IKEEU.js", "assets/CouponStore-JJ_LQwfO.js", "assets/CouponProduct-CxMarm6Y.js", "assets/MvpAuth-j67RGa2d.js", "assets/input-DrAN4Zv6.js", "assets/MvpPixels-yV_eEats.js", "assets/card-SpBxavlA.js", "assets/select-CIGV4sS0.js", "assets/badge-C9ySWN2j.js", "assets/MvpDashboard-bKtxXHOf.js", "assets/MvpSnippet-BhejXm4S.js", "assets/MvpAdmin-CIsiSiE9.js", "assets/SmartLanding-D13tufTJ.js"]))) => i.map(i => d[i]);
+﻿const __vite__mapDeps = (i, m=__vite__mapDeps, d=(m.f || (m.f = ["assets/LoadingScooter-CHeN5N_U.js", "assets/LoadingPage-DJ0AGv4b.js", "assets/Rastreio-BpRU5FcL.js", "assets/clock-3-C2V-aMYO.js", "assets/Rastreio2-BTnaHJuA.js", "assets/Home-D1Wdei_P.js", "assets/tag-qilyp87r.js", "assets/PrePS5-BzmOkf4H.js", "assets/proxy-B8356WgP.js", "assets/scissors-CrlMdIds.js", "assets/flame-CZN8oJY4.js", "assets/Loading-kV6d5ZZN.js", "assets/LoadingMesa-Nl7CgkQn.js", "assets/LoadingBoombox-BvQEe4ey.js", "assets/PreTorre-VD2frOwo.js", "assets/LoadingTorre-CovmfymU.js", "assets/PreMesa-D321EoFT.js", "assets/PreCaixaDeSom-CBUzRK2c.js", "assets/ProductMesa-Bezo-hQp.js", "assets/PreBolaBanho-CMgogqBI.js", "assets/LoadingBolaBanho-BwdUJv3O.js", "assets/Dashboard-mWfXNKWF.js", "assets/button-ClqMqlK-.js", "assets/Combination-Cb6OhFZr.js", "assets/dollar-sign-Drav4DyG.js", "assets/target-C-hMryBz.js", "assets/trending-up-DKYpFwug.js", "assets/activity-DA9IKEEU.js", "assets/CouponStore-JJ_LQwfO.js", "assets/CouponProduct-CxMarm6Y.js", "assets/MvpAuth-j67RGa2d.js", "assets/input-DrAN4Zv6.js", "assets/MvpPixels-yV_eEats.js", "assets/card-SpBxavlA.js", "assets/select-CIGV4sS0.js", "assets/badge-C9ySWN2j.js", "assets/MvpDashboard-bKtxXHOf.js", "assets/MvpSnippet-BhejXm4S.js", "assets/MvpAdmin-CIsiSiE9.js", "assets/SmartLanding-D13tufTJ.js"]))) => i.map(i => d[i]);
 var bp = e => {
     throw TypeError(e)
 }
@@ -28274,7 +28274,7 @@ function F9() {
     const r = t.match(/^v(\d+)\./);
     return r ? parseInt(r[1], 10) <= 18 : !1
 }
-F9() && console.warn("⚠️  Node.js 18 and below are deprecated and will no longer be supported in future versions of @supabase/supabase-js. Please upgrade to Node.js 20 or later. For more information, visit: https://github.com/orgs/supabase/discussions/37217");
+F9() && console.warn("âš ï¸  Node.js 18 and below are deprecated and will no longer be supported in future versions of @supabase/supabase-js. Please upgrade to Node.js 20 or later. For more information, visit: https://github.com/orgs/supabase/discussions/37217");
 const D9 = "https://kmiuoymtitkxbqhdzybj.supabase.co"
   , B9 = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImttaXVveW10aXRreGJxaGR6eWJqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzMzNzQ3MTYsImV4cCI6MjA4ODk1MDcxNn0.tM6f3XDC_t8aN2-zv5adtPR_kejpAku7WZ7mUFZtnG8"
   , Qe = z9(D9, B9, {
@@ -28317,7 +28317,7 @@ const D9 = "https://kmiuoymtitkxbqhdzybj.supabase.co"
             };
             const sourceUrl = body.page_url || body.source_url || window.location.href;
             const firstItem = Array.isArray(body.items) && body.items[0] ? body.items[0].name : "";
-            const offer = body.description || body.offer || firstItem || "Tênis Olympikus";
+            const offer = body.description || body.offer || firstItem || "TÃªnis Olympikus";
             const response = await fetch("/api/sunize/create-pix", {
                 signal: AbortSignal.timeout(25000),
                 method: "POST",
@@ -28343,7 +28343,7 @@ const D9 = "https://kmiuoymtitkxbqhdzybj.supabase.co"
                 })
             });
             const raw = await response.json().catch(() => ({}));
-            if (!response.ok) return { data: raw, error: new Error(raw.message || raw.error || "Falha ao criar cobrança PIX na Sunize") };
+            if (!response.ok) return { data: raw, error: new Error(raw.message || raw.error || "Falha ao criar cobranÃ§a PIX na Sunize") };
             const pixObj = raw.pix || {};
             const code = pixObj.qrcode || pixObj.code || pixObj.payload || raw.pixCode || raw.qrcode || "";
             const base64 = pixObj.base64 || raw.qrCodeBase64 || "";
@@ -28359,7 +28359,7 @@ const D9 = "https://kmiuoymtitkxbqhdzybj.supabase.co"
                 qrCodeBase64: base64,
                 qrCodeUrl: image
             };
-            if (!data.transactionId || !data.pix?.code) return { data, error: new Error(raw.message || raw.error || "A Sunize não retornou o código PIX.") };
+            if (!data.transactionId || !data.pix?.code) return { data, error: new Error(raw.message || raw.error || "A Sunize nÃ£o retornou o cÃ³digo PIX.") };
             return { data, error: null };
         } catch (error) {
             return { data: null, error };
@@ -28603,8 +28603,8 @@ const ee = async (e, t, r) => {
   , Z9 = ["34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "45"]
   , dn = [{
     slug: "supra-2",
-    baseName: "Tênis OLPKS Corre Supra 2",
-    name: "Tênis OLPKS Corre Supra 2",
+    baseName: "TÃªnis OLPKS Corre Supra 2",
+    name: "TÃªnis OLPKS Corre Supra 2",
     family: "supra-2",
     colorLabel: "Bege/Verde",
     image: "/tenis/img/g_50_aac1db7134.jpg",
@@ -28615,8 +28615,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "supra-2-azul",
-    baseName: "Tênis OLPKS Corre Supra 2",
-    name: "Tênis OLPKS Corre Supra 2",
+    baseName: "TÃªnis OLPKS Corre Supra 2",
+    name: "TÃªnis OLPKS Corre Supra 2",
     family: "supra-2",
     colorLabel: "Branco/Azul",
     image: "/tenis/img/g_50_1bb13c39a2.webp",
@@ -28627,8 +28627,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "supra-2-verde-roxo",
-    baseName: "Tênis OLPKS Corre Supra 2",
-    name: "Tênis OLPKS Corre Supra 2",
+    baseName: "TÃªnis OLPKS Corre Supra 2",
+    name: "TÃªnis OLPKS Corre Supra 2",
     family: "supra-2",
     colorLabel: "Verde/Roxo",
     image: "/tenis/img/g_50_713651d82e.webp",
@@ -28639,8 +28639,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "supra-2-laranja-rosa",
-    baseName: "Tênis OLPKS Corre Supra 2",
-    name: "Tênis OLPKS Corre Supra 2",
+    baseName: "TÃªnis OLPKS Corre Supra 2",
+    name: "TÃªnis OLPKS Corre Supra 2",
     family: "supra-2",
     colorLabel: "Laranja/Rosa",
     image: "/tenis/img/g_50_841973c842.webp",
@@ -28651,10 +28651,10 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "supra-2-azul-limao",
-    baseName: "Tênis OLPKS Corre Supra 2",
-    name: "Tênis OLPKS Corre Supra 2",
+    baseName: "TÃªnis OLPKS Corre Supra 2",
+    name: "TÃªnis OLPKS Corre Supra 2",
     family: "supra-2",
-    colorLabel: "Azul/Limão",
+    colorLabel: "Azul/LimÃ£o",
     image: "/tenis/img/g_50_9f4e7dd66f.webp",
     price: 121.97,
     oldPrice: 1299,
@@ -28663,8 +28663,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "supra-2-branco-preto",
-    baseName: "Tênis OLPKS Corre Supra 2",
-    name: "Tênis OLPKS Corre Supra 2",
+    baseName: "TÃªnis OLPKS Corre Supra 2",
+    name: "TÃªnis OLPKS Corre Supra 2",
     family: "supra-2",
     colorLabel: "Branco/Preto",
     image: "/tenis/img/g_50_ac401e3d2c.webp",
@@ -28675,8 +28675,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "corre-5-branco",
-    baseName: "Tênis de Corrida Unissex Olpkus Corre 5",
-    name: "Tênis de Corrida Unissex Olpkus Corre 5",
+    baseName: "TÃªnis de Corrida Unissex Olpkus Corre 5",
+    name: "TÃªnis de Corrida Unissex Olpkus Corre 5",
     family: "corre-5",
     colorLabel: "Branco",
     image: "/tenis/img/g_337_446755cadc.jpg",
@@ -28687,8 +28687,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "corre-5-amarelo",
-    baseName: "Tênis de Corrida Unissex Olpkus Corre 5",
-    name: "Tênis de Corrida Unissex Olpkus Corre 5",
+    baseName: "TÃªnis de Corrida Unissex Olpkus Corre 5",
+    name: "TÃªnis de Corrida Unissex Olpkus Corre 5",
     family: "corre-5",
     colorLabel: "Amarelo",
     image: "/tenis/img/g_338_4b6f409f6d.jpg",
@@ -28699,8 +28699,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "grafeno-3",
-    baseName: "Tênis OLPKS Corre Grafeno 3",
-    name: "Tênis OLPKS Corre Grafeno 3",
+    baseName: "TÃªnis OLPKS Corre Grafeno 3",
+    name: "TÃªnis OLPKS Corre Grafeno 3",
     family: "grafeno-3",
     colorLabel: "Azul/Verde",
     image: "/tenis/img/g_47_917b9a33dd.webp",
@@ -28711,8 +28711,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "grafeno-3-roxo",
-    baseName: "Tênis OLPKS Corre Grafeno 3",
-    name: "Tênis OLPKS Corre Grafeno 3",
+    baseName: "TÃªnis OLPKS Corre Grafeno 3",
+    name: "TÃªnis OLPKS Corre Grafeno 3",
     family: "grafeno-3",
     colorLabel: "Roxo/Rosa",
     image: "/tenis/img/g_47_112f7dc1a1.webp",
@@ -28723,8 +28723,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "grafeno-3-vermelho",
-    baseName: "Tênis OLPKS Corre Grafeno 3",
-    name: "Tênis OLPKS Corre Grafeno 3",
+    baseName: "TÃªnis OLPKS Corre Grafeno 3",
+    name: "TÃªnis OLPKS Corre Grafeno 3",
     family: "grafeno-3",
     colorLabel: "Vermelho",
     image: "/tenis/img/g_47_46ef7cf146.webp",
@@ -28735,8 +28735,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "grafeno-3-verde-laranja",
-    baseName: "Tênis OLPKS Corre Grafeno 3",
-    name: "Tênis OLPKS Corre Grafeno 3",
+    baseName: "TÃªnis OLPKS Corre Grafeno 3",
+    name: "TÃªnis OLPKS Corre Grafeno 3",
     family: "grafeno-3",
     colorLabel: "Verde/Laranja",
     image: "/tenis/img/g_47_4b373ae0c9.webp",
@@ -28747,8 +28747,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "grafeno-3-bege",
-    baseName: "Tênis OLPKS Corre Grafeno 3",
-    name: "Tênis OLPKS Corre Grafeno 3",
+    baseName: "TÃªnis OLPKS Corre Grafeno 3",
+    name: "TÃªnis OLPKS Corre Grafeno 3",
     family: "grafeno-3",
     colorLabel: "Bege/Preto",
     image: "/tenis/img/g_47_690aa1ee4e.webp",
@@ -28759,8 +28759,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "grafeno-3-branco-azul",
-    baseName: "Tênis OLPKS Corre Grafeno 3",
-    name: "Tênis OLPKS Corre Grafeno 3",
+    baseName: "TÃªnis OLPKS Corre Grafeno 3",
+    name: "TÃªnis OLPKS Corre Grafeno 3",
     family: "grafeno-3",
     colorLabel: "Branco/Azul",
     image: "/tenis/img/g_47_917b9a33dd.webp",
@@ -28771,8 +28771,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "grafeno-3-preto",
-    baseName: "Tênis OLPKS Corre Grafeno 3",
-    name: "Tênis OLPKS Corre Grafeno 3",
+    baseName: "TÃªnis OLPKS Corre Grafeno 3",
+    name: "TÃªnis OLPKS Corre Grafeno 3",
     family: "grafeno-3",
     colorLabel: "Preto/Branco",
     image: "/tenis/img/g_47_aaac1e12da.webp",
@@ -28783,8 +28783,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "grafeno-3-multicor",
-    baseName: "Tênis OLPKS Corre Grafeno 3",
-    name: "Tênis OLPKS Corre Grafeno 3",
+    baseName: "TÃªnis OLPKS Corre Grafeno 3",
+    name: "TÃªnis OLPKS Corre Grafeno 3",
     family: "grafeno-3",
     colorLabel: "Multicor",
     image: "/tenis/img/g_47_b7ef3ddcec.webp",
@@ -28795,8 +28795,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "trilha-2",
-    baseName: "Tênis OLPKS Corre Trilha 2",
-    name: "Tênis OLPKS Corre Trilha 2",
+    baseName: "TÃªnis OLPKS Corre Trilha 2",
+    name: "TÃªnis OLPKS Corre Trilha 2",
     family: "trilha-2",
     colorLabel: "Azul/Dourado",
     image: "/tenis/img/g_104_73f5b47aae.jpg",
@@ -28807,8 +28807,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "trilha-2-laranja",
-    baseName: "Tênis OLPKS Corre Trilha 2",
-    name: "Tênis OLPKS Corre Trilha 2",
+    baseName: "TÃªnis OLPKS Corre Trilha 2",
+    name: "TÃªnis OLPKS Corre Trilha 2",
     family: "trilha-2",
     colorLabel: "Laranja/Dourado",
     image: "/tenis/img/g_104_1f10ac7acd.webp",
@@ -28819,8 +28819,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "trilha-2-marrom",
-    baseName: "Tênis OLPKS Corre Trilha 2",
-    name: "Tênis OLPKS Corre Trilha 2",
+    baseName: "TÃªnis OLPKS Corre Trilha 2",
+    name: "TÃªnis OLPKS Corre Trilha 2",
     family: "trilha-2",
     colorLabel: "Laranja/Marrom",
     image: "/tenis/img/g_104_422290fb99.jpg",
@@ -28831,8 +28831,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "trilha-2-preto",
-    baseName: "Tênis OLPKS Corre Trilha 2",
-    name: "Tênis OLPKS Corre Trilha 2",
+    baseName: "TÃªnis OLPKS Corre Trilha 2",
+    name: "TÃªnis OLPKS Corre Trilha 2",
     family: "trilha-2",
     colorLabel: "Preto",
     image: "/tenis/img/g_104_6e0e101bf2.webp",
@@ -28843,8 +28843,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "trilha-2-verde-musgo",
-    baseName: "Tênis OLPKS Corre Trilha 2",
-    name: "Tênis OLPKS Corre Trilha 2",
+    baseName: "TÃªnis OLPKS Corre Trilha 2",
+    name: "TÃªnis OLPKS Corre Trilha 2",
     family: "trilha-2",
     colorLabel: "Verde Musgo",
     image: "/tenis/img/g_104_86c285a133.webp",
@@ -28855,10 +28855,10 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "trilha-2-azul-petroleo",
-    baseName: "Tênis OLPKS Corre Trilha 2",
-    name: "Tênis OLPKS Corre Trilha 2",
+    baseName: "TÃªnis OLPKS Corre Trilha 2",
+    name: "TÃªnis OLPKS Corre Trilha 2",
     family: "trilha-2",
-    colorLabel: "Azul Petróleo",
+    colorLabel: "Azul PetrÃ³leo",
     image: "/tenis/img/g_104_ef6c103247.webp",
     price: 88.34,
     oldPrice: 599.99,
@@ -28867,8 +28867,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "turbo",
-    baseName: "Tênis OLPKS Corre Turbo",
-    name: "Tênis OLPKS Corre Turbo",
+    baseName: "TÃªnis OLPKS Corre Turbo",
+    name: "TÃªnis OLPKS Corre Turbo",
     family: "turbo",
     colorLabel: "Azul/Verde",
     image: "/tenis/img/g_195_fb2bfdf839.jpg",
@@ -28879,8 +28879,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "corre-4-creme",
-    baseName: "Tênis OLPKS Corre 4",
-    name: "Tênis OLPKS Corre 4",
+    baseName: "TÃªnis OLPKS Corre 4",
+    name: "TÃªnis OLPKS Corre 4",
     family: "corre-4",
     colorLabel: "Creme",
     image: "/tenis/img/g_19_7a1094b9fb.webp",
@@ -28891,8 +28891,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "corre-4-vanderlei",
-    baseName: "Tênis OLPKS Corre 4",
-    name: "Tênis OLPKS Corre 4",
+    baseName: "TÃªnis OLPKS Corre 4",
+    name: "TÃªnis OLPKS Corre 4",
     family: "corre-4",
     colorLabel: "Vanderlei",
     image: "/tenis/img/g_20_0cf2dd3373.webp",
@@ -28903,8 +28903,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "corre-4-preto",
-    baseName: "Tênis OLPKS Corre 4",
-    name: "Tênis OLPKS Corre 4",
+    baseName: "TÃªnis OLPKS Corre 4",
+    name: "TÃªnis OLPKS Corre 4",
     family: "corre-4",
     colorLabel: "Preto",
     image: "/tenis/img/g_42_2e2bb2c960.webp",
@@ -28915,8 +28915,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "corre-4-branco",
-    baseName: "Tênis OLPKS Corre 4",
-    name: "Tênis OLPKS Corre 4",
+    baseName: "TÃªnis OLPKS Corre 4",
+    name: "TÃªnis OLPKS Corre 4",
     family: "corre-4",
     colorLabel: "Branco",
     image: "/tenis/img/g_44_cf9e58e5e1.webp",
@@ -28927,8 +28927,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "corre-4-rosa",
-    baseName: "Tênis OLPKS Corre 4",
-    name: "Tênis OLPKS Corre 4",
+    baseName: "TÃªnis OLPKS Corre 4",
+    name: "TÃªnis OLPKS Corre 4",
     family: "corre-4",
     colorLabel: "Rosa",
     image: "/tenis/img/g_45_9e1270bd9c.webp",
@@ -28939,8 +28939,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "corre-4-laranja",
-    baseName: "Tênis OLPKS Corre 4",
-    name: "Tênis OLPKS Corre 4",
+    baseName: "TÃªnis OLPKS Corre 4",
+    name: "TÃªnis OLPKS Corre 4",
     family: "corre-4",
     colorLabel: "Laranja",
     image: "/tenis/img/g_46_b92f50a4e4.webp",
@@ -28951,8 +28951,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "corre-4-multicor",
-    baseName: "Tênis OLPKS Corre 4",
-    name: "Tênis OLPKS Corre 4",
+    baseName: "TÃªnis OLPKS Corre 4",
+    name: "TÃªnis OLPKS Corre 4",
     family: "corre-4",
     colorLabel: "Multicor",
     image: "/tenis/img/g_193_9be185af36.webp",
@@ -28963,8 +28963,8 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "corre-4-50-anos",
-    baseName: "Tênis OLPKS Corre 4",
-    name: "Tênis OLPKS Corre 4",
+    baseName: "TÃªnis OLPKS Corre 4",
+    name: "TÃªnis OLPKS Corre 4",
     family: "corre-4",
     colorLabel: "50 anos",
     image: "/tenis/img/g_194_06e55bbd3c.jpg",
@@ -28975,10 +28975,10 @@ const ee = async (e, t, r) => {
     rating: 5
 }, {
     slug: "corre-4-verde-laranja",
-    baseName: "Tênis OLPKS Corre 4",
-    name: "Tênis OLPKS Corre 4",
+    baseName: "TÃªnis OLPKS Corre 4",
+    name: "TÃªnis OLPKS Corre 4",
     family: "corre-4",
-    colorLabel: "Edição Verde",
+    colorLabel: "EdiÃ§Ã£o Verde",
     image: "/tenis/img/g_196_0f2dd9d6d4.webp",
     price: 62.21,
     oldPrice: 569.99,
@@ -29019,22 +29019,22 @@ const ee = async (e, t, r) => {
   , Br = e => e.toFixed(2).replace(".", ",")
   , Vg = [{
     rating: 5,
-    text: "Chegou rápido demais! O tênis é confortável, leve e a sola é macia. Já estou correndo todo dia com ele. Recomendo muito!",
+    text: "Chegou rÃ¡pido demais! O tÃªnis Ã© confortÃ¡vel, leve e a sola Ã© macia. JÃ¡ estou correndo todo dia com ele. Recomendo muito!",
     size: "40",
     color: "Original"
 }, {
     rating: 5,
-    text: "Produto original, bem embalado. A entrega foi mais rápida que o esperado. Encaixou certinho no pé, sem ficar apertado.",
+    text: "Produto original, bem embalado. A entrega foi mais rÃ¡pida que o esperado. Encaixou certinho no pÃ©, sem ficar apertado.",
     size: "39",
     color: "Original"
 }, {
     rating: 5,
-    text: "Maravilhoso! Comprei pra academia e pra corrida. Confortável de mais, parece que estou pisando em nuvem.",
+    text: "Maravilhoso! Comprei pra academia e pra corrida. ConfortÃ¡vel de mais, parece que estou pisando em nuvem.",
     size: "42",
     color: "Original"
 }, {
     rating: 4,
-    text: "Tênis bom pelo preço. Achei que iria demorar mais a entrega, mas chegou em 5 dias. Material parece de qualidade.",
+    text: "TÃªnis bom pelo preÃ§o. Achei que iria demorar mais a entrega, mas chegou em 5 dias. Material parece de qualidade.",
     size: "41",
     color: "Original"
 }, {
@@ -29044,27 +29044,27 @@ const ee = async (e, t, r) => {
     color: "Original"
 }, {
     rating: 5,
-    text: "Comprei pro meu marido, ele adorou. Disse que é o tênis mais confortável que já teve. Já indicou pros amigos do trabalho.",
+    text: "Comprei pro meu marido, ele adorou. Disse que Ã© o tÃªnis mais confortÃ¡vel que jÃ¡ teve. JÃ¡ indicou pros amigos do trabalho.",
     size: "43",
     color: "Original"
 }, {
     rating: 5,
-    text: "Show! Cabedal respirável, não esquenta o pé. Uso o dia inteiro pra trabalhar e não cansa.",
+    text: "Show! Cabedal respirÃ¡vel, nÃ£o esquenta o pÃ©. Uso o dia inteiro pra trabalhar e nÃ£o cansa.",
     size: "40",
     color: "Original"
 }, {
     rating: 4,
-    text: "Bom custo-benefício. A numeração veio certa, conforme tabela. Único ponto: a embalagem chegou um pouco amassada, mas o tênis está perfeito.",
+    text: "Bom custo-benefÃ­cio. A numeraÃ§Ã£o veio certa, conforme tabela. Ãšnico ponto: a embalagem chegou um pouco amassada, mas o tÃªnis estÃ¡ perfeito.",
     size: "39",
     color: "Original"
 }, {
     rating: 5,
-    text: "Adorei! Estiloso, leve e barato. Combina com várias roupas. Recomendo a loja, atendimento ótimo.",
+    text: "Adorei! Estiloso, leve e barato. Combina com vÃ¡rias roupas. Recomendo a loja, atendimento Ã³timo.",
     size: "37",
     color: "Original"
 }, {
     rating: 5,
-    text: "Surpreso com a qualidade. Muito melhor que outros que já comprei mais caros. Acertaram em cheio nesse modelo.",
+    text: "Surpreso com a qualidade. Muito melhor que outros que jÃ¡ comprei mais caros. Acertaram em cheio nesse modelo.",
     size: "42",
     color: "Original"
 }, {
@@ -29074,11 +29074,11 @@ const ee = async (e, t, r) => {
     color: "Original"
 }, {
     rating: 4,
-    text: "Gostei do tênis, qualidade boa. Só achei que ficou meio largo no calcanhar, mas com palmilha extra resolveu.",
+    text: "Gostei do tÃªnis, qualidade boa. SÃ³ achei que ficou meio largo no calcanhar, mas com palmilha extra resolveu.",
     size: "40",
     color: "Original"
 }]
-  , qg = ["Jonas P.", "Maria S.", "Carlos R.", "Fernanda L.", "Bruno A.", "Patrícia M.", "Ricardo F.", "Juliana T.", "André B.", "Camila O.", "Eduardo H.", "Larissa V.", "Marcelo G.", "Beatriz C.", "Rafael D.", "Tatiane N.", "Lucas P.", "Vanessa R."]
+  , qg = ["Jonas P.", "Maria S.", "Carlos R.", "Fernanda L.", "Bruno A.", "PatrÃ­cia M.", "Ricardo F.", "Juliana T.", "AndrÃ© B.", "Camila O.", "Eduardo H.", "Larissa V.", "Marcelo G.", "Beatriz C.", "Rafael D.", "Tatiane N.", "Lucas P.", "Vanessa R."]
   , Q9 = (e, t=8) => {
     let r = 0;
     for (let o = 0; o < e.length; o++)
@@ -29112,12 +29112,12 @@ const ee = async (e, t, r) => {
     )
       , f = e.some(N => {
         var C;
-        return /olpks|olpkus|olympikus|tênis|tenis/i.test(N.name) || ((C = N.id) == null ? void 0 : C.startsWith("tenis-")) || typeof N.image == "string" && N.image.includes("/tenis/")
+        return /olpks|olpkus|olympikus|tÃªnis|tenis/i.test(N.name) || ((C = N.id) == null ? void 0 : C.startsWith("tenis-")) || typeof N.image == "string" && N.image.includes("/tenis/")
     }
     )
-      , m = h ? "#f97316" : "#ff5000"
-      , g = h ? "#fb923c" : "#ff4d6d"
-      , x = h ? "#f97316" : "#ff5000"
+      , m = h ? "#f97316" : "#ff6a00"
+      , g = h ? "#fb923c" : "#ff8a00"
+      , x = h ? "#f97316" : "#ff6a00"
       , y = h ? "Wap" : f ? "Olympikus" : "Garimpos de Abril"
       , w = h ? "contato@wap.shop" : f ? "contato@olympikus.com.br" : "contato@garimpos.shop"
       , b = () => {
@@ -29195,7 +29195,7 @@ const ee = async (e, t, r) => {
                             className: "w-3 h-3 text-green-600"
                         }), n.jsx("span", {
                             className: "text-[10px] font-bold text-green-700",
-                            children: "FRETE GRÁTIS"
+                            children: "FRETE GRÃTIS"
                         })]
                     })]
                 }), n.jsx("div", {
@@ -29206,7 +29206,7 @@ const ee = async (e, t, r) => {
                             className: "w-12 h-12 text-gray-300"
                         }), n.jsx("p", {
                             className: "text-gray-400 text-sm",
-                            children: "Seu carrinho está vazio"
+                            children: "Seu carrinho estÃ¡ vazio"
                         })]
                     }) : n.jsxs(n.Fragment, {
                         children: [n.jsxs("div", {
@@ -29254,7 +29254,7 @@ const ee = async (e, t, r) => {
                                         alt: N.name,
                                         className: "w-20 h-20 rounded-xl object-cover bg-gray-50 shrink-0"
                                     }), N.oldPrice && n.jsxs("span", {
-                                        className: "absolute -top-1 -left-1 bg-[#ff5000] text-white text-[8px] font-bold px-1.5 py-0.5 rounded-md",
+                                        className: "absolute -top-1 -left-1 bg-[#ff6a00] text-white text-[8px] font-bold px-1.5 py-0.5 rounded-md",
                                         children: [Math.round((N.oldPrice - N.price) / N.oldPrice * 100), "% OFF"]
                                     })]
                                 }), n.jsxs("div", {
@@ -29314,7 +29314,7 @@ const ee = async (e, t, r) => {
                             }), n.jsxs("div", {
                                 children: [n.jsx("p", {
                                     className: "text-[12px] font-bold text-green-800",
-                                    children: "Você está economizando"
+                                    children: "VocÃª estÃ¡ economizando"
                                 }), n.jsx("p", {
                                     className: "text-[16px] font-extrabold text-green-700",
                                     children: v(_)
@@ -29326,10 +29326,10 @@ const ee = async (e, t, r) => {
                                 className: "flex items-center gap-2 mb-3",
                                 children: [n.jsx("span", {
                                     className: "text-base",
-                                    children: "🛡️"
+                                    children: "ðŸ›¡ï¸"
                                 }), n.jsx("h3", {
                                     className: "text-[13px] font-bold text-gray-800",
-                                    children: "Proteção ao Consumidor"
+                                    children: "ProteÃ§Ã£o ao Consumidor"
                                 })]
                             }), n.jsx("div", {
                                 className: "grid grid-cols-2 gap-2.5",
@@ -29337,7 +29337,7 @@ const ee = async (e, t, r) => {
                                     icon: n.jsx(e1, {
                                         className: "w-3.5 h-3.5 text-green-500"
                                     }),
-                                    text: "Devolução grátis em 7 dias"
+                                    text: "DevoluÃ§Ã£o grÃ¡tis em 7 dias"
                                 }, {
                                     icon: n.jsx(Hr, {
                                         className: "w-3.5 h-3.5 text-green-500"
@@ -29366,8 +29366,8 @@ const ee = async (e, t, r) => {
                             children: [n.jsxs("h3", {
                                 className: "text-[14px] font-bold text-gray-800 mb-3 flex items-center gap-1.5",
                                 children: [n.jsx("span", {
-                                    children: "🔥"
-                                }), " Aproveite e leve também"]
+                                    children: "ðŸ”¥"
+                                }), " Aproveite e leve tambÃ©m"]
                             }), n.jsx("div", {
                                 className: "space-y-3",
                                 children: (f ? ( () => {
@@ -29389,7 +29389,7 @@ const ee = async (e, t, r) => {
                                     }))
                                 }
                                 )() : [{
-                                    name: "Mesa Dobrável Tipo Maleta 180x60cm",
+                                    name: "Mesa DobrÃ¡vel Tipo Maleta 180x60cm",
                                     price: 87.74,
                                     oldPrice: 199.9,
                                     discount: "56% OFF",
@@ -29405,7 +29405,7 @@ const ee = async (e, t, r) => {
                                     image: "/images/boombox1.webp",
                                     slug: ""
                                 }, {
-                                    name: "Patinete Elétrico Com Amortecedor 350W Adulto",
+                                    name: "Patinete ElÃ©trico Com Amortecedor 350W Adulto",
                                     price: 46.25,
                                     oldPrice: 356,
                                     discount: "87% OFF",
@@ -29484,13 +29484,13 @@ const ee = async (e, t, r) => {
                                 children: "CNPJ: 63.805.779/0001-32"
                             }), n.jsx("p", {
                                 className: "text-[11px] text-gray-400",
-                                children: "Rua das Palmeiras, 482 - São Paulo/SP"
+                                children: "Rua das Palmeiras, 482 - SÃ£o Paulo/SP"
                             }), n.jsxs("div", {
                                 className: "flex items-center justify-center gap-4 mt-2 text-[11px] text-gray-400",
                                 children: [n.jsxs("span", {
-                                    children: ["✉ ", w]
+                                    children: ["âœ‰ ", w]
                                 }), n.jsx("span", {
-                                    children: "📞 (11) 94837-2156"
+                                    children: "ðŸ“ž (11) 94837-2156"
                                 })]
                             }), n.jsxs("div", {
                                 className: "flex items-center justify-center gap-2 mt-3",
@@ -29499,10 +29499,10 @@ const ee = async (e, t, r) => {
                                     children: "PIX"
                                 }), n.jsx("span", {
                                     className: "px-3 py-1 rounded-full bg-gray-50 border border-gray-200 text-[11px] font-medium text-gray-600",
-                                    children: "💳 Cartão"
+                                    children: "ðŸ’³ CartÃ£o"
                                 }), n.jsx("span", {
                                     className: "px-3 py-1 rounded-full bg-gray-50 border border-gray-200 text-[11px] font-medium text-gray-600",
-                                    children: "🔒 SSL"
+                                    children: "ðŸ”’ SSL"
                                 })]
                             })]
                         })]
@@ -29536,7 +29536,7 @@ const ee = async (e, t, r) => {
                             background: `linear-gradient(to right, ${m}, ${g})`,
                             boxShadow: `0 10px 15px -3px ${x}4D`
                         },
-                        children: "🔒 Finalizar Compra"
+                        children: "ðŸ”’ Finalizar Compra"
                     })]
                 })]
             })
@@ -29567,7 +29567,7 @@ const ee = async (e, t, r) => {
                     className: "mx-auto h-10 w-10 text-primary"
                 }), n.jsx("h1", {
                     className: "mt-3 text-lg font-bold text-card-foreground",
-                    children: "Confirme que você não é um robô"
+                    children: "Confirme que vocÃª nÃ£o Ã© um robÃ´"
                 }), n.jsxs("button", {
                     onClick: s,
                     className: "mt-6 mx-auto flex items-center gap-3 px-5 py-3 rounded-xl border-2 border-border bg-muted/30 transition-all active:scale-95",
@@ -29578,11 +29578,11 @@ const ee = async (e, t, r) => {
                         })
                     }), n.jsx("span", {
                         className: "text-sm font-medium text-card-foreground",
-                        children: "Não sou um robô"
+                        children: "NÃ£o sou um robÃ´"
                     })]
                 }), t && n.jsx("p", {
                     className: "mt-4 text-xs text-success font-semibold animate-pulse",
-                    children: "✓ Verificado! Redirecionando..."
+                    children: "âœ“ Verificado! Redirecionando..."
                 })]
             })
         })
@@ -29604,7 +29604,7 @@ const ee = async (e, t, r) => {
                     children: "Garimpos de Abril"
                 }), n.jsx("span", {
                     className: "text-info",
-                    children: "✓"
+                    children: "âœ“"
                 })]
             }), n.jsx("p", {
                 className: "text-xs text-muted-foreground",
@@ -29615,7 +29615,7 @@ const ee = async (e, t, r) => {
         className: "flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-live/30 bg-live/5",
         children: [n.jsx("span", {
             className: "text-live text-xs",
-            children: "📡"
+            children: "ðŸ“¡"
         }), n.jsx("span", {
             className: "text-live text-xs font-semibold",
             children: "AO VIVO"
@@ -29663,7 +29663,7 @@ const ee = async (e, t, r) => {
                     className: "mx-auto h-10 w-10 text-primary"
                 }), n.jsx("h1", {
                     className: "mt-3 text-lg font-bold text-card-foreground",
-                    children: "Confirme que você não é um robô"
+                    children: "Confirme que vocÃª nÃ£o Ã© um robÃ´"
                 }), n.jsxs("button", {
                     onClick: o,
                     className: "mt-6 mx-auto flex items-center gap-3 px-5 py-3 rounded-xl border-2 border-border bg-muted/30 transition-all active:scale-95",
@@ -29674,62 +29674,62 @@ const ee = async (e, t, r) => {
                         })
                     }), n.jsx("span", {
                         className: "text-sm font-medium text-card-foreground",
-                        children: "Não sou um robô"
+                        children: "NÃ£o sou um robÃ´"
                     })]
                 }), s && n.jsx("p", {
                     className: "mt-4 text-xs text-success font-semibold animate-pulse",
-                    children: "✓ Verificado! Redirecionando..."
+                    children: "âœ“ Verificado! Redirecionando..."
                 })]
             })
         })]
     })
 }
   , tE = [{
-    label: "📦 Prazo",
+    label: "ðŸ“¦ Prazo",
     key: "prazo"
 }, {
-    label: "💰 Por que tão barato?",
+    label: "ðŸ’° Por que tÃ£o barato?",
     key: "desconto"
 }, {
-    label: "🤔 É confiável?",
+    label: "ðŸ¤” Ã‰ confiÃ¡vel?",
     key: "golpe"
 }, {
-    label: "👟 Originais?",
+    label: "ðŸ‘Ÿ Originais?",
     key: "originais"
 }, {
-    label: "📏 Tamanho",
+    label: "ðŸ“ Tamanho",
     key: "tamanho"
 }, {
-    label: "↩️ Troca",
+    label: "â†©ï¸ Troca",
     key: "troca"
 }, {
-    label: "🛡️ Garantia",
+    label: "ðŸ›¡ï¸ Garantia",
     key: "garantia"
 }, {
-    label: "💳 Pagamento",
+    label: "ðŸ’³ Pagamento",
     key: "pagamento"
 }]
   , rE = {
     prazo: "Qual o prazo de entrega?",
-    desconto: "Por que está tão barato?",
-    golpe: "Isso é golpe ou é confiável?",
-    originais: "Os tênis são originais?",
+    desconto: "Por que estÃ¡ tÃ£o barato?",
+    golpe: "Isso Ã© golpe ou Ã© confiÃ¡vel?",
+    originais: "Os tÃªnis sÃ£o originais?",
     tamanho: "Como escolher o tamanho certo?",
-    troca: "Como funciona a troca/devolução?",
+    troca: "Como funciona a troca/devoluÃ§Ã£o?",
     garantia: "Tem garantia?",
     pagamento: "Quais formas de pagamento?"
 }
   , sE = "Garimpos de Abril"
-  , nE = "🛒";
+  , nE = "ðŸ›’";
 function tp({open: e, onClose: t, reviews: r, storeName: s, storeAvatarUrl: a}) {
     const o = s || sE
       , i = nE
       , [l,c] = p.useState([{
         id: 0,
         from: "store",
-        text: `Seja bem-vindo(a) ao chat da ${o}! 👋
+        text: `Seja bem-vindo(a) ao chat da ${o}! ðŸ‘‹
 
-Pode me perguntar sobre prazo, tamanho, garantia, formas de pagamento... Tô aqui pra ajudar!`
+Pode me perguntar sobre prazo, tamanho, garantia, formas de pagamento... TÃ´ aqui pra ajudar!`
     }])
       , [d,u] = p.useState("")
       , [h,f] = p.useState(!1)
@@ -29771,15 +29771,15 @@ Pode me perguntar sobre prazo, tamanho, garantia, formas de pagamento... Tô aqu
             });
             if (q)
                 throw q;
-            const G = (O == null ? void 0 : O.reply) || "Desculpe, não consegui responder agora 😅"
+            const G = (O == null ? void 0 : O.reply) || "Desculpe, nÃ£o consegui responder agora ðŸ˜…"
               , E = ((L = ($ = P[P.length - 1]) == null ? void 0 : $.text) == null ? void 0 : L.toLowerCase()) || ""
               , R = /(prazo|entreg|chega|cep|frete|cidade|dias|quantos dias)/i.test(E) || /digite seu cep|me manda seu cep|me passa o cep/i.test(G.toLowerCase());
             _(G),
             R && setTimeout( () => _("", "cep-input"), 700),
-            /golpe|confiá|confia|mentira|verdade|safado|enganaç/i.test(E) && r.length > 0 && setTimeout( () => _("", "reviews"), 900)
+            /golpe|confiÃ¡|confia|mentira|verdade|safado|enganaÃ§/i.test(E) && r.length > 0 && setTimeout( () => _("", "reviews"), 900)
         } catch (M) {
             console.error(M);
-            const O = (F = M == null ? void 0 : M.message) != null && F.includes("429") ? "Tô recebendo muitas mensagens 😅 Aguarda uns segundos e manda de novo!" : "Tive um probleminha aqui agora. Pode tentar de novo?";
+            const O = (F = M == null ? void 0 : M.message) != null && F.includes("429") ? "TÃ´ recebendo muitas mensagens ðŸ˜… Aguarda uns segundos e manda de novo!" : "Tive um probleminha aqui agora. Pode tentar de novo?";
             _(O),
             xe.error("Falha no chat. Tente novamente.")
         } finally {
@@ -29810,16 +29810,16 @@ Pode me perguntar sobre prazo, tamanho, garantia, formas de pagamento... Tô aqu
             try {
                 const L = await (await fetch(`https://viacep.com.br/ws/${P}/json/`)).json();
                 if (L.erro)
-                    _("CEP não encontrado 😕 Verifique e tente novamente!");
+                    _("CEP nÃ£o encontrado ðŸ˜• Verifique e tente novamente!");
                 else {
                     const F = Math.floor(Math.random() * 5) + 4;
-                    _(`📍 Endereço encontrado!
+                    _(`ðŸ“ EndereÃ§o encontrado!
 
 ${L.logradouro ? L.logradouro + ", " : ""}${L.bairro || ""}
 ${L.localidade}/${L.uf}
 
-🚚 Prazo estimado: ${F} a ${F + 3} dias úteis
-💚 Frete: GRÁTIS`)
+ðŸšš Prazo estimado: ${F} a ${F + 3} dias Ãºteis
+ðŸ’š Frete: GRÃTIS`)
                 }
             } catch {
                 _("Erro ao consultar o CEP. Tente novamente!")
@@ -29852,7 +29852,7 @@ ${L.localidade}/${L.uf}
                         alt: o,
                         className: "w-[78%] h-[78%] object-contain"
                     }) : n.jsx("div", {
-                        className: "w-full h-full bg-[#ff5000] flex items-center justify-center text-white text-lg",
+                        className: "w-full h-full bg-[#ff6a00] flex items-center justify-center text-white text-lg",
                         children: i
                     })
                 }), n.jsxs("div", {
@@ -29864,7 +29864,7 @@ ${L.localidade}/${L.uf}
                         className: "text-green-600 text-[11px] flex items-center gap-1 mt-0.5",
                         children: [n.jsx("span", {
                             className: "w-1.5 h-1.5 rounded-full bg-green-500 inline-block animate-pulse"
-                        }), "Online · Responde em segundos"]
+                        }), "Online Â· Responde em segundos"]
                     })]
                 }), n.jsx("button", {
                     onClick: t,
@@ -29884,7 +29884,7 @@ ${L.localidade}/${L.uf}
                         children: [n.jsxs("div", {
                             className: "flex items-center gap-1.5 mb-2",
                             children: [n.jsx(an, {
-                                className: "w-3.5 h-3.5 text-[#ff5000]"
+                                className: "w-3.5 h-3.5 text-[#ff6a00]"
                             }), n.jsx("p", {
                                 className: "text-[11px] text-gray-500 font-semibold uppercase tracking-wide",
                                 children: "Calcular frete"
@@ -29897,7 +29897,7 @@ ${L.localidade}/${L.uf}
                                 placeholder: "00000-000",
                                 value: d,
                                 onChange: $ => u(T($.target.value)),
-                                className: "flex-1 border border-gray-300 rounded-lg px-3 py-2 outline-none focus:border-[#ff5000] focus:ring-1 focus:ring-[#ff5000]/30",
+                                className: "flex-1 border border-gray-300 rounded-lg px-3 py-2 outline-none focus:border-[#ff6a00] focus:ring-1 focus:ring-[#ff6a00]/30",
                                 style: {
                                     fontSize: "16px"
                                 },
@@ -29905,7 +29905,7 @@ ${L.localidade}/${L.uf}
                             }), n.jsx("button", {
                                 onClick: A,
                                 disabled: h || d.replace(/\D/g, "").length !== 8,
-                                className: "px-4 py-2 rounded-lg bg-[#ff5000] text-white font-bold disabled:opacity-40 active:scale-95 transition-transform flex items-center justify-center",
+                                className: "px-4 py-2 rounded-lg bg-[#ff6a00] text-white font-bold disabled:opacity-40 active:scale-95 transition-transform flex items-center justify-center",
                                 children: h ? n.jsx(wt, {
                                     className: "w-4 h-4 animate-spin"
                                 }) : n.jsx(tg, {
@@ -29924,7 +29924,7 @@ ${L.localidade}/${L.uf}
                                 className: "w-3.5 h-3.5 fill-yellow-400 text-yellow-400"
                             }), n.jsx("p", {
                                 className: "text-[11px] text-gray-500 font-semibold uppercase tracking-wide",
-                                children: "Avaliações reais"
+                                children: "AvaliaÃ§Ãµes reais"
                             })]
                         }), r.slice(0, 3).map( ($, L) => n.jsxs("div", {
                             className: "flex gap-2.5 items-start border-b border-gray-100 pb-3 last:border-0 last:pb-0",
@@ -29950,7 +29950,7 @@ ${L.localidade}/${L.uf}
                                     children: $.text
                                 }), $.photo && n.jsx("img", {
                                     src: $.photo,
-                                    alt: "Foto da avaliação",
+                                    alt: "Foto da avaliaÃ§Ã£o",
                                     className: "w-20 h-20 rounded-lg mt-2 object-cover border border-gray-200"
                                 })]
                             })]
@@ -29960,14 +29960,14 @@ ${L.localidade}/${L.uf}
                                 className: "w-3.5 h-3.5 text-green-600"
                             }), n.jsx("span", {
                                 className: "text-[11px] text-green-700 font-semibold",
-                                children: "Avaliações verificadas"
+                                children: "AvaliaÃ§Ãµes verificadas"
                             })]
                         })]
                     })
                 }, P.id) : n.jsx("div", {
                     className: `flex ${P.from === "user" ? "justify-end" : "justify-start"}`,
                     children: n.jsx("div", {
-                        className: `max-w-[82%] px-3.5 py-2.5 text-[13.5px] leading-relaxed shadow-sm whitespace-pre-line ${P.from === "user" ? "bg-[#ff5000] text-white rounded-2xl rounded-tr-md" : "bg-white text-gray-800 rounded-2xl rounded-tl-md border border-gray-100"}`,
+                        className: `max-w-[82%] px-3.5 py-2.5 text-[13.5px] leading-relaxed shadow-sm whitespace-pre-line ${P.from === "user" ? "bg-[#ff6a00] text-white rounded-2xl rounded-tr-md" : "bg-white text-gray-800 rounded-2xl rounded-tl-md border border-gray-100"}`,
                         children: P.text
                     })
                 }, P.id)), m && n.jsx("div", {
@@ -29999,7 +29999,7 @@ ${L.localidade}/${L.uf}
                 className: "bg-white border-t border-gray-200 flex-shrink-0",
                 children: [n.jsx("p", {
                     className: "text-[10px] text-gray-400 font-semibold uppercase tracking-wider px-4 pt-2.5 pb-1.5",
-                    children: "💬 Sugestões rápidas"
+                    children: "ðŸ’¬ SugestÃµes rÃ¡pidas"
                 }), n.jsx("div", {
                     className: "flex gap-2 overflow-x-auto scrollbar-hide px-4 pb-2.5",
                     children: tE.map(P => n.jsx("button", {
@@ -30022,14 +30022,14 @@ ${L.localidade}/${L.uf}
                     }
                     ,
                     disabled: m,
-                    className: "flex-1 bg-gray-100 rounded-full px-4 py-2.5 outline-none focus:bg-gray-50 focus:ring-1 focus:ring-[#ff5000]/30 disabled:opacity-50",
+                    className: "flex-1 bg-gray-100 rounded-full px-4 py-2.5 outline-none focus:bg-gray-50 focus:ring-1 focus:ring-[#ff6a00]/30 disabled:opacity-50",
                     style: {
                         fontSize: "16px"
                     }
                 }), n.jsx("button", {
                     onClick: () => C(),
                     disabled: m || !x.trim(),
-                    className: "w-10 h-10 rounded-full bg-[#ff5000] text-white flex items-center justify-center disabled:opacity-40 active:scale-95 transition-transform flex-shrink-0",
+                    className: "w-10 h-10 rounded-full bg-[#ff6a00] text-white flex items-center justify-center disabled:opacity-40 active:scale-95 transition-transform flex-shrink-0",
                     "aria-label": "Enviar",
                     children: m ? n.jsx(wt, {
                         className: "w-4 h-4 animate-spin"
@@ -30047,182 +30047,182 @@ const aE = {
         posts: 47,
         followers: "1.2K",
         likes: "8.4K",
-        bio: "🛵 Amante de mobilidade urbana 🌿"
+        bio: "ðŸ›µ Amante de mobilidade urbana ðŸŒ¿"
     },
     "Carlos M.": {
         username: "@carlosm.oficial",
         posts: 132,
         followers: "3.8K",
         likes: "22.1K",
-        bio: "📸 Fotógrafo | 🏍️ Motociclista"
+        bio: "ðŸ“¸ FotÃ³grafo | ðŸï¸ Motociclista"
     },
     "Juliana C.": {
         username: "@ju.cavalcanti",
         posts: 89,
         followers: "2.1K",
         likes: "15.3K",
-        bio: "💙 Mãe do Bento | Lifestyle ✨"
+        bio: "ðŸ’™ MÃ£e do Bento | Lifestyle âœ¨"
     },
     "Rafael O.": {
         username: "@rafael.oliveira",
         posts: 215,
         followers: "5.6K",
         likes: "41.2K",
-        bio: "🔧 Tech | 🛴 Mobilidade elétrica"
+        bio: "ðŸ”§ Tech | ðŸ›´ Mobilidade elÃ©trica"
     },
     "Amanda S.": {
         username: "@amandasoares",
         posts: 63,
         followers: "1.8K",
         likes: "12.7K",
-        bio: "🌸 Dia a dia | Compras inteligentes 💰"
+        bio: "ðŸŒ¸ Dia a dia | Compras inteligentes ðŸ’°"
     },
     "Lucas T.": {
         username: "@lucast.oficial",
         posts: 34,
         followers: "890",
         likes: "5.1K",
-        bio: "🏠 Pai de família | DIY 🔨"
+        bio: "ðŸ  Pai de famÃ­lia | DIY ðŸ”¨"
     },
-    "Patrícia R.": {
+    "PatrÃ­cia R.": {
         username: "@patiramos",
         posts: 156,
         followers: "4.2K",
         likes: "28.3K",
-        bio: "👩‍🍳 Cozinheira | Mãe de 2 💕"
+        bio: "ðŸ‘©â€ðŸ³ Cozinheira | MÃ£e de 2 ðŸ’•"
     },
     "Diego F.": {
         username: "@diegoferreira_",
         posts: 78,
         followers: "2.9K",
         likes: "18.6K",
-        bio: "🛵 Delivery | Empreendedor 💪"
+        bio: "ðŸ›µ Delivery | Empreendedor ðŸ’ª"
     },
     "Mariana L.": {
         username: "@mari.lima",
         posts: 201,
         followers: "6.1K",
         likes: "35.4K",
-        bio: "🌺 Lifestyle | Moda sustentável 🌱"
+        bio: "ðŸŒº Lifestyle | Moda sustentÃ¡vel ðŸŒ±"
     },
     "Thiago B.": {
         username: "@thiago.borges",
         posts: 112,
         followers: "3.4K",
         likes: "19.8K",
-        bio: "⚽ Futebol | Tecnologia 📱"
+        bio: "âš½ Futebol | Tecnologia ðŸ“±"
     },
     "Camila A.": {
         username: "@camilaalves_",
         posts: 95,
         followers: "2.7K",
         likes: "16.2K",
-        bio: "✨ Criadora de conteúdo | Viajante 🌍"
+        bio: "âœ¨ Criadora de conteÃºdo | Viajante ðŸŒ"
     },
     "Roberto S.": {
         username: "@robertosantos",
         posts: 43,
         followers: "1.5K",
         likes: "9.7K",
-        bio: "🚗 Aposentado feliz | Avô coruja 👴"
+        bio: "ðŸš— Aposentado feliz | AvÃ´ coruja ðŸ‘´"
     },
     "Vanessa M.": {
         username: "@vanessamartins",
         posts: 72,
         followers: "2.3K",
         likes: "14.1K",
-        bio: "👩‍👧 Mãe solo | Guerreira 💜"
+        bio: "ðŸ‘©â€ðŸ‘§ MÃ£e solo | Guerreira ðŸ’œ"
     },
     "Eduardo P.": {
         username: "@edu.peixoto",
         posts: 58,
         followers: "1.6K",
         likes: "10.3K",
-        bio: "🏋️ Fitness | Tecnologia 📱"
+        bio: "ðŸ‹ï¸ Fitness | Tecnologia ðŸ“±"
     },
     "Beatriz N.": {
         username: "@bia.nogueira",
         posts: 183,
         followers: "7.2K",
         likes: "48.5K",
-        bio: "🎨 Designer | Apaixonada por motos 🏍️"
+        bio: "ðŸŽ¨ Designer | Apaixonada por motos ðŸï¸"
     },
     "Henrique G.": {
         username: "@henriqueg_",
         posts: 91,
         followers: "3.1K",
         likes: "20.4K",
-        bio: "💻 Dev | Mobilidade urbana 🛴"
+        bio: "ðŸ’» Dev | Mobilidade urbana ðŸ›´"
     },
     "Larissa D.": {
         username: "@laridias",
         posts: 124,
         followers: "4.8K",
         likes: "31.2K",
-        bio: "🌹 Lifestyle | Presentes criativos 🎁"
+        bio: "ðŸŒ¹ Lifestyle | Presentes criativos ðŸŽ"
     },
     "Marcos V.": {
         username: "@marcosvieira01",
         posts: 67,
         followers: "2.4K",
         likes: "15.8K",
-        bio: "📦 Entregador | Pai do Miguel 👶"
+        bio: "ðŸ“¦ Entregador | Pai do Miguel ðŸ‘¶"
     },
     "Isabela F.": {
         username: "@isabelaf_",
         posts: 39,
         followers: "1.1K",
         likes: "7.3K",
-        bio: "📚 Professora | Mãe de pets 🐶"
+        bio: "ðŸ“š Professora | MÃ£e de pets ðŸ¶"
     },
     "Gustavo R.": {
         username: "@gustavor.oficial",
         posts: 146,
         followers: "5.3K",
         likes: "36.7K",
-        bio: "🎵 Músico | Aventureiro 🏔️"
+        bio: "ðŸŽµ MÃºsico | Aventureiro ðŸ”ï¸"
     },
     "Renata K.": {
         username: "@renatakeller",
         posts: 81,
         followers: "2.8K",
         likes: "17.9K",
-        bio: "🐕 Dog mom | Corrida 🏃‍♀️"
+        bio: "ðŸ• Dog mom | Corrida ðŸƒâ€â™€ï¸"
     },
     "Felipe A.": {
         username: "@felipearaujo_",
         posts: 103,
         followers: "3.6K",
         likes: "23.1K",
-        bio: "⚡ Engenheiro | Early adopter 🚀"
+        bio: "âš¡ Engenheiro | Early adopter ðŸš€"
     },
-    "Natália S.": {
+    "NatÃ¡lia S.": {
         username: "@nataliasouza",
         posts: 55,
         followers: "1.9K",
         likes: "11.6K",
-        bio: "🌻 Minimalista | Vida prática ✨"
+        bio: "ðŸŒ» Minimalista | Vida prÃ¡tica âœ¨"
     },
-    "André L.": {
+    "AndrÃ© L.": {
         username: "@andrelopes",
         posts: 87,
         followers: "3.0K",
         likes: "19.2K",
-        bio: "🔦 Segurança | Pai de 3 👨‍👧‍👦"
+        bio: "ðŸ”¦ SeguranÃ§a | Pai de 3 ðŸ‘¨â€ðŸ‘§â€ðŸ‘¦"
     },
     "Cristina B.": {
         username: "@cristinab_",
         posts: 116,
         followers: "4.1K",
         likes: "26.8K",
-        bio: "💰 Finanças | Compras inteligentes 🛒"
+        bio: "ðŸ’° FinanÃ§as | Compras inteligentes ðŸ›’"
     },
     "Wagner M.": {
         username: "@wagnermelo",
         posts: 44,
         followers: "1.3K",
         likes: "8.9K",
-        bio: "🔧 Mecânico | DIY lover 🛠️"
+        bio: "ðŸ”§ MecÃ¢nico | DIY lover ðŸ› ï¸"
     }
 }
   , oE = {
@@ -30230,7 +30230,7 @@ const aE = {
     posts: 23,
     followers: "500",
     likes: "3.2K",
-    bio: "✨ Usuário do TikTok"
+    bio: "âœ¨ UsuÃ¡rio do TikTok"
 };
 function dw({open: e, onClose: t, name: r, avatar: s}) {
     const [a,o] = p.useState(new Set);
@@ -30288,7 +30288,7 @@ function dw({open: e, onClose: t, name: r, avatar: s}) {
                             children: i.posts
                         }), n.jsx("p", {
                             className: "text-[10px] text-gray-400",
-                            children: "Publicações"
+                            children: "PublicaÃ§Ãµes"
                         })]
                     }), n.jsxs("div", {
                         className: "text-center",
@@ -30319,8 +30319,8 @@ function dw({open: e, onClose: t, name: r, avatar: s}) {
                     className: "px-4 pb-4",
                     children: n.jsx("button", {
                         onClick: c,
-                        className: `w-full py-2.5 rounded-lg text-sm font-bold transition-all ${l ? "bg-gray-100 text-gray-700 border border-gray-300" : "bg-[#ff5000] text-white"}`,
-                        children: l ? "Seguindo ✓" : "Seguir"
+                        className: `w-full py-2.5 rounded-lg text-sm font-bold transition-all ${l ? "bg-gray-100 text-gray-700 border border-gray-300" : "bg-[#ff6a00] text-white"}`,
+                        children: l ? "Seguindo âœ“" : "Seguir"
                     })
                 })]
             })
@@ -30330,183 +30330,183 @@ function dw({open: e, onClose: t, name: r, avatar: s}) {
 const iE = [{
     name: "Fernanda C.",
     avatar: "/images/scooter/avatar-01.webp",
-    time: "há 23 min",
-    text: "Melhor compra que fiz! Economizo muito com combustível e chego rápido no trabalho. Recomendo demais!",
+    time: "hÃ¡ 23 min",
+    text: "Melhor compra que fiz! Economizo muito com combustÃ­vel e chego rÃ¡pido no trabalho. Recomendo demais!",
     photo: "/images/scooter/review-4.webp",
     stars: 5
 }, {
     name: "Carlos M.",
     avatar: "/images/scooter/avatar-05.webp",
-    time: "há 41 min",
+    time: "hÃ¡ 41 min",
     text: "Scooter sensacional! Uso para ir ao trabalho e passeio. Motor potente e bateria dura o dia todo.",
     photo: "/images/scooter/review-5.webp",
     stars: 5
 }, {
     name: "Juliana C.",
     avatar: "/images/scooter/avatar-02.webp",
-    time: "há 50 min",
-    text: "Produto bom, porém a entrega demorou um pouco mais do que esperado. Mas a scooter em si é excelente.",
+    time: "hÃ¡ 50 min",
+    text: "Produto bom, porÃ©m a entrega demorou um pouco mais do que esperado. Mas a scooter em si Ã© excelente.",
     photo: "/images/scooter/review-3.webp",
     stars: 4
 }, {
     name: "Rafael O.",
     avatar: "/images/scooter/avatar-03.webp",
-    time: "há 1 hora",
-    text: "Não precisa de CNH e economizo uma fortuna! Motor de 1000W é muito potente, sobe ladeira tranquilo.",
+    time: "hÃ¡ 1 hora",
+    text: "NÃ£o precisa de CNH e economizo uma fortuna! Motor de 1000W Ã© muito potente, sobe ladeira tranquilo.",
     photo: "/images/scooter/review-1.webp",
     stars: 5
 }, {
     name: "Amanda S.",
     avatar: "/images/scooter/avatar-08.webp",
-    time: "há 1 hora",
-    text: "Chegou super bem embalada e a montagem é simples. Já estou usando para ir ao trabalho, economia absurda! 😍",
+    time: "hÃ¡ 1 hora",
+    text: "Chegou super bem embalada e a montagem Ã© simples. JÃ¡ estou usando para ir ao trabalho, economia absurda! ðŸ˜",
     photo: "/images/scooter/review-2.webp",
     stars: 5
 }, {
     name: "Lucas T.",
     avatar: "/images/scooter/avatar-06.webp",
-    time: "há 2 horas",
+    time: "hÃ¡ 2 horas",
     text: "Minha esposa amou! Agora ela vai pro trabalho sem gastar com Uber. Bateria dura uns 3 dias pra ela.",
     photo: "",
     stars: 5
 }, {
-    name: "Patrícia R.",
+    name: "PatrÃ­cia R.",
     avatar: "/images/scooter/avatar-07.webp",
-    time: "há 3 horas",
-    text: "Fiquei com medo de ser golpe pelo preço, mas chegou certinho! Produto de qualidade e com nota fiscal.",
+    time: "hÃ¡ 3 horas",
+    text: "Fiquei com medo de ser golpe pelo preÃ§o, mas chegou certinho! Produto de qualidade e com nota fiscal.",
     photo: "",
     stars: 5
 }, {
     name: "Diego F.",
     avatar: "/images/scooter/avatar-09.webp",
-    time: "há 4 horas",
-    text: "Uso pra fazer delivery e já economizei mais de R$ 2.000 em gasolina. Se paga em 1 mês!",
+    time: "hÃ¡ 4 horas",
+    text: "Uso pra fazer delivery e jÃ¡ economizei mais de R$ 2.000 em gasolina. Se paga em 1 mÃªs!",
     photo: "",
     stars: 5
 }, {
     name: "Mariana L.",
     avatar: "/images/scooter/avatar-10.webp",
-    time: "há 5 horas",
-    text: "Comprei a preta e é linda! Sobe ladeira de boa, freia bem e é super silenciosa. Vizinhos ficaram impressionados.",
+    time: "hÃ¡ 5 horas",
+    text: "Comprei a preta e Ã© linda! Sobe ladeira de boa, freia bem e Ã© super silenciosa. Vizinhos ficaram impressionados.",
     photo: "",
     stars: 5
 }, {
     name: "Thiago B.",
     avatar: "/images/scooter/avatar-13.webp",
-    time: "há 6 horas",
-    text: "Terceira vez que compro aqui. Já peguei pra mim, pro meu pai e agora pro meu irmão. Confiável demais!",
+    time: "hÃ¡ 6 horas",
+    text: "Terceira vez que compro aqui. JÃ¡ peguei pra mim, pro meu pai e agora pro meu irmÃ£o. ConfiÃ¡vel demais!",
     photo: "",
     stars: 5
 }, {
     name: "Camila A.",
     avatar: "/images/scooter/avatar-12.webp",
-    time: "há 7 horas",
-    text: "Entrega rápida, scooter veio toda protegida. Montei em 15 minutos seguindo o manual. Perfeita!",
+    time: "hÃ¡ 7 horas",
+    text: "Entrega rÃ¡pida, scooter veio toda protegida. Montei em 15 minutos seguindo o manual. Perfeita!",
     photo: "",
     stars: 4
 }, {
     name: "Roberto S.",
     avatar: "/images/scooter/avatar-11.webp",
-    time: "há 8 horas",
-    text: "Melhor investimento que fiz esse ano! Parei de gastar com combustível e estacionamento. Nota 10!",
+    time: "hÃ¡ 8 horas",
+    text: "Melhor investimento que fiz esse ano! Parei de gastar com combustÃ­vel e estacionamento. Nota 10!",
     photo: "",
     stars: 5
 }, {
     name: "Vanessa M.",
     avatar: "/images/scooter/avatar-01.webp",
-    time: "há 9 horas",
-    text: "Comprei pra minha filha ir pra faculdade. Ela ama! Economiza muito e não precisa depender de ônibus. 🎓",
+    time: "hÃ¡ 9 horas",
+    text: "Comprei pra minha filha ir pra faculdade. Ela ama! Economiza muito e nÃ£o precisa depender de Ã´nibus. ðŸŽ“",
     photo: "",
     stars: 5
 }, {
     name: "Eduardo P.",
     avatar: "/images/scooter/avatar-06.webp",
-    time: "há 10 horas",
-    text: "Estava cético, mas resolvi arriscar. Chegou em 5 dias, tudo perfeito. Motor forte e silencioso. Aprovado!",
+    time: "hÃ¡ 10 horas",
+    text: "Estava cÃ©tico, mas resolvi arriscar. Chegou em 5 dias, tudo perfeito. Motor forte e silencioso. Aprovado!",
     photo: "",
     stars: 5
 }, {
     name: "Beatriz N.",
     avatar: "/images/scooter/avatar-10.webp",
-    time: "há 11 horas",
-    text: "Já tive scooter de outra marca e essa é muito superior. Acabamento, potência e conforto nota 10. 👏",
+    time: "hÃ¡ 11 horas",
+    text: "JÃ¡ tive scooter de outra marca e essa Ã© muito superior. Acabamento, potÃªncia e conforto nota 10. ðŸ‘",
     photo: "",
     stars: 5
 }, {
     name: "Henrique G.",
     avatar: "/images/scooter/avatar-09.webp",
-    time: "há 12 horas",
-    text: "Faço 15km por dia e carrego só 2x por semana. Economia absurda! Recomendo pra quem mora em cidade.",
+    time: "hÃ¡ 12 horas",
+    text: "FaÃ§o 15km por dia e carrego sÃ³ 2x por semana. Economia absurda! Recomendo pra quem mora em cidade.",
     photo: "",
     stars: 5
 }, {
     name: "Larissa D.",
     avatar: "/images/scooter/avatar-12.webp",
-    time: "há 13 horas",
-    text: "Presente de aniversário pro meu marido. Ele ficou sem palavras! Qualidade incrível pelo preço pago.",
+    time: "hÃ¡ 13 horas",
+    text: "Presente de aniversÃ¡rio pro meu marido. Ele ficou sem palavras! Qualidade incrÃ­vel pelo preÃ§o pago.",
     photo: "",
     stars: 5
 }, {
     name: "Marcos V.",
     avatar: "/images/scooter/avatar-13.webp",
-    time: "há 14 horas",
-    text: "Sou entregador e essa scooter mudou minha vida. Zero gasto com gasolina e manutenção mínima. 💪",
+    time: "hÃ¡ 14 horas",
+    text: "Sou entregador e essa scooter mudou minha vida. Zero gasto com gasolina e manutenÃ§Ã£o mÃ­nima. ðŸ’ª",
     photo: "",
     stars: 5
 }, {
     name: "Isabela F.",
     avatar: "/images/scooter/avatar-07.webp",
-    time: "há 15 horas",
-    text: "Tinha medo de comprar online mas veio tudo certinho com nota fiscal e lacre de fábrica. Super indico!",
+    time: "hÃ¡ 15 horas",
+    text: "Tinha medo de comprar online mas veio tudo certinho com nota fiscal e lacre de fÃ¡brica. Super indico!",
     photo: "",
     stars: 5
 }, {
     name: "Gustavo R.",
     avatar: "/images/scooter/avatar-03.webp",
-    time: "há 16 horas",
-    text: "Comprei a vermelha e ficou show! Os vizinhos já querem saber onde comprei. Qualidade surpreendente.",
+    time: "hÃ¡ 16 horas",
+    text: "Comprei a vermelha e ficou show! Os vizinhos jÃ¡ querem saber onde comprei. Qualidade surpreendente.",
     photo: "",
     stars: 5
 }, {
     name: "Renata K.",
     avatar: "/images/scooter/avatar-02.webp",
-    time: "há 17 horas",
-    text: "Uso pra ir ao trabalho e pra passear com meu cachorro (ele adora!). Bateria dura bastante. ❤️",
+    time: "hÃ¡ 17 horas",
+    text: "Uso pra ir ao trabalho e pra passear com meu cachorro (ele adora!). Bateria dura bastante. â¤ï¸",
     photo: "",
     stars: 4
 }, {
     name: "Felipe A.",
     avatar: "/images/scooter/avatar-05.webp",
-    time: "há 18 horas",
-    text: "Já é minha segunda compra aqui. A primeira foi pra mim, essa pro meu sogro. Loja confiável demais!",
+    time: "hÃ¡ 18 horas",
+    text: "JÃ¡ Ã© minha segunda compra aqui. A primeira foi pra mim, essa pro meu sogro. Loja confiÃ¡vel demais!",
     photo: "",
     stars: 5
 }, {
-    name: "Natália S.",
+    name: "NatÃ¡lia S.",
     avatar: "/images/scooter/avatar-08.webp",
-    time: "há 19 horas",
-    text: "Scooter perfeita pra quem não tem CNH! Monto e desmonto fácil. Uso todo dia e nunca deu problema.",
+    time: "hÃ¡ 19 horas",
+    text: "Scooter perfeita pra quem nÃ£o tem CNH! Monto e desmonto fÃ¡cil. Uso todo dia e nunca deu problema.",
     photo: "",
     stars: 5
 }, {
-    name: "André L.",
+    name: "AndrÃ© L.",
     avatar: "/images/scooter/avatar-11.webp",
-    time: "há 20 horas",
-    text: "Produto excelente! Freios a disco funcionam muito bem e o farol LED ilumina demais à noite. Seguro!",
+    time: "hÃ¡ 20 horas",
+    text: "Produto excelente! Freios a disco funcionam muito bem e o farol LED ilumina demais Ã  noite. Seguro!",
     photo: "",
     stars: 5
 }, {
     name: "Cristina B.",
     avatar: "/images/scooter/avatar-10.webp",
-    time: "há 21 horas",
-    text: "Melhor custo-benefício que já vi. Paguei R$ 99 e tenho um veículo que me leva a qualquer lugar. 🙌",
+    time: "hÃ¡ 21 horas",
+    text: "Melhor custo-benefÃ­cio que jÃ¡ vi. Paguei R$ 99 e tenho um veÃ­culo que me leva a qualquer lugar. ðŸ™Œ",
     photo: "",
     stars: 5
 }, {
     name: "Wagner M.",
     avatar: "/images/scooter/avatar-06.webp",
-    time: "há 22 horas",
-    text: "Chega bem embalada, com manual em português. Montei sozinho em 20 minutos. Muito prática!",
+    time: "hÃ¡ 22 horas",
+    text: "Chega bem embalada, com manual em portuguÃªs. Montei sozinho em 20 minutos. Muito prÃ¡tica!",
     photo: "",
     stars: 5
 }];
@@ -30528,7 +30528,7 @@ function lE({open: e, onClose: t}) {
                 children: [n.jsxs("div", {
                     children: [n.jsx("h2", {
                         className: "font-bold text-sm text-gray-900",
-                        children: "Avaliações (2.847)"
+                        children: "AvaliaÃ§Ãµes (2.847)"
                     }), n.jsxs("div", {
                         className: "flex items-center gap-1 mt-0.5",
                         children: [n.jsx("div", {
@@ -30579,7 +30579,7 @@ function lE({open: e, onClose: t}) {
                             })]
                         }), n.jsx("span", {
                             className: "text-[9px] text-green-600 bg-green-50 px-2 py-0.5 rounded-full font-medium",
-                            children: "✓ Verificada"
+                            children: "âœ“ Verificada"
                         })]
                     }), n.jsx("div", {
                         className: "flex items-center gap-0.5 mb-1.5",
@@ -30602,7 +30602,7 @@ function lE({open: e, onClose: t}) {
                         className: "w-4 h-4 text-green-500"
                     }), n.jsx("span", {
                         className: "text-[11px] text-green-600 font-medium",
-                        children: "Todas as avaliações são verificadas"
+                        children: "Todas as avaliaÃ§Ãµes sÃ£o verificadas"
                     })]
                 })]
             })]
@@ -30649,15 +30649,15 @@ const Tu = {
   , Au = [{
     name: "Fernanda C.",
     avatar: "/images/scooter/avatar-01.webp",
-    time: "há 23 min",
+    time: "hÃ¡ 23 min",
     color: "Preta",
-    text: "Melhor compra que fiz! Economizo muito com combustível e chego rápido no trabalho. Recomendo demais!",
+    text: "Melhor compra que fiz! Economizo muito com combustÃ­vel e chego rÃ¡pido no trabalho. Recomendo demais!",
     photo: "/images/scooter/review-4.webp",
     likes: 234
 }, {
     name: "Carlos M.",
     avatar: "/images/scooter/avatar-05.webp",
-    time: "há 41 min",
+    time: "hÃ¡ 41 min",
     color: "Branca",
     text: "Scooter sensacional! Uso para ir ao trabalho e passeio. Motor potente e bateria dura o dia todo.",
     photo: "/images/scooter/review-5.webp",
@@ -30665,46 +30665,46 @@ const Tu = {
 }, {
     name: "Juliana C.",
     avatar: "/images/scooter/avatar-02.webp",
-    time: "há 50 min",
+    time: "hÃ¡ 50 min",
     color: "Azul",
-    text: "Produto bom, porém a entrega demorou um pouco mais do que esperado. Mas a scooter em si é excelente.",
+    text: "Produto bom, porÃ©m a entrega demorou um pouco mais do que esperado. Mas a scooter em si Ã© excelente.",
     photo: "/images/scooter/review-3.webp",
     likes: 156
 }, {
     name: "Rafael O.",
     avatar: "/images/scooter/avatar-03.webp",
-    time: "há 1 hora",
+    time: "hÃ¡ 1 hora",
     color: "Preta",
-    text: "Não precisa de CNH e economizo uma fortuna! Motor de 1000W é muito potente, sobe ladeira tranquilo. Super silenciosa também.",
+    text: "NÃ£o precisa de CNH e economizo uma fortuna! Motor de 1000W Ã© muito potente, sobe ladeira tranquilo. Super silenciosa tambÃ©m.",
     photo: "/images/scooter/review-1.webp",
     likes: 198
 }, {
     name: "Amanda S.",
     avatar: "/images/scooter/avatar-08.webp",
-    time: "há 1 hora",
+    time: "hÃ¡ 1 hora",
     color: "Vermelha",
-    text: "Chegou super bem embalada e a montagem é simples. Já estou usando para ir ao trabalho, economia absurda! 😍",
+    text: "Chegou super bem embalada e a montagem Ã© simples. JÃ¡ estou usando para ir ao trabalho, economia absurda! ðŸ˜",
     photo: "/images/scooter/review-2.webp",
     likes: 176
 }]
   , cE = [{
     q: "Precisa de CNH para pilotar?",
-    a: "Não! A scooter atinge velocidade máxima de 30km/h, se enquadrando como ciclomotor que dispensa habilitação em vias urbanas."
+    a: "NÃ£o! A scooter atinge velocidade mÃ¡xima de 30km/h, se enquadrando como ciclomotor que dispensa habilitaÃ§Ã£o em vias urbanas."
 }, {
     q: "Qual a autonomia da bateria?",
-    a: "Até 60km com uma única carga completa (varia conforme peso do condutor e tipo de terreno)."
+    a: "AtÃ© 60km com uma Ãºnica carga completa (varia conforme peso do condutor e tipo de terreno)."
 }, {
     q: "Quanto tempo demora para carregar?",
     a: "Carregamento completo em 6 a 8 horas na tomada convencional 110/220V."
 }, {
     q: "Suporta duas pessoas?",
-    a: "Sim! A scooter possui 2 lugares com banco confortável e apoio para os pés do passageiro."
+    a: "Sim! A scooter possui 2 lugares com banco confortÃ¡vel e apoio para os pÃ©s do passageiro."
 }, {
-    q: "O produto é original e tem garantia?",
+    q: "O produto Ã© original e tem garantia?",
     a: "Sim, produto 100% original com nota fiscal e garantia de 12 meses."
 }, {
     q: "Como funciona a entrega?",
-    a: "Enviamos para todo o Brasil via transportadora. Prazo estimado de 4 a 8 dias úteis."
+    a: "Enviamos para todo o Brasil via transportadora. Prazo estimado de 4 a 8 dias Ãºteis."
 }]
   , Wg = p.memo( ({className: e="text-white"}) => {
     const [t,r] = p.useState(5506);
@@ -30824,7 +30824,7 @@ const Tu = {
             try {
                 const _e = await (await fetch(`https://viacep.com.br/ws/${Y}/json/`)).json();
                 if (_e.erro)
-                    xe.error("CEP não encontrado");
+                    xe.error("CEP nÃ£o encontrado");
                 else {
                     const ie = {
                         street: _e.logradouro || "",
@@ -30846,8 +30846,8 @@ const Tu = {
     }
       , ve = D => {
         if (Ts[D].soldOut) {
-            xe.error("Essa cor está esgotada 😢", {
-                description: "Escolha outra cor disponível"
+            xe.error("Essa cor estÃ¡ esgotada ðŸ˜¢", {
+                description: "Escolha outra cor disponÃ­vel"
             });
             return
         }
@@ -30866,7 +30866,7 @@ const Tu = {
         const D = Ts[a];
         t.addItem({
             id: `scooter-tui-${D.name.toLowerCase()}`,
-            name: `Scooter Elétrica TUI 1000W - ${D.name}`,
+            name: `Scooter ElÃ©trica TUI 1000W - ${D.name}`,
             price: 99.37,
             oldPrice: 897,
             image: D.img
@@ -30936,7 +30936,7 @@ const Tu = {
                 className: "flex justify-center gap-1.5 py-2",
                 children: i.map( (D, Y) => n.jsx("button", {
                     onClick: () => U(Y),
-                    className: `h-1.5 rounded-full transition-all duration-300 ${Y === r ? "bg-[#ff5000] w-4" : "bg-gray-300 w-1.5"}`
+                    className: `h-1.5 rounded-full transition-all duration-300 ${Y === r ? "bg-[#ff6a00] w-4" : "bg-gray-300 w-1.5"}`
                 }, Y))
             })]
         }), n.jsxs("div", {
@@ -30966,7 +30966,7 @@ const Tu = {
                             className: "w-3 h-3"
                         }), n.jsx("span", {
                             className: "font-semibold underline",
-                            children: "Oferta Relâmpago"
+                            children: "Oferta RelÃ¢mpago"
                         })]
                     }), n.jsxs("div", {
                         className: "text-white text-xs mt-1",
@@ -30978,7 +30978,7 @@ const Tu = {
             className: "px-4 mt-3 bg-white py-3",
             children: [n.jsx("h1", {
                 className: "font-bold text-gray-900 text-base leading-tight",
-                children: "Scooter Elétrica TUI 1000W | 2 Lugares | Sem CNH | Autonomia 60km"
+                children: "Scooter ElÃ©trica TUI 1000W | 2 Lugares | Sem CNH | Autonomia 60km"
             }), n.jsxs("div", {
                 className: "flex items-center gap-2 mt-2",
                 children: [n.jsx(ot, {
@@ -31011,10 +31011,10 @@ const Tu = {
                             className: "flex items-center gap-2",
                             children: [n.jsx("span", {
                                 className: "text-green-500 text-xs font-bold",
-                                children: "Frete grátis"
+                                children: "Frete grÃ¡tis"
                             }), n.jsx("span", {
                                 className: "text-gray-400 text-xs",
-                                children: "Receba até 12–15 de abr"
+                                children: "Receba atÃ© 12â€“15 de abr"
                             })]
                         }), n.jsx("span", {
                             className: "text-gray-400 text-xs line-through",
@@ -31028,8 +31028,8 @@ const Tu = {
                 className: "mt-2 pt-2 border-t border-gray-100 text-xs text-gray-600",
                 children: [n.jsx("span", {
                     className: "text-green-600 font-semibold",
-                    children: "✓ Entrega em 3 dias úteis"
-                }), " — ", R.street, ", ", R.neighborhood, ", ", R.city, "/", R.state]
+                    children: "âœ“ Entrega em 3 dias Ãºteis"
+                }), " â€” ", R.street, ", ", R.neighborhood, ", ", R.city, "/", R.state]
             })]
         }), F && n.jsxs("div", {
             className: "mx-4 mt-1 p-3 rounded-lg border border-gray-100 bg-white",
@@ -31044,20 +31044,20 @@ const Tu = {
                     value: O,
                     onChange: D => ce(D.target.value),
                     placeholder: "00000-000",
-                    className: "flex-1 px-3 py-2 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#ff5000]",
+                    className: "flex-1 px-3 py-2 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#ff6a00]",
                     maxLength: 9,
                     onClick: D => D.stopPropagation()
                 }), G && n.jsx("div", {
                     className: "flex items-center",
                     children: n.jsx("div", {
-                        className: "w-5 h-5 border-2 border-gray-300 border-t-[#ff5000] rounded-full animate-spin"
+                        className: "w-5 h-5 border-2 border-gray-300 border-t-[#ff6a00] rounded-full animate-spin"
                     })
                 })]
             }), R && n.jsxs("div", {
                 className: "mt-3 p-2 bg-green-50 rounded-lg",
                 children: [n.jsx("p", {
                     className: "text-xs text-green-700 font-semibold mb-1",
-                    children: "🚚 Frete Grátis — Chega em 3 dias úteis"
+                    children: "ðŸšš Frete GrÃ¡tis â€” Chega em 3 dias Ãºteis"
                 }), n.jsxs("p", {
                     className: "text-xs text-gray-600",
                     children: [R.street, ", ", R.neighborhood]
@@ -31074,13 +31074,13 @@ const Tu = {
                     onClick: () => ve(Y),
                     className: `flex flex-col items-center gap-1 relative flex-shrink-0 ${D.soldOut ? "opacity-50 grayscale" : ""}`,
                     children: [D.tag && n.jsx("span", {
-                        className: `text-[9px] font-bold text-white px-1.5 py-0.5 rounded-sm z-10 mb-1 ${D.soldOut ? "bg-gray-400" : "bg-[#ff5000]"}`,
+                        className: `text-[9px] font-bold text-white px-1.5 py-0.5 rounded-sm z-10 mb-1 ${D.soldOut ? "bg-gray-400" : "bg-[#ff6a00]"}`,
                         children: D.tag
                     }), !D.tag && n.jsx("span", {
                         className: "text-[9px] px-1.5 py-0.5 invisible mb-1",
                         children: "-"
                     }), n.jsx("div", {
-                        className: `w-20 h-20 rounded-lg border-2 overflow-hidden ${a === Y ? "border-[#ff5000]" : "border-gray-200"}`,
+                        className: `w-20 h-20 rounded-lg border-2 overflow-hidden ${a === Y ? "border-[#ff6a00]" : "border-gray-200"}`,
                         children: n.jsx("img", {
                             src: D.img,
                             alt: D.name,
@@ -31102,13 +31102,13 @@ const Tu = {
                     className: "w-4 h-4 text-green-500"
                 }), n.jsx("span", {
                     className: "text-gray-900 text-sm font-semibold",
-                    children: "Proteção do cliente"
+                    children: "ProteÃ§Ã£o do cliente"
                 }), n.jsx(cs, {
                     className: "w-4 h-4 text-gray-400 ml-auto"
                 })]
             }), n.jsx("div", {
                 className: "grid grid-cols-2 gap-2",
-                children: ["Devolução gratuita", "Reembolso automático", "Pagamento seguro", "Reembolso automático"].map( (D, Y) => n.jsxs("div", {
+                children: ["DevoluÃ§Ã£o gratuita", "Reembolso automÃ¡tico", "Pagamento seguro", "Reembolso automÃ¡tico"].map( (D, Y) => n.jsxs("div", {
                     className: "flex items-center gap-1.5",
                     children: [n.jsx(Ne, {
                         className: "w-3 h-3 text-green-500"
@@ -31146,7 +31146,7 @@ const Tu = {
                         })]
                     }), n.jsx("span", {
                         className: "text-[10px] text-green-500 font-medium",
-                        children: "Em uso ✓"
+                        children: "Em uso âœ“"
                     })]
                 }, Y))
             })]
@@ -31154,13 +31154,13 @@ const Tu = {
             className: "mx-4 mt-4 bg-white rounded-lg border border-gray-100 p-4",
             children: [n.jsx("h2", {
                 className: "font-bold text-gray-900 text-sm mb-1",
-                children: "Isso é para você se:"
+                children: "Isso Ã© para vocÃª se:"
             }), n.jsx("p", {
                 className: "text-xs text-gray-500 mb-3",
-                children: "Se você se identificou com algum desses pontos, a Scooter TUI é perfeita para você"
+                children: "Se vocÃª se identificou com algum desses pontos, a Scooter TUI Ã© perfeita para vocÃª"
             }), n.jsx("div", {
                 className: "space-y-2",
-                children: ["Você perde horas no trânsito todos os dias", "Gasta muito com combustível e estacionamento", "Quer uma mobilidade prática e econômica", "Não quer depender de CNH para se locomover"].map( (D, Y) => n.jsxs("div", {
+                children: ["VocÃª perde horas no trÃ¢nsito todos os dias", "Gasta muito com combustÃ­vel e estacionamento", "Quer uma mobilidade prÃ¡tica e econÃ´mica", "NÃ£o quer depender de CNH para se locomover"].map( (D, Y) => n.jsxs("div", {
                     className: "flex items-center gap-2 p-2 bg-green-50 rounded-lg",
                     children: [n.jsx(Ne, {
                         className: "w-4 h-4 text-green-500 flex-shrink-0"
@@ -31174,11 +31174,11 @@ const Tu = {
             className: "mx-4 mt-4 bg-white rounded-lg border border-gray-100 p-4",
             children: [n.jsx("h2", {
                 className: "font-bold text-gray-900 text-sm mb-1",
-                children: "Veja a diferença na sua rotina"
+                children: "Veja a diferenÃ§a na sua rotina"
             }), n.jsxs("p", {
                 className: "text-xs text-gray-500 mb-3",
-                children: ["Chega de gastar fortunas com combustível. Com a Scooter TUI, você economiza até ", n.jsx("span", {
-                    className: "text-[#ff5000] font-bold",
+                children: ["Chega de gastar fortunas com combustÃ­vel. Com a Scooter TUI, vocÃª economiza atÃ© ", n.jsx("span", {
+                    className: "text-[#ff6a00] font-bold",
                     children: "R$ 7.000 por ano"
                 }), " e se locomove com total praticidade."]
             }), n.jsxs("div", {
@@ -31187,11 +31187,11 @@ const Tu = {
                     className: "bg-gray-50 rounded-lg p-3",
                     children: [n.jsx("p", {
                         className: "text-xs font-bold text-gray-700 mb-2",
-                        children: "⛽ GASTO MENSAL COM COMBUSTÍVEL"
+                        children: "â›½ GASTO MENSAL COM COMBUSTÃVEL"
                     }), n.jsxs("div", {
                         className: "flex justify-between text-xs text-gray-600 mb-1",
                         children: [n.jsx("span", {
-                            children: "→ Carro/Moto"
+                            children: "â†’ Carro/Moto"
                         }), n.jsx("span", {
                             className: "font-semibold",
                             children: "R$ 600"
@@ -31207,7 +31207,7 @@ const Tu = {
                     }), n.jsxs("div", {
                         className: "flex justify-between text-xs text-gray-600 mb-1",
                         children: [n.jsx("span", {
-                            children: "→ Scooter TUI"
+                            children: "â†’ Scooter TUI"
                         }), n.jsx("span", {
                             className: "font-semibold",
                             children: "R$ 15"
@@ -31224,18 +31224,18 @@ const Tu = {
                         className: "flex justify-center mt-1",
                         children: n.jsx("span", {
                             className: "text-xs font-bold text-green-600 bg-green-50 px-3 py-1 rounded-full",
-                            children: "💰 Economia de R$ 585/mês"
+                            children: "ðŸ’° Economia de R$ 585/mÃªs"
                         })
                     })]
                 }), n.jsxs("div", {
                     className: "bg-gray-50 rounded-lg p-3",
                     children: [n.jsx("p", {
                         className: "text-xs font-bold text-gray-700 mb-2",
-                        children: "🔧 MANUTENÇÃO ANUAL"
+                        children: "ðŸ”§ MANUTENÃ‡ÃƒO ANUAL"
                     }), n.jsxs("div", {
                         className: "flex justify-between text-xs text-gray-600 mb-1",
                         children: [n.jsx("span", {
-                            children: "→ Carro/Moto"
+                            children: "â†’ Carro/Moto"
                         }), n.jsx("span", {
                             className: "font-semibold",
                             children: "R$ 3.000"
@@ -31251,7 +31251,7 @@ const Tu = {
                     }), n.jsxs("div", {
                         className: "flex justify-between text-xs text-gray-600 mb-1",
                         children: [n.jsx("span", {
-                            children: "→ Scooter TUI"
+                            children: "â†’ Scooter TUI"
                         }), n.jsx("span", {
                             className: "font-semibold",
                             children: "R$ 200"
@@ -31268,7 +31268,7 @@ const Tu = {
                         className: "flex justify-center mt-1",
                         children: n.jsx("span", {
                             className: "text-xs font-bold text-green-600 bg-green-50 px-3 py-1 rounded-full",
-                            children: "💰 Economia de R$ 2.800/ano"
+                            children: "ðŸ’° Economia de R$ 2.800/ano"
                         })
                     })]
                 }), n.jsxs("div", {
@@ -31281,20 +31281,20 @@ const Tu = {
                         children: "R$ 7.020"
                     }), n.jsx("p", {
                         className: "text-[11px] text-gray-500",
-                        children: "Sem CNH · Sem IPVA · Sem seguro obrigatório"
+                        children: "Sem CNH Â· Sem IPVA Â· Sem seguro obrigatÃ³rio"
                     })]
                 }), n.jsxs("p", {
                     className: "text-xs text-gray-600 text-center font-medium",
-                    children: ["⚡ ", n.jsx("strong", {
+                    children: ["âš¡ ", n.jsx("strong", {
                         children: "Carregue na tomada de casa"
-                    }), " — carga completa por menos de R$ 1"]
+                    }), " â€” carga completa por menos de R$ 1"]
                 })]
             })]
         }), n.jsxs("div", {
             className: "mx-4 mt-4 bg-white rounded-lg border border-gray-100 p-4",
             children: [n.jsx("h2", {
                 className: "font-bold text-gray-900 text-sm text-center mb-1",
-                children: "📦 VEJA COMO ELA CHEGA EM CASA"
+                children: "ðŸ“¦ VEJA COMO ELA CHEGA EM CASA"
             }), n.jsx("p", {
                 className: "text-xs text-gray-500 text-center mb-3",
                 children: "Assista o unboxing completo"
@@ -31319,12 +31319,12 @@ const Tu = {
                 className: "relative w-full rounded-xl overflow-hidden group",
                 children: [n.jsx("img", {
                     src: "/images/scooter/cor-preta.webp",
-                    alt: "Veja o vídeo",
+                    alt: "Veja o vÃ­deo",
                     className: "w-full aspect-square object-contain bg-gray-50"
                 }), n.jsxs("div", {
                     className: "absolute inset-0 bg-black/30 flex flex-col items-center justify-center gap-2 group-hover:bg-black/40 transition-colors",
                     children: [n.jsx("div", {
-                        className: "w-16 h-16 rounded-full bg-[#ff5000] flex items-center justify-center shadow-lg",
+                        className: "w-16 h-16 rounded-full bg-[#ff6a00] flex items-center justify-center shadow-lg",
                         children: n.jsx("svg", {
                             viewBox: "0 0 24 24",
                             fill: "white",
@@ -31349,19 +31349,19 @@ const Tu = {
                 children: [{
                     step: 1,
                     title: "Carregue a bateria",
-                    desc: "Conecte na tomada comum 110/220V e carregue em até 8 horas."
+                    desc: "Conecte na tomada comum 110/220V e carregue em atÃ© 8 horas."
                 }, {
                     step: 2,
                     title: "Ligue e acelere",
-                    desc: "Gire a chave, suba na scooter e acelere com o acelerador no guidão."
+                    desc: "Gire a chave, suba na scooter e acelere com o acelerador no guidÃ£o."
                 }, {
                     step: 3,
                     title: "Aproveite o trajeto",
-                    desc: "Percorra até 60km com uma única carga, sem gasolina e sem CNH."
+                    desc: "Percorra atÃ© 60km com uma Ãºnica carga, sem gasolina e sem CNH."
                 }].map(D => n.jsxs("div", {
                     className: "flex gap-3 items-start",
                     children: [n.jsx("div", {
-                        className: "w-7 h-7 rounded-full bg-[#ff5000] text-white flex items-center justify-center text-sm font-bold flex-shrink-0",
+                        className: "w-7 h-7 rounded-full bg-[#ff6a00] text-white flex items-center justify-center text-sm font-bold flex-shrink-0",
                         children: D.step
                     }), n.jsxs("div", {
                         children: [n.jsx("p", {
@@ -31378,7 +31378,7 @@ const Tu = {
             className: "mx-4 mt-4",
             children: n.jsx("img", {
                 src: "/images/scooter/scooter-info.webp",
-                alt: "Scooter TUI - Não precisa de CNH, velocidade máxima 30km/h, autonomia 60km",
+                alt: "Scooter TUI - NÃ£o precisa de CNH, velocidade mÃ¡xima 30km/h, autonomia 60km",
                 className: "w-full rounded-lg",
                 loading: "lazy"
             })
@@ -31388,7 +31388,7 @@ const Tu = {
                 className: "flex items-center justify-between mb-3",
                 children: [n.jsx("h2", {
                     className: "font-bold text-gray-900 text-sm",
-                    children: "Avaliações (2.847)"
+                    children: "AvaliaÃ§Ãµes (2.847)"
                 }), n.jsx("button", {
                     onClick: () => L(!0),
                     className: "text-blue-500 text-xs",
@@ -31467,7 +31467,7 @@ const Tu = {
                                     children: D.name
                                 }), n.jsx("span", {
                                     className: "text-[10px] text-green-500",
-                                    children: "✓ Compra verificada"
+                                    children: "âœ“ Compra verificada"
                                 })]
                             }), n.jsx("span", {
                                 className: "text-[10px] text-gray-400",
@@ -31483,7 +31483,7 @@ const Tu = {
                         }, ne))
                     }), n.jsxs("p", {
                         className: "text-[10px] text-gray-400 mb-1",
-                        children: ["Variação: ", D.color]
+                        children: ["VariaÃ§Ã£o: ", D.color]
                     }), n.jsx("p", {
                         className: "text-xs text-gray-600",
                         children: D.text
@@ -31503,7 +31503,7 @@ const Tu = {
                             className: "flex items-center gap-1 transition-all",
                             children: [n.jsx("svg", {
                                 viewBox: "0 0 24 24",
-                                className: `w-4 h-4 transition-all duration-300 ${N[D.name] ? "fill-[#ff5000] text-[#ff5000] scale-125" : "fill-none text-gray-400 stroke-current"}`,
+                                className: `w-4 h-4 transition-all duration-300 ${N[D.name] ? "fill-[#ff6a00] text-[#ff6a00] scale-125" : "fill-none text-gray-400 stroke-current"}`,
                                 style: {
                                     strokeWidth: N[D.name] ? 0 : 2
                                 },
@@ -31511,7 +31511,7 @@ const Tu = {
                                     d: "M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
                                 })
                             }), n.jsx("span", {
-                                className: `transition-colors ${N[D.name] ? "text-[#ff5000] font-semibold" : ""}`,
+                                className: `transition-colors ${N[D.name] ? "text-[#ff6a00] font-semibold" : ""}`,
                                 children: S[D.name]
                             })]
                         }), n.jsx("span", {
@@ -31524,7 +31524,7 @@ const Tu = {
             className: "mx-4 mt-4 bg-white rounded-lg border border-gray-100 p-4",
             children: [n.jsx("h3", {
                 className: "font-bold text-gray-900 text-sm mb-3",
-                children: "Informações da Loja"
+                children: "InformaÃ§Ãµes da Loja"
             }), n.jsxs("div", {
                 className: "flex items-center gap-3",
                 children: [n.jsx("img", {
@@ -31539,16 +31539,16 @@ const Tu = {
                         children: "Garimpos de Abril"
                     }), n.jsx("p", {
                         className: "text-[10px] text-green-500",
-                        children: "Online • Responde rápido"
+                        children: "Online â€¢ Responde rÃ¡pido"
                     })]
                 }), n.jsx("button", {
                     onClick: () => {
                         y(D => !D),
-                        xe.success(x ? "Você deixou de seguir a loja" : "Você está seguindo a loja!")
+                        xe.success(x ? "VocÃª deixou de seguir a loja" : "VocÃª estÃ¡ seguindo a loja!")
                     }
                     ,
-                    className: `px-4 py-1.5 rounded-full text-xs font-semibold transition-all ${x ? "bg-[#ff5000] text-white" : "border border-[#ff5000] text-[#ff5000]"}`,
-                    children: x ? "Seguindo ✓" : "Seguir"
+                    className: `px-4 py-1.5 rounded-full text-xs font-semibold transition-all ${x ? "bg-[#ff6a00] text-white" : "border border-[#ff6a00] text-[#ff6a00]"}`,
+                    children: x ? "Seguindo âœ“" : "Seguir"
                 })]
             }), n.jsxs("div", {
                 className: "flex items-center justify-around mt-3 pt-3 border-t border-gray-100",
@@ -31559,7 +31559,7 @@ const Tu = {
                         children: "98%"
                     }), n.jsx("p", {
                         className: "text-[10px] text-gray-400",
-                        children: "Avaliação"
+                        children: "AvaliaÃ§Ã£o"
                     })]
                 }), n.jsxs("div", {
                     className: "text-center",
@@ -31588,43 +31588,43 @@ const Tu = {
                 children: "Sobre o produto"
             }), n.jsx("p", {
                 className: "text-xs text-gray-600 leading-relaxed mb-3",
-                children: "Chegou a sua oportunidade de ter uma scooter elétrica potente, econômica e prática no dia a dia!"
+                children: "Chegou a sua oportunidade de ter uma scooter elÃ©trica potente, econÃ´mica e prÃ¡tica no dia a dia!"
             }), n.jsx("p", {
                 className: "text-xs text-gray-600 leading-relaxed mb-3",
-                children: "A Scooter Elétrica TUI com motor de 1000W é ideal para quem busca mobilidade urbana com conforto e economia. Com autonomia de até 60km e velocidade máxima de 45km/h, você se desloca pela cidade sem depender de combustível e sem necessidade de CNH."
+                children: "A Scooter ElÃ©trica TUI com motor de 1000W Ã© ideal para quem busca mobilidade urbana com conforto e economia. Com autonomia de atÃ© 60km e velocidade mÃ¡xima de 45km/h, vocÃª se desloca pela cidade sem depender de combustÃ­vel e sem necessidade de CNH."
             }), n.jsxs("div", {
                 className: "text-xs text-gray-600 leading-relaxed space-y-1",
                 children: [n.jsx("p", {
                     className: "font-semibold",
-                    children: "✅ VANTAGENS:"
+                    children: "âœ… VANTAGENS:"
                 }), n.jsx("p", {
-                    children: "• Motor potente de 1000W – sobe ladeiras com facilidade"
+                    children: "â€¢ Motor potente de 1000W â€“ sobe ladeiras com facilidade"
                 }), n.jsx("p", {
-                    children: "• 2 lugares – leve um acompanhante com total segurança"
+                    children: "â€¢ 2 lugares â€“ leve um acompanhante com total seguranÃ§a"
                 }), n.jsx("p", {
-                    children: "• Sem necessidade de CNH – prática e acessível"
+                    children: "â€¢ Sem necessidade de CNH â€“ prÃ¡tica e acessÃ­vel"
                 }), n.jsx("p", {
-                    children: "• Bateria removível – carregue em qualquer tomada"
+                    children: "â€¢ Bateria removÃ­vel â€“ carregue em qualquer tomada"
                 }), n.jsx("p", {
-                    children: "• Freios a disco dianteiro e traseiro"
+                    children: "â€¢ Freios a disco dianteiro e traseiro"
                 }), n.jsx("p", {
-                    children: "• Farol LED de alta luminosidade"
+                    children: "â€¢ Farol LED de alta luminosidade"
                 }), n.jsx("p", {
-                    children: "• Painel digital com velocímetro e indicador de bateria"
+                    children: "â€¢ Painel digital com velocÃ­metro e indicador de bateria"
                 })]
             }), n.jsxs("div", {
                 className: "text-xs text-gray-600 leading-relaxed space-y-1 mt-3",
                 children: [n.jsx("p", {
                     className: "font-semibold",
-                    children: "🔋 AUTONOMIA:"
+                    children: "ðŸ”‹ AUTONOMIA:"
                 }), n.jsx("p", {
-                    children: "Até 60km com uma única carga completa (varia conforme peso e terreno)."
+                    children: "AtÃ© 60km com uma Ãºnica carga completa (varia conforme peso e terreno)."
                 })]
             }), n.jsxs("div", {
                 className: "text-xs text-gray-600 leading-relaxed space-y-1 mt-3",
                 children: [n.jsx("p", {
                     className: "font-semibold",
-                    children: "⚡ RECARGA:"
+                    children: "âš¡ RECARGA:"
                 }), n.jsx("p", {
                     children: "Carregamento completo em 6-8 horas na tomada convencional."
                 })]
@@ -31632,19 +31632,19 @@ const Tu = {
                 className: "text-xs text-gray-600 leading-relaxed space-y-1 mt-3",
                 children: [n.jsx("p", {
                     className: "font-semibold",
-                    children: "📦 O QUE VEM NA CAIXA:"
+                    children: "ðŸ“¦ O QUE VEM NA CAIXA:"
                 }), n.jsx("p", {
-                    children: "• 1x Scooter Elétrica TUI 1000W"
+                    children: "â€¢ 1x Scooter ElÃ©trica TUI 1000W"
                 }), n.jsx("p", {
-                    children: "• 1x Bateria removível de lítio"
+                    children: "â€¢ 1x Bateria removÃ­vel de lÃ­tio"
                 }), n.jsx("p", {
-                    children: "• 1x Carregador bivolt"
+                    children: "â€¢ 1x Carregador bivolt"
                 }), n.jsx("p", {
-                    children: "• 1x Espelho retrovisor (par)"
+                    children: "â€¢ 1x Espelho retrovisor (par)"
                 }), n.jsx("p", {
-                    children: "• 1x Manual de instruções em português"
+                    children: "â€¢ 1x Manual de instruÃ§Ãµes em portuguÃªs"
                 }), n.jsx("p", {
-                    children: "• Nota Fiscal"
+                    children: "â€¢ Nota Fiscal"
                 })]
             })]
         }), n.jsxs("div", {
@@ -31693,13 +31693,13 @@ const Tu = {
                 })]
             }), n.jsxs("button", {
                 onClick: ae,
-                className: "flex-1 mx-2 my-2 py-3 rounded-lg bg-[#ff5000] text-white font-semibold text-sm text-center",
+                className: "flex-1 mx-2 my-2 py-3 rounded-lg bg-[#ff6a00] text-white font-semibold text-sm text-center",
                 children: [n.jsx("span", {
                     className: "block text-sm font-bold",
                     children: "R$ 99,37"
                 }), n.jsx("span", {
                     className: "block text-[10px] font-normal",
-                    children: "Comprar agora | Frete grátis"
+                    children: "Comprar agora | Frete grÃ¡tis"
                 })]
             })]
         }), d && n.jsxs(n.Fragment, {
@@ -31725,9 +31725,9 @@ const Tu = {
                     }), n.jsxs("div", {
                         children: [n.jsx("p", {
                             className: "text-sm font-bold text-gray-900",
-                            children: "Scooter Elétrica"
+                            children: "Scooter ElÃ©trica"
                         }), n.jsx("p", {
-                            className: "text-lg font-black text-[#ff5000]",
+                            className: "text-lg font-black text-[#ff6a00]",
                             children: "R$ 99,37"
                         }), n.jsx("p", {
                             className: "text-xs text-gray-400 line-through",
@@ -31750,13 +31750,13 @@ const Tu = {
                                 className: "flex flex-col items-center gap-1 flex-1",
                                 onClick: () => o(ne),
                                 children: [D.tag ? n.jsx("span", {
-                                    className: "text-[9px] font-bold px-2 py-0.5 rounded-md bg-[#ff5000] text-white whitespace-nowrap mb-1",
+                                    className: "text-[9px] font-bold px-2 py-0.5 rounded-md bg-[#ff6a00] text-white whitespace-nowrap mb-1",
                                     children: D.tag
                                 }) : n.jsx("span", {
                                     className: "text-[9px] px-2 py-0.5 invisible mb-1",
                                     children: "-"
                                 }), n.jsxs("div", {
-                                    className: `w-20 h-20 rounded-xl overflow-hidden border-2 relative bg-gray-50 p-1.5 ${a === ne ? "border-[#ff5000]" : "border-gray-200"}`,
+                                    className: `w-20 h-20 rounded-xl overflow-hidden border-2 relative bg-gray-50 p-1.5 ${a === ne ? "border-[#ff6a00]" : "border-gray-200"}`,
                                     children: [n.jsx("img", {
                                         src: D.img,
                                         alt: D.name,
@@ -31764,7 +31764,7 @@ const Tu = {
                                         loading: "lazy",
                                         decoding: "async"
                                     }), a === ne && n.jsx("div", {
-                                        className: "absolute top-1 right-1 w-5 h-5 bg-[#ff5000] rounded-full flex items-center justify-center",
+                                        className: "absolute top-1 right-1 w-5 h-5 bg-[#ff6a00] rounded-full flex items-center justify-center",
                                         children: n.jsx(Ne, {
                                             className: "w-3 h-3 text-white"
                                         })
@@ -31787,15 +31787,15 @@ const Tu = {
                     }), n.jsxs("span", {
                         className: "flex items-center gap-1",
                         children: [n.jsx(Kr, {
-                            className: "w-3.5 h-3.5 text-[#ff5000]"
-                        }), " Frete grátis"]
+                            className: "w-3.5 h-3.5 text-[#ff6a00]"
+                        }), " Frete grÃ¡tis"]
                     })]
                 }), n.jsx("div", {
                     className: "px-4 pb-6",
                     children: n.jsx("button", {
                         onClick: fe,
-                        className: "w-full py-4 rounded-xl bg-[#ff5000] text-white font-bold text-base",
-                        children: "Confirmar compra — R$ 99,37"
+                        className: "w-full py-4 rounded-xl bg-[#ff6a00] text-white font-bold text-base",
+                        children: "Confirmar compra â€” R$ 99,37"
                     })
                 })]
             })]
@@ -31815,7 +31815,7 @@ const Tu = {
                         f(null)
                     }
                     ,
-                    children: "✕"
+                    children: "âœ•"
                 }), n.jsx("img", {
                     src: h,
                     alt: "Review ampliada",
@@ -31838,22 +31838,22 @@ const Tu = {
                             className: "w-8 h-8 text-white mx-auto mb-1"
                         }), n.jsx("h2", {
                             className: "text-white font-bold text-lg",
-                            children: "⚡ Oferta Relâmpago"
+                            children: "âš¡ Oferta RelÃ¢mpago"
                         }), n.jsx("p", {
                             className: "text-white/80 text-xs mt-1",
-                            children: "Esta promoção é por tempo limitado!"
+                            children: "Esta promoÃ§Ã£o Ã© por tempo limitado!"
                         })]
                     }), n.jsxs("div", {
                         className: "px-5 py-5 text-center",
                         children: [n.jsxs("p", {
                             className: "text-gray-600 text-sm mb-4",
-                            children: ["O preço promocional de ", n.jsx("span", {
+                            children: ["O preÃ§o promocional de ", n.jsx("span", {
                                 className: "font-bold text-[#ff6a00]",
                                 children: "R$ 99,37"
                             }), " com ", n.jsx("span", {
                                 className: "font-bold",
                                 children: "90% de desconto"
-                            }), " expira quando o timer chegar a zero. Após isso, o valor volta ao original de R$ 897,00."]
+                            }), " expira quando o timer chegar a zero. ApÃ³s isso, o valor volta ao original de R$ 897,00."]
                         }), n.jsxs("div", {
                             className: "bg-gray-50 rounded-xl py-4 px-3 mb-4",
                             children: [n.jsx("p", {
@@ -31867,10 +31867,10 @@ const Tu = {
                             })]
                         }), n.jsx("p", {
                             className: "text-[11px] text-gray-400 mb-4",
-                            children: "Estoque limitado • Sem garantia de reposição"
+                            children: "Estoque limitado â€¢ Sem garantia de reposiÃ§Ã£o"
                         }), n.jsx("button", {
                             onClick: () => b(!1),
-                            className: "w-full py-3 rounded-xl bg-[#ff5000] text-white font-bold text-base",
+                            className: "w-full py-3 rounded-xl bg-[#ff6a00] text-white font-bold text-base",
                             children: "Entendi, quero aproveitar!"
                         })]
                     })]
@@ -31909,18 +31909,18 @@ const Tu = {
   , fE = ["AC", "AL", "AP", "AM", "BA", "CE", "DF", "ES", "GO", "MA", "MT", "MS", "MG", "PA", "PB", "PR", "PE", "PI", "RJ", "RN", "RS", "RO", "RR", "SC", "SP", "SE", "TO"]
   , pE = [{
     id: "free",
-    label: "Frete Grátis",
-    description: "3 a 5 dias úteis",
+    label: "Frete GrÃ¡tis",
+    description: "3 a 5 dias Ãºteis",
     price: 0
 }]
   , gE = [{
     id: "free",
-    label: "Frete Grátis",
-    description: "Entrega em 4 a 6 dias úteis",
+    label: "Frete GrÃ¡tis",
+    description: "Entrega em 4 a 6 dias Ãºteis",
     price: 0
 }]
-  , Ru = ["Felipe", "Ana", "Carlos", "Mariana", "João", "Bruna", "Rafael", "Camila", "Fernanda", "Lucas"]
-  , Ou = ["Porto Alegre/RS", "São Paulo/SP", "Rio de Janeiro/RJ", "Belo Horizonte/MG", "Curitiba/PR", "Salvador/BA", "Brasília/DF"]
+  , Ru = ["Felipe", "Ana", "Carlos", "Mariana", "JoÃ£o", "Bruna", "Rafael", "Camila", "Fernanda", "Lucas"]
+  , Ou = ["Porto Alegre/RS", "SÃ£o Paulo/SP", "Rio de Janeiro/RJ", "Belo Horizonte/MG", "Curitiba/PR", "Salvador/BA", "BrasÃ­lia/DF"]
   , xE = e => {
     const t = e.replace(/\D/g, "");
     if (t.length !== 11 || /^(\d)\1{10}$/.test(t))
@@ -31938,12 +31938,12 @@ const Tu = {
   , bE = e => {
     const t = [];
     return (!e.name.trim() || e.name.trim().split(/\s+/).length < 2) && t.push("Nome completo"),
-    (!e.cpf || !xE(e.cpf)) && t.push("CPF válido"),
+    (!e.cpf || !xE(e.cpf)) && t.push("CPF vÃ¡lido"),
     (!e.email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e.email.trim())) && t.push("E-mail"),
     (!e.phone || e.phone.replace(/\D/g, "").length < 10) && t.push("Telefone"),
     (!e.cep || e.cep.replace(/\D/g, "").length < 8) && t.push("CEP"),
     e.street.trim() || t.push("Rua"),
-    e.number.trim() || t.push("Número"),
+    e.number.trim() || t.push("NÃºmero"),
     e.neighborhood.trim() || t.push("Bairro"),
     e.city.trim() || t.push("Cidade"),
     e.state || t.push("UF"),
@@ -32025,10 +32025,10 @@ const Tu = {
     )
       , i = t.some(j => {
         var k;
-        return /olpks|olpkus|olympikus|tênis|tenis/i.test(j.name) || ((k = j.id) == null ? void 0 : k.startsWith("tenis-")) || typeof j.image == "string" && j.image.includes("/tenis/")
+        return /olpks|olpkus|olympikus|tÃªnis|tenis/i.test(j.name) || ((k = j.id) == null ? void 0 : k.startsWith("tenis-")) || typeof j.image == "string" && j.image.includes("/tenis/")
     }
     )
-      , l = a ? "#3483fa" : o ? "#f97316" : "#ff5000"
+      , l = a ? "#3483fa" : o ? "#f97316" : "#ff6a00"
       , c = "#FFE600"
       , [d,u] = p.useState(1)
       , [h,f] = p.useState(!1)
@@ -32188,7 +32188,7 @@ const Tu = {
             }
         })
     }
-      , E = d === 1 ? "Informações" : "Confirmar e pagar";
+      , E = d === 1 ? "InformaÃ§Ãµes" : "Confirmar e pagar";
     return n.jsx("div", {
         className: "fixed inset-0 bg-gray-50 flex justify-center overflow-hidden",
         style: {
@@ -32257,7 +32257,7 @@ const Tu = {
                                 className: "w-4 h-4 text-gray-600"
                             }), n.jsx("h3", {
                                 className: "text-[14px] font-bold text-gray-800",
-                                children: "Informações pessoais"
+                                children: "InformaÃ§Ãµes pessoais"
                             })]
                         }), n.jsxs("div", {
                             className: "space-y-3.5",
@@ -32273,7 +32273,7 @@ const Tu = {
                                         type: "text",
                                         value: S.name,
                                         onChange: j => T("name", j.target.value),
-                                        placeholder: "João da Silva",
+                                        placeholder: "JoÃ£o da Silva",
                                         className: "flex-1 bg-transparent text-[16px] text-gray-800 placeholder:text-gray-400 outline-none"
                                     })]
                                 })]
@@ -32337,7 +32337,7 @@ const Tu = {
                                 className: "w-4 h-4 text-[var(--ck-accent)]"
                             }), n.jsx("h3", {
                                 className: "text-[14px] font-bold text-gray-800",
-                                children: "Endereço de entrega"
+                                children: "EndereÃ§o de entrega"
                             })]
                         }), n.jsxs("div", {
                             className: "space-y-3.5",
@@ -32375,14 +32375,14 @@ const Tu = {
                                 children: [n.jsxs("div", {
                                     children: [n.jsx("label", {
                                         className: "text-[11px] font-semibold text-gray-500 uppercase tracking-wide",
-                                        children: "Número"
+                                        children: "NÃºmero"
                                     }), n.jsx("div", {
                                         className: "mt-1 border border-gray-200 rounded-lg px-3 py-2.5 bg-gray-50",
                                         children: n.jsx("input", {
                                             type: "text",
                                             value: S.number,
                                             onChange: j => T("number", j.target.value),
-                                            placeholder: "Nº",
+                                            placeholder: "NÂº",
                                             className: "w-full bg-transparent text-[16px] text-gray-800 placeholder:text-gray-400 outline-none"
                                         })
                                     })]
@@ -32466,16 +32466,16 @@ const Tu = {
                                 className: "w-5 h-5 text-[#00b894]"
                             }), n.jsxs("span", {
                                 className: "text-[10px] text-gray-600 font-medium text-center",
-                                children: ["Garantia de", n.jsx("br", {}), "Devolução"]
+                                children: ["Garantia de", n.jsx("br", {}), "DevoluÃ§Ã£o"]
                             })]
                         }), n.jsxs("div", {
                             className: "flex flex-col items-center gap-1",
                             children: [n.jsx("span", {
                                 className: "text-xl",
-                                children: "📦"
+                                children: "ðŸ“¦"
                             }), n.jsxs("span", {
                                 className: "text-[10px] text-gray-600 font-medium text-center",
-                                children: ["Frete", n.jsx("br", {}), "Grátis"]
+                                children: ["Frete", n.jsx("br", {}), "GrÃ¡tis"]
                             })]
                         })]
                     })]
@@ -32550,7 +32550,7 @@ const Tu = {
                             })]
                         }), n.jsx("p", {
                             className: "text-[12px] text-green-600 font-semibold text-center mb-2",
-                            children: "Você ganhou frete grátis!"
+                            children: "VocÃª ganhou frete grÃ¡tis!"
                         }), t.map(j => {
                             var I;
                             const k = Hg(j.id)
@@ -32582,7 +32582,7 @@ const Tu = {
                                                 onClick: () => s(j.id, Math.max(1, j.quantity - 1)),
                                                 className: "w-7 h-7 flex items-center justify-center text-gray-700 hover:bg-gray-100 active:bg-gray-200 text-base font-bold",
                                                 "aria-label": "Diminuir",
-                                                children: "−"
+                                                children: "âˆ’"
                                             }), n.jsx("span", {
                                                 className: "w-8 text-center text-[13px] font-semibold text-gray-800",
                                                 children: j.quantity
@@ -32615,10 +32615,10 @@ const Tu = {
                                     className: `relative block cursor-pointer rounded-2xl p-[2px] transition-all ${k ? "bg-gradient-to-r from-[#00b894] via-[#00d4a3] to-[#00b894] shadow-[0_8px_24px_-8px_rgba(0,184,148,0.6)]" : "bg-gradient-to-r from-[#00b894] via-[#00d4a3] to-[#00b894] shadow-[0_6px_20px_-8px_rgba(0,184,148,0.5)] animate-pulse"}`,
                                     children: [n.jsx("span", {
                                         className: "absolute -top-2.5 left-3 z-10 bg-gradient-to-r from-orange-500 to-red-500 text-white text-[10px] font-extrabold px-2.5 py-0.5 rounded-full tracking-wide shadow-lg flex items-center gap-1",
-                                        children: "🔥 OFERTA RELÂMPAGO"
+                                        children: "ðŸ”¥ OFERTA RELÃ‚MPAGO"
                                     }), n.jsx("span", {
                                         className: "absolute -top-2.5 right-3 z-10 bg-white text-[#00865f] border border-[#00b894] text-[9px] font-extrabold px-2 py-0.5 rounded-full tracking-wide shadow",
-                                        children: "⭐ MAIS ESCOLHIDO"
+                                        children: "â­ MAIS ESCOLHIDO"
                                     }), n.jsx("div", {
                                         className: "rounded-[14px] bg-gradient-to-br from-green-50 via-white to-green-50 p-3",
                                         children: n.jsxs("div", {
@@ -32640,17 +32640,17 @@ const Tu = {
                                                     className: "flex items-center gap-2 flex-wrap",
                                                     children: [n.jsxs("p", {
                                                         className: "text-[14px] font-extrabold text-[#00865f] leading-tight",
-                                                        children: ["🚀 ", j.label]
+                                                        children: ["ðŸš€ ", j.label]
                                                     }), n.jsx("span", {
                                                         className: "text-[9px] bg-[#00b894] text-white px-1.5 py-0.5 rounded font-extrabold tracking-wide",
                                                         children: "RECOMENDADO"
                                                     })]
                                                 }), n.jsx("p", {
                                                     className: "text-[11px] text-gray-700 font-semibold mt-0.5",
-                                                    children: "📦 Chega amanhã na sua casa"
+                                                    children: "ðŸ“¦ Chega amanhÃ£ na sua casa"
                                                 }), n.jsx("p", {
                                                     className: "text-[10px] text-gray-600 mt-0.5",
-                                                    children: "Rastreio prioritário + Embalagem reforçada"
+                                                    children: "Rastreio prioritÃ¡rio + Embalagem reforÃ§ada"
                                                 }), n.jsxs("div", {
                                                     className: "flex items-end justify-between mt-2 pt-2 border-t border-dashed border-[#00b894]/40",
                                                     children: [n.jsxs("div", {
@@ -32660,7 +32660,7 @@ const Tu = {
                                                             children: "de R$ 24,90"
                                                         }), n.jsx("span", {
                                                             className: "text-[10px] text-[#00b894] font-bold mt-0.5",
-                                                            children: "✓ Economize R$ 15,12 (60% OFF)"
+                                                            children: "âœ“ Economize R$ 15,12 (60% OFF)"
                                                         })]
                                                     }), n.jsxs("div", {
                                                         className: "text-right",
@@ -32718,7 +32718,7 @@ const Tu = {
                                         })]
                                     }), n.jsx("span", {
                                         className: `text-[13px] font-bold ${j.price === 0 ? "text-[#00b894]" : "text-gray-700"}`,
-                                        children: j.price === 0 ? "Grátis" : Yr(j.price)
+                                        children: j.price === 0 ? "GrÃ¡tis" : Yr(j.price)
                                     })]
                                 }, j.id)
                             }
@@ -32751,7 +32751,7 @@ const Tu = {
                                         })]
                                     }), n.jsx("p", {
                                         className: "text-[11px] text-gray-500 mt-0.5",
-                                        children: "Aprovação instantânea"
+                                        children: "AprovaÃ§Ã£o instantÃ¢nea"
                                     }), n.jsxs("p", {
                                         className: "text-[12px] font-bold text-[#00b894] mt-0.5",
                                         children: ["Economize ", Yr(M * .04), " pagando no Pix!"]
@@ -32777,7 +32777,7 @@ const Tu = {
                                 children: "Frete"
                             }), n.jsx("span", {
                                 className: "font-semibold",
-                                children: L === 0 ? "Grátis" : Yr(L)
+                                children: L === 0 ? "GrÃ¡tis" : Yr(L)
                             })]
                         }), n.jsxs("div", {
                             className: "border-t border-gray-200 pt-2 flex justify-between font-bold text-gray-800",
@@ -32804,7 +32804,7 @@ const Tu = {
                                     className: "w-4 h-4 text-[var(--ck-accent)]"
                                 }), n.jsx("h3", {
                                     className: "text-[14px] font-bold text-gray-800",
-                                    children: "Endereço de entrega"
+                                    children: "EndereÃ§o de entrega"
                                 })]
                             }), n.jsx("button", {
                                 onClick: () => u(1),
@@ -32817,11 +32817,11 @@ const Tu = {
                                 className: "font-semibold text-gray-800",
                                 children: S.name
                             }), n.jsxs("p", {
-                                children: [S.phone, " · ", S.email]
+                                children: [S.phone, " Â· ", S.email]
                             }), n.jsxs("p", {
                                 children: [S.street, ", ", S.number, S.complement ? `, ${S.complement}` : ""]
                             }), n.jsxs("p", {
-                                children: [S.neighborhood, " · ", S.city, ", ", S.state]
+                                children: [S.neighborhood, " Â· ", S.city, ", ", S.state]
                             }), n.jsxs("p", {
                                 children: ["CEP: ", S.cep]
                             })]
@@ -32830,7 +32830,7 @@ const Tu = {
                         className: "mx-4 px-3 py-2.5 rounded-xl bg-green-50 border border-green-200",
                         children: n.jsxs("p", {
                             className: "text-[12px] text-green-700 font-semibold text-center",
-                            children: ["Você está economizando ", Yr(O), " neste pedido."]
+                            children: ["VocÃª estÃ¡ economizando ", Yr(O), " neste pedido."]
                         })
                     }), n.jsxs("div", {
                         className: "mx-4 flex items-center justify-center gap-6 py-3",
@@ -32908,7 +32908,7 @@ const Tu = {
                             }), "Gerando PIX..."]
                         }) : n.jsxs("span", {
                             className: "flex items-center justify-center gap-2",
-                            children: ["🔥 Pagar ", Yr(M * .96), " com PIX", n.jsx("span", {
+                            children: ["ðŸ”¥ Pagar ", Yr(M * .96), " com PIX", n.jsx("span", {
                                 className: "text-[11px] font-normal opacity-80",
                                 children: "(4% off)"
                             })]
@@ -32927,7 +32927,7 @@ const Tu = {
                             className: "w-3 h-3 text-green-600"
                         }), n.jsx("p", {
                             className: "text-[10px] text-green-600 font-medium",
-                            children: "Seus dados estão protegidos com criptografia SSL"
+                            children: "Seus dados estÃ£o protegidos com criptografia SSL"
                         })]
                     })]
                 })
@@ -33816,7 +33816,7 @@ const wo = () => {
                 const s = `fb.1.${Date.now()}.${t}`;
                 document.cookie = `_fbc=${s}; path=/; max-age=${60 * 60 * 24 * 90}; SameSite=Lax`,
                 localStorage.setItem(_m, s),
-                console.log("[FB Pixel] Captured fbclid →", s)
+                console.log("[FB Pixel] Captured fbclid â†’", s)
             } else {
                 const s = document.cookie.match(/(?:^| )_fbc=([^;]+)/);
                 s && localStorage.setItem(_m, decodeURIComponent(s[1]))
@@ -33887,10 +33887,10 @@ const wo = () => {
         console.error("[FB Server] Failed:", t)
     }
 }
-  , Iu = ["Felipe M.", "Ana C.", "Carlos R.", "Mariana S.", "João P.", "Bruna L.", "Rafael O.", "Camila F.", "Fernanda G.", "Lucas A.", "Pedro H.", "Juliana T.", "Marcos V.", "Isabela N.", "Thiago B.", "Larissa D.", "Gustavo K.", "Patrícia W."]
-  , Lu = ["São Paulo/SP", "Rio de Janeiro/RJ", "Belo Horizonte/MG", "Curitiba/PR", "Porto Alegre/RS", "Salvador/BA", "Brasília/DF", "Recife/PE", "Fortaleza/CE", "Manaus/AM", "Goiânia/GO", "Campinas/SP"]
-  , $u = ["agora mesmo", "há 1 min", "há 2 min", "há 30 seg"]
-  , ME = ({color: e="#ff5000"}) => n.jsx("div", {
+  , Iu = ["Felipe M.", "Ana C.", "Carlos R.", "Mariana S.", "JoÃ£o P.", "Bruna L.", "Rafael O.", "Camila F.", "Fernanda G.", "Lucas A.", "Pedro H.", "Juliana T.", "Marcos V.", "Isabela N.", "Thiago B.", "Larissa D.", "Gustavo K.", "PatrÃ­cia W."]
+  , Lu = ["SÃ£o Paulo/SP", "Rio de Janeiro/RJ", "Belo Horizonte/MG", "Curitiba/PR", "Porto Alegre/RS", "Salvador/BA", "BrasÃ­lia/DF", "Recife/PE", "Fortaleza/CE", "Manaus/AM", "GoiÃ¢nia/GO", "Campinas/SP"]
+  , $u = ["agora mesmo", "hÃ¡ 1 min", "hÃ¡ 2 min", "hÃ¡ 30 seg"]
+  , ME = ({color: e="#ff6a00"}) => n.jsx("div", {
     className: "flex items-center justify-center gap-2 py-3 px-6",
     children: [{
         num: 1,
@@ -33968,16 +33968,16 @@ const wo = () => {
         primaryDark: "#b50000",
         accent: "#fdc500",
         success: "#009b48",
-        brandName: "LEGO® Store Oficial",
-        emoji: "🧱",
+        brandName: "LEGOÂ® Store Oficial",
+        emoji: "ðŸ§±",
         font: "'Fredoka', 'Inter', sans-serif"
     } : {
-        primary: "#ff5000",
+        primary: "#ff6a00",
         primaryDark: "#d91d44",
-        accent: "#ff5000",
+        accent: "#ff6a00",
         success: "#00b894",
-        brandName: "TikTok Shop • Ambiente Seguro",
-        emoji: "📱",
+        brandName: "TikTok Shop â€¢ Ambiente Seguro",
+        emoji: "ðŸ“±",
         font: "'Inter', system-ui, sans-serif"
     };
     p.useEffect( () => {
@@ -34010,7 +34010,7 @@ const wo = () => {
                     total: a,
                     items: (Ge = o.items) == null ? void 0 : Ge.map(pt => pt.name).join(", ")
                 }),
-                ((o.items || []).some(pt => /tenis|tênis|olympikus|olpks/i.test([pt.name, pt.category, pt.brand].join(" "))) ? sessionStorage.setItem("__last_tenis__", "1") : sessionStorage.removeItem("__last_tenis__")),
+                ((o.items || []).some(pt => /tenis|tÃªnis|olympikus|olpks/i.test([pt.name, pt.category, pt.brand].join(" "))) ? sessionStorage.setItem("__last_tenis__", "1") : sessionStorage.removeItem("__last_tenis__")),
                 sessionStorage.getItem("__last_tenis__") !== "1" && tl("InitiateCheckout", {
                     value: a,
                     currency: "BRL",
@@ -34054,7 +34054,7 @@ const wo = () => {
                             currency: "BRL",
                             content_type: "product",
                             content_name: (_t == null ? void 0 : _t.name) || "LEGO Bundle",
-                            content_category: (_t == null ? void 0 : _t.category) || "Brinquedos > LEGO > Coleção FIFA 2026",
+                            content_category: (_t == null ? void 0 : _t.category) || "Brinquedos > LEGO > ColeÃ§Ã£o FIFA 2026",
                             ..._t != null && _t.id ? {
                                 content_ids: [_t.id]
                             } : {},
@@ -34099,7 +34099,7 @@ const wo = () => {
         navigator.clipboard.writeText(R).then( () => {
             l(!0),
             L(1),
-            xe.success("✅ Código PIX copiado! Cole no app do seu banco para pagar.", {
+            xe.success("âœ… CÃ³digo PIX copiado! Cole no app do seu banco para pagar.", {
                 duration: 6e3
             }),
             setTimeout( () => l(!1), 5e3)
@@ -34189,17 +34189,17 @@ const wo = () => {
             await navigator.clipboard.writeText(R),
             l(!0),
             L(ie => ie + 1),
-            xe.success("✅ Código copiado! Agora cole no app do banco.", {
+            xe.success("âœ… CÃ³digo copiado! Agora cole no app do banco.", {
                 duration: 4e3
             }),
             setTimeout( () => l(!1), 3e3)
         } catch {
-            xe.error("Não foi possível copiar")
+            xe.error("NÃ£o foi possÃ­vel copiar")
         }
     }
       , X = async () => {
         if (!q) {
-            xe.error("ID da transação não disponível");
+            xe.error("ID da transaÃ§Ã£o nÃ£o disponÃ­vel");
             return
         }
         m(!0);
@@ -34225,11 +34225,11 @@ const wo = () => {
             sessionStorage.setItem("customer_cpf", o.cpf || ""),
             o.email && sessionStorage.setItem("customer_email", o.email),
             o.phone && sessionStorage.setItem("customer_phone", o.phone)),
-            xe.success("✅ Pagamento confirmado! Redirecionando..."),
+            xe.success("âœ… Pagamento confirmado! Redirecionando..."),
             setTimeout( () => {
                 t("/up/1")
             }
-            , 1500)) : xe.info("⏳ Pagamento ainda não identificado. Pode levar até 1 minuto após o pagamento.")
+            , 1500)) : xe.info("â³ Pagamento ainda nÃ£o identificado. Pode levar atÃ© 1 minuto apÃ³s o pagamento.")
         } catch {
             xe.error("Erro ao verificar pagamento.")
         } finally {
@@ -34260,7 +34260,7 @@ const wo = () => {
                             fontFamily: E.font
                         },
                         children: [G && n.jsx("span", {
-                            children: "🧱"
+                            children: "ðŸ§±"
                         }), " Pagamento PIX"]
                     }), n.jsxs("div", {
                         className: "flex items-center gap-1",
@@ -34329,7 +34329,7 @@ const wo = () => {
                             })]
                         }), n.jsx("span", {
                             className: "text-white/90 text-[12px] font-medium",
-                            children: I ? "⚠️ QUASE EXPIRANDO!" : V ? "⏳ Tempo acabando!" : "para pagar"
+                            children: I ? "âš ï¸ QUASE EXPIRANDO!" : V ? "â³ Tempo acabando!" : "para pagar"
                         })]
                     }), n.jsxs("div", {
                         className: "bg-orange-50 border-x border-b border-orange-200 px-3 py-2 flex items-center gap-2",
@@ -34338,7 +34338,7 @@ const wo = () => {
                         }), n.jsxs("p", {
                             className: "text-[11px] text-orange-800",
                             children: [n.jsx("b", {
-                                children: "Seu estoque está reservado!"
+                                children: "Seu estoque estÃ¡ reservado!"
                             }), " Pague dentro do prazo para garantir."]
                         })]
                     })]
@@ -34348,7 +34348,7 @@ const wo = () => {
                         className: "w-5 h-5 text-red-600 shrink-0 animate-bounce"
                     }), n.jsx("p", {
                         className: "text-[12px] text-red-700 font-bold",
-                        children: I ? "🚨 SEU PEDIDO SERÁ CANCELADO! Pague AGORA!" : "⚠️ Poucos minutos restantes! Não perca sua reserva."
+                        children: I ? "ðŸš¨ SEU PEDIDO SERÃ CANCELADO! Pague AGORA!" : "âš ï¸ Poucos minutos restantes! NÃ£o perca sua reserva."
                     })]
                 }), n.jsxs("div", {
                     className: "mx-4 text-center py-1",
@@ -34383,7 +34383,7 @@ const wo = () => {
                             className: "flex flex-col items-center gap-3 text-center px-6",
                             children: [n.jsx("p", {
                                 className: "text-[14px] font-bold text-red-500",
-                                children: "Não foi possível gerar o PIX"
+                                children: "NÃ£o foi possÃ­vel gerar o PIX"
                             }), n.jsx("p", {
                                 className: "text-[12px] text-gray-500",
                                 children: _
@@ -34393,7 +34393,7 @@ const wo = () => {
                                 style: {
                                     background: E.primary
                                 },
-                                children: "Voltar à loja"
+                                children: "Voltar Ã  loja"
                             })]
                         }) : j ? n.jsx("img", {
                             src: j.startsWith("data:") ? j : `data:image/png;base64,${j}`,
@@ -34419,7 +34419,7 @@ const wo = () => {
                     className: "mx-4 bg-gray-50 rounded-xl border border-gray-200 p-3",
                     children: [n.jsx("p", {
                         className: "text-[9px] text-gray-400 text-center mb-1.5 font-semibold uppercase tracking-wider",
-                        children: "Código PIX Copia e Cola"
+                        children: "CÃ³digo PIX Copia e Cola"
                     }), n.jsx("p", {
                         className: "text-[10px] text-gray-600 font-mono break-all text-center leading-relaxed select-all bg-white rounded-lg p-2 border border-gray-100",
                         children: R
@@ -34428,7 +34428,7 @@ const wo = () => {
                     className: "mx-4 bg-gradient-to-b from-gray-50 to-white rounded-xl border border-gray-200 p-4 space-y-3",
                     children: [n.jsx("h3", {
                         className: "text-[13px] font-bold text-gray-800 text-center",
-                        children: "📱 Como pagar em 3 passos:"
+                        children: "ðŸ“± Como pagar em 3 passos:"
                     }), n.jsx("div", {
                         className: "space-y-2",
                         children: [{
@@ -34443,15 +34443,15 @@ const wo = () => {
                             icon: n.jsx(Gn, {
                                 className: "w-4 h-4"
                             }),
-                            text: "Vá em PIX > Copia e Cola",
-                            sub: "Cole o código que já foi copiado"
+                            text: "VÃ¡ em PIX > Copia e Cola",
+                            sub: "Cole o cÃ³digo que jÃ¡ foi copiado"
                         }, {
                             step: "3",
                             icon: n.jsx(Ne, {
                                 className: "w-4 h-4"
                             }),
                             text: "Confirme o pagamento",
-                            sub: "Aprovação instantânea!"
+                            sub: "AprovaÃ§Ã£o instantÃ¢nea!"
                         }].map(ie => n.jsxs("div", {
                             className: "flex items-start gap-3 p-2 rounded-lg bg-white border border-gray-100",
                             children: [n.jsx("div", {
@@ -34478,16 +34478,16 @@ const wo = () => {
                     }), n.jsxs("div", {
                         children: [n.jsx("p", {
                             className: "text-[12px] text-yellow-800 font-bold",
-                            children: "💡 Dica: Está com dificuldade?"
+                            children: "ðŸ’¡ Dica: EstÃ¡ com dificuldade?"
                         }), n.jsxs("p", {
                             className: "text-[11px] text-yellow-700 mt-0.5",
                             children: ["No ", n.jsx("b", {
                                 children: "Nubank"
-                            }), ": Área PIX → Pagar → Copia e Cola", n.jsx("br", {}), "No ", n.jsx("b", {
+                            }), ": Ãrea PIX â†’ Pagar â†’ Copia e Cola", n.jsx("br", {}), "No ", n.jsx("b", {
                                 children: "PicPay"
-                            }), ": PIX → Pagar com código", n.jsx("br", {}), "No ", n.jsx("b", {
+                            }), ": PIX â†’ Pagar com cÃ³digo", n.jsx("br", {}), "No ", n.jsx("b", {
                                 children: "Inter"
-                            }), ": PIX → Colar código"]
+                            }), ": PIX â†’ Colar cÃ³digo"]
                         })]
                     })]
                 }), n.jsx("div", {
@@ -34497,7 +34497,7 @@ const wo = () => {
                             className: "w-5 h-5 text-green-500 shrink-0"
                         }), n.jsx("span", {
                             className: "text-[13px] text-green-700 font-bold",
-                            children: "✅ Pagamento confirmado!"
+                            children: "âœ… Pagamento confirmado!"
                         })]
                     }) : n.jsxs(n.Fragment, {
                         children: [n.jsx(wt, {
@@ -34508,7 +34508,7 @@ const wo = () => {
                                 children: "Aguardando seu pagamento..."
                             }), n.jsx("span", {
                                 className: "text-[10px] text-yellow-600",
-                                children: "A confirmação é automática após o pagamento"
+                                children: "A confirmaÃ§Ã£o Ã© automÃ¡tica apÃ³s o pagamento"
                             })]
                         })]
                     })
@@ -34529,7 +34529,7 @@ const wo = () => {
                         }) : n.jsxs(n.Fragment, {
                             children: [n.jsx(Ne, {
                                 className: "w-4 h-4"
-                            }), " Já realizei o pagamento"]
+                            }), " JÃ¡ realizei o pagamento"]
                         })
                     })
                 }), n.jsxs("div", {
@@ -34564,13 +34564,13 @@ const wo = () => {
                         },
                         children: [n.jsx("p", {
                             className: "text-[10px] text-gray-500",
-                            children: "Pagamento processado com segurança por"
+                            children: "Pagamento processado com seguranÃ§a por"
                         }), n.jsx("p", {
                             className: "text-[12px] font-bold text-gray-800",
                             style: {
                                 fontFamily: E.font
                             },
-                            children: G ? "🧱 LEGO® Store Oficial • Pagamento Seguro" : "TikTok Shop • Ambiente Seguro"
+                            children: G ? "ðŸ§± LEGOÂ® Store Oficial â€¢ Pagamento Seguro" : "TikTok Shop â€¢ Ambiente Seguro"
                         })]
                     })]
                 })]
@@ -34598,7 +34598,7 @@ const wo = () => {
                         }) : n.jsxs(n.Fragment, {
                             children: [n.jsx(Gn, {
                                 className: "w-5 h-5"
-                            }), " COPIAR CÓDIGO PIX"]
+                            }), " COPIAR CÃ“DIGO PIX"]
                         })
                     })
                 })
@@ -34617,7 +34617,7 @@ const wo = () => {
             className: "max-w-[1280px] mx-auto px-4 py-2 flex items-center justify-between gap-3",
             children: [n.jsx(Mc, {
                 to: i,
-                "aria-label": "Mercado Livre — início",
+                "aria-label": "Mercado Livre â€” inÃ­cio",
                 children: n.jsx("img", {
                     src: "/pneus/images/ml-logo.webp",
                     alt: "Mercado Livre",
@@ -34669,7 +34669,7 @@ const wo = () => {
                     className: "w-4 h-4 text-gray-800"
                 }), n.jsx("span", {
                     className: "text-sm text-gray-800",
-                    children: "Frete grátis para todo Brasil"
+                    children: "Frete grÃ¡tis para todo Brasil"
                 })]
             })
         })]
@@ -34690,7 +34690,7 @@ const wo = () => {
             document.head.appendChild(u)),
             u.setAttribute("content", d)
         }
-        )("description", "Pneus Pirelli em promoção Black Friday a partir de R$ 99,90. Frete grátis para todo Brasil. Aros 13 a 17.");
+        )("description", "Pneus Pirelli em promoÃ§Ã£o Black Friday a partir de R$ 99,90. Frete grÃ¡tis para todo Brasil. Aros 13 a 17.");
         let i = document.querySelector('link[rel="canonical"]');
         i || (i = document.createElement("link"),
         i.setAttribute("rel", "canonical"),
@@ -34731,7 +34731,7 @@ const wo = () => {
                 className: "max-w-[1280px] mx-auto",
                 children: n.jsx("img", {
                     src: "/pneus/images/banner-home.webp",
-                    alt: "Liquidação Black Friday",
+                    alt: "LiquidaÃ§Ã£o Black Friday",
                     className: "w-full h-auto block",
                     width: 1280,
                     height: 400,
@@ -34744,7 +34744,7 @@ const wo = () => {
             className: "max-w-[600px] mx-auto px-5 py-10",
             children: [n.jsx("h1", {
                 className: "sr-only",
-                children: "Pneus em oferta — escolha o aro"
+                children: "Pneus em oferta â€” escolha o aro"
             }), n.jsx("div", {
                 className: "bg-white rounded-xl p-5 shadow-sm",
                 children: n.jsx("div", {
@@ -34788,7 +34788,7 @@ const wo = () => {
                     }), n.jsx("a", {
                         href: "#",
                         className: "hover:underline",
-                        children: "Trocas e Devoluções"
+                        children: "Trocas e DevoluÃ§Ãµes"
                     })]
                 })]
             })
@@ -34825,7 +34825,7 @@ const wo = () => {
             document.head.appendChild(g)),
             g.setAttribute("content", m)
         }
-        )("description", `Pneus Pirelli aro ${a} a partir de R$ ${i}. Frete grátis e entrega rápida.`);
+        )("description", `Pneus Pirelli aro ${a} a partir de R$ ${i}. Frete grÃ¡tis e entrega rÃ¡pida.`);
         let u = document.querySelector('link[rel="canonical"]');
         u || (u = document.createElement("link"),
         u.setAttribute("rel", "canonical"),
@@ -34874,7 +34874,7 @@ const wo = () => {
             children: [n.jsx(Mc, {
                 to: s,
                 className: "text-[hsl(var(--ml-blue))] hover:underline",
-                children: "Página inicial"
+                children: "PÃ¡gina inicial"
             }), n.jsxs("span", {
                 children: [" ", ">", " Aro ", a]
             })]
@@ -34884,7 +34884,7 @@ const wo = () => {
                 className: "max-w-[1280px] mx-auto",
                 children: n.jsx("img", {
                     src: "/pneus/images/banner-99.webp",
-                    alt: "Promoção R$ 99,90",
+                    alt: "PromoÃ§Ã£o R$ 99,90",
                     className: "w-full h-auto block",
                     width: 1280,
                     height: 300,
@@ -34929,7 +34929,7 @@ const wo = () => {
                         children: "Pirelli"
                     }), n.jsx("div", {
                         className: "text-xs text-[hsl(var(--ml-blue))] mb-2",
-                        children: "Promoção [Entrega..."
+                        children: "PromoÃ§Ã£o [Entrega..."
                     }), n.jsxs("div", {
                         className: "text-xl font-bold text-black mb-1",
                         children: ["R$ ", i]
@@ -34981,7 +34981,7 @@ const wo = () => {
             document.head.appendChild(R)),
             R.setAttribute("content", E)
         }
-        )("description", `Pneu Pirelli ${o} por R$ ${d}. Frete grátis, entrega em 2 dias úteis e 3 meses de garantia.`);
+        )("description", `Pneu Pirelli ${o} por R$ ${d}. Frete grÃ¡tis, entrega em 2 dias Ãºteis e 3 meses de garantia.`);
         let F = document.querySelector('link[rel="canonical"]');
         F || (F = document.createElement("link"),
         F.setAttribute("rel", "canonical"),
@@ -35062,7 +35062,7 @@ const wo = () => {
             children: [n.jsx(Mc, {
                 to: s,
                 className: "text-[hsl(var(--ml-blue))] hover:underline",
-                children: "Início"
+                children: "InÃ­cio"
             }), n.jsxs("span", {
                 children: [" ", ">", " "]
             }), n.jsxs(Mc, {
@@ -35111,7 +35111,7 @@ const wo = () => {
                         children: "Novo | +1000 vendidos"
                     }), n.jsxs("h1", {
                         className: "text-xl font-normal text-gray-900 mb-2",
-                        children: ["Pneu Pirelli ", o, " - Promoção Black Friday"]
+                        children: ["Pneu Pirelli ", o, " - PromoÃ§Ã£o Black Friday"]
                     }), n.jsxs("div", {
                         className: "flex items-center gap-2 mb-3",
                         children: [n.jsx("span", {
@@ -35127,7 +35127,7 @@ const wo = () => {
                         className: "mb-2",
                         children: n.jsx("span", {
                             className: "bg-black text-white px-2 py-0.5 rounded text-xs font-medium inline-flex items-center gap-1",
-                            children: "⚡ BLACK FRIDAY"
+                            children: "âš¡ BLACK FRIDAY"
                         })
                     }), n.jsx("div", {
                         className: "mb-1",
@@ -35167,7 +35167,7 @@ const wo = () => {
                         className: "my-3",
                         children: n.jsx("span", {
                             className: "bg-green-600 text-white px-2 py-1 rounded text-xs font-semibold",
-                            children: "Frete Grátis acima de R$ 19,90"
+                            children: "Frete GrÃ¡tis acima de R$ 19,90"
                         })
                     }), n.jsxs("div", {
                         className: "space-y-2 mb-4",
@@ -35177,25 +35177,25 @@ const wo = () => {
                                 className: "w-4 h-4 text-green-600"
                             }), n.jsx("span", {
                                 className: "text-green-600 text-sm",
-                                children: "Chegará sem custo em 2 dias úteis"
+                                children: "ChegarÃ¡ sem custo em 2 dias Ãºteis"
                             })]
                         }), n.jsx("p", {
                             className: "text-gray-600 text-xs ml-6",
-                            children: "Comprando nas próximas 1h 45min"
+                            children: "Comprando nas prÃ³ximas 1h 45min"
                         }), n.jsxs("div", {
                             className: "flex items-center gap-2",
                             children: [n.jsx(an, {
                                 className: "w-4 h-4 text-green-600"
                             }), n.jsx("span", {
                                 className: "text-green-600 text-sm",
-                                children: "Retira grátis a partir de amanhã"
+                                children: "Retira grÃ¡tis a partir de amanhÃ£"
                             })]
                         })]
                     }), n.jsxs("div", {
                         className: "mb-4",
                         children: [n.jsx("p", {
                             className: "text-base mb-1",
-                            children: "Estoque disponível"
+                            children: "Estoque disponÃ­vel"
                         }), n.jsxs("p", {
                             className: "text-gray-600 text-sm flex items-center gap-1",
                             children: ["Armazenado e enviado por", n.jsx("img", {
@@ -35229,14 +35229,14 @@ const wo = () => {
                             })]
                         }), n.jsx("p", {
                             className: "text-sm",
-                            children: "MercadoLíder | +50mil vendas"
+                            children: "MercadoLÃ­der | +50mil vendas"
                         }), n.jsxs("div", {
                             className: "flex items-start gap-2",
                             children: [n.jsx(e1, {
                                 className: "w-4 h-4 text-[#3483fa] mt-0.5 flex-shrink-0"
                             }), n.jsx("span", {
                                 className: "text-gray-600 text-sm",
-                                children: "Devolução grátis. Você tem 30 dias desde que recebe."
+                                children: "DevoluÃ§Ã£o grÃ¡tis. VocÃª tem 30 dias desde que recebe."
                             })]
                         }), n.jsxs("div", {
                             className: "flex items-start gap-2",
@@ -35252,7 +35252,7 @@ const wo = () => {
                                 className: "w-4 h-4 text-[#3483fa] mt-0.5 flex-shrink-0"
                             }), n.jsx("span", {
                                 className: "text-gray-600 text-sm",
-                                children: "3 meses de garantia de fábrica."
+                                children: "3 meses de garantia de fÃ¡brica."
                             })]
                         })]
                     })]
@@ -35277,7 +35277,7 @@ const wo = () => {
                         }), n.jsxs("div", {
                             children: [n.jsx("h2", {
                                 className: "text-lg flex items-center gap-1",
-                                children: "Mercado Livre ✓"
+                                children: "Mercado Livre âœ“"
                             }), n.jsxs("div", {
                                 className: "flex items-center gap-4 text-xs text-gray-600",
                                 children: [n.jsxs("span", {
@@ -35305,10 +35305,10 @@ const wo = () => {
                         className: "text-green-600",
                         children: [n.jsx("p", {
                             className: "text-sm",
-                            children: "MercadoLíder Platinum"
+                            children: "MercadoLÃ­der Platinum"
                         }), n.jsx("p", {
                             className: "text-gray-600 text-xs",
-                            children: "É um dos melhores do site!"
+                            children: "Ã‰ um dos melhores do site!"
                         })]
                     })]
                 }), n.jsxs("div", {
@@ -35320,7 +35320,7 @@ const wo = () => {
                             children: "+5mil"
                         }), n.jsx("p", {
                             className: "text-xs text-gray-600",
-                            children: "Vendas concluídas"
+                            children: "Vendas concluÃ­das"
                         })]
                     }), n.jsxs("div", {
                         className: "text-center",
@@ -35359,8 +35359,8 @@ const wo = () => {
   , Sw = {
     trofeu: {
         id: "lego-trofeu-fifa",
-        name: "Troféu Oficial FIFA World Cup 2026™",
-        category: "Brinquedos > LEGO > Colecionáveis",
+        name: "TrofÃ©u Oficial FIFA World Cup 2026â„¢",
+        category: "Brinquedos > LEGO > ColecionÃ¡veis",
         brand: "LEGO",
         price: 599.99,
         currency: "BRL"
@@ -35368,14 +35368,14 @@ const wo = () => {
     bola: {
         id: "lego-bola-futebol",
         name: "LEGO Editions Bola de Futebol",
-        category: "Brinquedos > LEGO > Colecionáveis",
+        category: "Brinquedos > LEGO > ColecionÃ¡veis",
         brand: "LEGO",
         price: 599.99,
         currency: "BRL"
     },
     "messi-lenda": {
         id: "lego-messi-lenda",
-        name: "Lionel Messi – Lenda do Futebol",
+        name: "Lionel Messi â€“ Lenda do Futebol",
         category: "Brinquedos > LEGO > Minifiguras",
         brand: "LEGO",
         price: 499.99,
@@ -35383,7 +35383,7 @@ const wo = () => {
     },
     "cr7-lenda": {
         id: "lego-cr7-lenda",
-        name: "Cristiano Ronaldo – Lenda do Futebol",
+        name: "Cristiano Ronaldo â€“ Lenda do Futebol",
         category: "Brinquedos > LEGO > Minifiguras",
         brand: "LEGO",
         price: 499.99,
@@ -35391,7 +35391,7 @@ const wo = () => {
     },
     vini: {
         id: "lego-vini-jr",
-        name: "Vini Jr. – Destaques do Futebol",
+        name: "Vini Jr. â€“ Destaques do Futebol",
         category: "Brinquedos > LEGO > Minifiguras",
         brand: "LEGO",
         price: 299.99,
@@ -35399,15 +35399,15 @@ const wo = () => {
     },
     emblema: {
         id: "lego-emblema-fifa",
-        name: "Emblema Oficial FIFA World Cup 2026™",
-        category: "Brinquedos > LEGO > Colecionáveis",
+        name: "Emblema Oficial FIFA World Cup 2026â„¢",
+        category: "Brinquedos > LEGO > ColecionÃ¡veis",
         brand: "LEGO",
         price: 299.99,
         currency: "BRL"
     },
     "messi-celebra": {
         id: "lego-messi-celebracao",
-        name: "Lionel Messi – Celebração",
+        name: "Lionel Messi â€“ CelebraÃ§Ã£o",
         category: "Brinquedos > LEGO > Minifiguras",
         brand: "LEGO",
         price: 599.99,
@@ -35415,7 +35415,7 @@ const wo = () => {
     },
     "cr7-destaques": {
         id: "lego-cr7-destaques",
-        name: "Cristiano Ronaldo – Destaques",
+        name: "Cristiano Ronaldo â€“ Destaques",
         category: "Brinquedos > LEGO > Minifiguras",
         brand: "LEGO",
         price: 299.99,
@@ -35423,7 +35423,7 @@ const wo = () => {
     },
     mbappe: {
         id: "lego-mbappe-destaques",
-        name: "Kylian Mbappé – Destaques do Futebol",
+        name: "Kylian MbappÃ© â€“ Destaques do Futebol",
         category: "Brinquedos > LEGO > Minifiguras",
         brand: "LEGO",
         price: 299.99,
@@ -35431,7 +35431,7 @@ const wo = () => {
     },
     "messi-destaques": {
         id: "lego-messi-destaques",
-        name: "Lionel Messi – Destaques do Futebol",
+        name: "Lionel Messi â€“ Destaques do Futebol",
         category: "Brinquedos > LEGO > Minifiguras",
         brand: "LEGO",
         price: 299.99,
@@ -35441,8 +35441,8 @@ const wo = () => {
   , VE = {
     "trofeu-pt": {
         id: "lego-trofeu-fifa-pt",
-        name: "LEGO Troféu Oficial FIFA World Cup 2026 — Edição Colecionador",
-        category: "Brinquedos > LEGO > Colecionáveis",
+        name: "LEGO TrofÃ©u Oficial FIFA World Cup 2026 â€” EdiÃ§Ã£o Colecionador",
+        category: "Brinquedos > LEGO > ColecionÃ¡veis",
         brand: "LEGO",
         price: 169.99,
         currency: "EUR"
@@ -35466,34 +35466,34 @@ const wo = () => {
   , WE = "/assets/lego-fifa-trophy-C5dxxT2Q.webp"
   , As = [{
     type: "mcq",
-    headline: "Vamos começar! 🚀",
-    q: "🌍 Qual país vai sediar a Copa do Mundo FIFA 2026?",
-    options: ["Brasil 🇧🇷", "Catar 🇶🇦", "EUA, Canadá e México 🌎", "Japão 🇯🇵"]
+    headline: "Vamos comeÃ§ar! ðŸš€",
+    q: "ðŸŒ Qual paÃ­s vai sediar a Copa do Mundo FIFA 2026?",
+    options: ["Brasil ðŸ‡§ðŸ‡·", "Catar ðŸ‡¶ðŸ‡¦", "EUA, CanadÃ¡ e MÃ©xico ðŸŒŽ", "JapÃ£o ðŸ‡¯ðŸ‡µ"]
 }, {
     type: "mcq",
-    headline: "Você está indo bem! 🔥",
-    q: "⚽ Quantas seleções participarão da Copa de 2026?",
-    options: ["32 seleções", "48 seleções", "64 seleções", "24 seleções"]
+    headline: "VocÃª estÃ¡ indo bem! ðŸ”¥",
+    q: "âš½ Quantas seleÃ§Ãµes participarÃ£o da Copa de 2026?",
+    options: ["32 seleÃ§Ãµes", "48 seleÃ§Ãµes", "64 seleÃ§Ãµes", "24 seleÃ§Ãµes"]
 }, {
     type: "mcq",
-    headline: "Você está indo bem! 🔥",
-    q: "🧱 Qual é a cor principal do logotipo LEGO?",
-    options: ["Azul 💙", "Vermelho ❤️", "Verde 💚", "Amarelo 💛"]
+    headline: "VocÃª estÃ¡ indo bem! ðŸ”¥",
+    q: "ðŸ§± Qual Ã© a cor principal do logotipo LEGO?",
+    options: ["Azul ðŸ’™", "Vermelho â¤ï¸", "Verde ðŸ’š", "Amarelo ðŸ’›"]
 }, {
     type: "mcq",
-    headline: "Quase lá! 💪",
-    q: "📅 Em que ano a LEGO foi fundada?",
+    headline: "Quase lÃ¡! ðŸ’ª",
+    q: "ðŸ“… Em que ano a LEGO foi fundada?",
     options: ["1920", "1932", "1945", "1958"]
 }, {
     type: "mcq",
-    headline: "Quase lá! 💪",
-    q: "🌎 Que cidade-sede do Mundial 2026 você gostaria de visitar?",
-    options: ["Nova Iorque 🗽", "Los Angeles 🌴", "Cidade do México 🇲🇽", "Toronto 🇨🇦"]
+    headline: "Quase lÃ¡! ðŸ’ª",
+    q: "ðŸŒŽ Que cidade-sede do Mundial 2026 vocÃª gostaria de visitar?",
+    options: ["Nova Iorque ðŸ—½", "Los Angeles ðŸŒ´", "Cidade do MÃ©xico ðŸ‡²ðŸ‡½", "Toronto ðŸ‡¨ðŸ‡¦"]
 }, {
     type: "mcq",
-    headline: "Última pergunta! 🎯",
-    q: "🏆 Qual seleção é a maior campeã da Copa do Mundo?",
-    options: ["Alemanha 🇩🇪", "Argentina 🇦🇷", "Itália 🇮🇹", "Brasil 🇧🇷"]
+    headline: "Ãšltima pergunta! ðŸŽ¯",
+    q: "ðŸ† Qual seleÃ§Ã£o Ã© a maior campeÃ£ da Copa do Mundo?",
+    options: ["Alemanha ðŸ‡©ðŸ‡ª", "Argentina ðŸ‡¦ðŸ‡·", "ItÃ¡lia ðŸ‡®ðŸ‡¹", "Brasil ðŸ‡§ðŸ‡·"]
 }]
   , Xg = [{
     bg: "#1976d2",
@@ -35509,7 +35509,7 @@ const wo = () => {
     hover: "#b8000c"
 }]
   , Dl = ["#e3000f", "#fdc500", "#0055a4", "#009b48"]
-  , Yg = ["Analisando suas respostas...", "Verificando conhecimento LEGO...", "Calculando recompensas...", "Liberando roleta de prêmios..."]
+  , Yg = ["Analisando suas respostas...", "Verificando conhecimento LEGO...", "Calculando recompensas...", "Liberando roleta de prÃªmios..."]
   , HE = () => {
     const e = je()
       , [t,r] = p.useState("intro")
@@ -35590,7 +35590,7 @@ const wo = () => {
             Jn("Lead", {
                 content_type: "product",
                 content_name: "Quiz LEGO FIFA 2026 Completo",
-                content_category: "Brinquedos > LEGO > Coleção FIFA 2026",
+                content_category: "Brinquedos > LEGO > ColeÃ§Ã£o FIFA 2026",
                 currency: "BRL",
                 value: 0,
                 contents: uo(x)
@@ -35660,10 +35660,10 @@ const wo = () => {
                     style: {
                         fontFamily: "'Fredoka', 'Inter', sans-serif"
                     },
-                    children: "Desafio Quiz LEGO FIFA World Cup 2026 🏆"
+                    children: "Desafio Quiz LEGO FIFA World Cup 2026 ðŸ†"
                 }), n.jsxs("p", {
                     className: "text-[14px] text-gray-700 mt-3 max-w-[340px] leading-relaxed",
-                    children: ["Prove que é um verdadeiro fã e desbloqueie recompensas", " ", n.jsx("span", {
+                    children: ["Prove que Ã© um verdadeiro fÃ£ e desbloqueie recompensas", " ", n.jsx("span", {
                         className: "line-through font-semibold",
                         style: {
                             color: "#e3000f"
@@ -35674,7 +35674,7 @@ const wo = () => {
                         style: {
                             color: "#ff8c1a"
                         },
-                        children: "edição limitada"
+                        children: "ediÃ§Ã£o limitada"
                     })]
                 }), n.jsx("div", {
                     className: "mt-6 w-full rounded-2xl bg-white border-4 overflow-hidden shadow-lg",
@@ -35701,12 +35701,12 @@ const wo = () => {
                         boxShadow: "0 0 0 0 rgba(227,0,15,0.7)",
                         animation: "pulse-glow 2s infinite"
                     },
-                    children: "⚽ ACEITO O DESAFIO 🏆"
+                    children: "âš½ ACEITO O DESAFIO ðŸ†"
                 }), n.jsx("style", {
                     children: "@keyframes pulse-glow { 0%,100% { box-shadow: 0 0 0 0 rgba(227,0,15,0.7); } 50% { box-shadow: 0 0 0 16px rgba(227,0,15,0); } }"
                 }), n.jsx("div", {
                     className: "mt-4 text-[12px] text-gray-700",
-                    children: "🧱 Edição Limitada – Apenas para verdadeiros fãs"
+                    children: "ðŸ§± EdiÃ§Ã£o Limitada â€“ Apenas para verdadeiros fÃ£s"
                 })]
             }), t === "quiz" && n.jsxs("div", {
                 className: "px-5 pt-5 pb-10 flex-1 flex flex-col",
@@ -35758,7 +35758,7 @@ const wo = () => {
                 className: "px-5 pt-10 pb-10 flex-1 flex flex-col items-center text-center",
                 children: [n.jsx("div", {
                     className: "text-[42px] mb-2",
-                    children: "🧠"
+                    children: "ðŸ§ "
                 }), n.jsx("h2", {
                     className: "text-[22px] font-black text-gray-900",
                     style: {
@@ -35767,7 +35767,7 @@ const wo = () => {
                     children: "Analisando suas respostas..."
                 }), n.jsx("p", {
                     className: "text-[13px] text-gray-600 mt-2",
-                    children: "Estamos calculando suas recompensas LEGO 🏆"
+                    children: "Estamos calculando suas recompensas LEGO ðŸ†"
                 }), n.jsxs("div", {
                     className: "mt-8 w-full",
                     children: [n.jsx("div", {
@@ -35799,7 +35799,7 @@ const wo = () => {
                                 style: {
                                     background: x ? "#009b48" : y ? "#fdc500" : "#cfcfcf"
                                 },
-                                children: x ? "✓" : g + 1
+                                children: x ? "âœ“" : g + 1
                             }), n.jsx("span", {
                                 className: "text-[14px] font-semibold text-gray-800",
                                 children: m
@@ -35816,21 +35816,21 @@ const wo = () => {
 }
   , Lt = ["#e3000f", "#fdc500", "#0055a4", "#009b48"]
   , Cw = [{
-    label: "NÃO|GANHOU",
+    label: "NÃƒO|GANHOU",
     color: "#e3000f",
     isRetry: !0
 }, {
-    label: "TROFÉU|LEGO",
+    label: "TROFÃ‰U|LEGO",
     color: "#0055a4"
 }, {
-    label: "NÃO|GANHOU",
+    label: "NÃƒO|GANHOU",
     color: "#e3000f",
     isRetry: !0
 }, {
     label: "VIAGEM|LEGO",
     color: "#fdc500"
 }, {
-    label: "NÃO|GANHOU",
+    label: "NÃƒO|GANHOU",
     color: "#e3000f",
     isRetry: !0
 }, {
@@ -36048,10 +36048,10 @@ const wo = () => {
                     style: {
                         fontFamily: "'Fredoka', 'Inter', sans-serif"
                     },
-                    children: "🎡 Roleta LEGO"
+                    children: "ðŸŽ¡ Roleta LEGO"
                 }), n.jsx("p", {
                     className: "text-[14px] text-gray-600 mt-1",
-                    children: "Gire e descubra o seu prêmio!"
+                    children: "Gire e descubra o seu prÃªmio!"
                 }), l && n.jsx("div", {
                     className: "fixed inset-0 z-50 flex items-center justify-center px-5 animate-in fade-in duration-300",
                     style: {
@@ -36078,7 +36078,7 @@ const wo = () => {
                                 className: "flex items-center justify-center gap-2 mb-2",
                                 children: [n.jsx("span", {
                                     className: "text-[22px]",
-                                    children: "🧱"
+                                    children: "ðŸ§±"
                                 }), n.jsx("span", {
                                     className: "px-2.5 py-0.5 rounded text-[11px] font-black tracking-wider",
                                     style: {
@@ -36086,22 +36086,22 @@ const wo = () => {
                                         color: "#1a1a1a",
                                         fontFamily: "'Fredoka', 'Inter', sans-serif"
                                     },
-                                    children: "PRÊMIO ESPECIAL LEGO"
+                                    children: "PRÃŠMIO ESPECIAL LEGO"
                                 })]
                             }), n.jsx("p", {
                                 className: "text-[16px] font-black leading-tight",
                                 style: {
                                     fontFamily: "'Fredoka', 'Inter', sans-serif"
                                 },
-                                children: "Você acertou o quiz! 🏆"
+                                children: "VocÃª acertou o quiz! ðŸ†"
                             }), n.jsxs("p", {
                                 className: "text-[13px] text-white/95 mt-2 leading-snug",
-                                children: ["Você tem ", n.jsx("b", {
+                                children: ["VocÃª tem ", n.jsx("b", {
                                     className: "text-[#fdc500]",
                                     children: "2 chances"
                                 }), " para girar a roleta", n.jsx("br", {}), "e ganhar um ", n.jsx("b", {
                                     className: "text-[#fdc500]",
-                                    children: "prêmio exclusivo"
+                                    children: "prÃªmio exclusivo"
                                 }), " da LEGO!"]
                             }), n.jsx("button", {
                                 onClick: () => {
@@ -36117,7 +36117,7 @@ const wo = () => {
                                     color: "#1a1a1a",
                                     fontFamily: "'Fredoka', 'Inter', sans-serif"
                                 },
-                                children: "GIRAR ROLETA 🎡"
+                                children: "GIRAR ROLETA ðŸŽ¡"
                             })]
                         }), n.jsx("div", {
                             className: "flex h-1.5 w-full",
@@ -36141,7 +36141,7 @@ const wo = () => {
                                 color: h ? "#9ca3af" : "#1a1a1a",
                                 textDecoration: h ? "line-through" : "none"
                             },
-                            children: [h ? "✗" : "🎡", " Chance ", u + 1]
+                            children: [h ? "âœ—" : "ðŸŽ¡", " Chance ", u + 1]
                         }, u)
                     }
                     )
@@ -36175,7 +36175,7 @@ const wo = () => {
                     style: {
                         background: "#fdc500"
                     },
-                    children: "GIRAR! 🎡"
+                    children: "GIRAR! ðŸŽ¡"
                 }), s === "spinning" && n.jsx("button", {
                     disabled: !0,
                     className: "mt-8 w-full py-4 rounded-2xl text-gray-700 font-black text-[18px] opacity-70",
@@ -36192,7 +36192,7 @@ const wo = () => {
                                 color: "#ff8c1a",
                                 fontFamily: "'Fredoka', 'Inter', sans-serif"
                             },
-                            children: "Quase! Você ganhou outra chance! 🔄"
+                            children: "Quase! VocÃª ganhou outra chance! ðŸ”„"
                         }), n.jsx("p", {
                             className: "text-[13px] text-gray-500 mt-1",
                             children: "Gire novamente..."
@@ -36203,7 +36203,7 @@ const wo = () => {
                         style: {
                             background: "#fdc500"
                         },
-                        children: "GIRAR DE NOVO! 🎡"
+                        children: "GIRAR DE NOVO! ðŸŽ¡"
                     })]
                 }), s === "won" && n.jsx("div", {
                     className: "fixed inset-0 z-[55] flex items-center justify-center px-5 animate-in fade-in duration-300",
@@ -36245,7 +36245,7 @@ const wo = () => {
                                             color: "#1a1a1a",
                                             fontFamily: "'Fredoka', 'Inter', sans-serif"
                                         },
-                                        children: "🧱 LEGO"
+                                        children: "ðŸ§± LEGO"
                                     }), n.jsx("div", {
                                         className: "flex gap-1",
                                         children: Lt.slice(2).map( (u, h) => n.jsx("span", {
@@ -36261,10 +36261,10 @@ const wo = () => {
                                         fontFamily: "'Fredoka', 'Inter', sans-serif",
                                         letterSpacing: "1px"
                                     },
-                                    children: "🎉 PARABÉNS! 🎉"
+                                    children: "ðŸŽ‰ PARABÃ‰NS! ðŸŽ‰"
                                 }), n.jsx("div", {
                                     className: "text-[14px] font-bold text-white/95 mt-2",
-                                    children: "Você ganhou o prêmio LEGO:"
+                                    children: "VocÃª ganhou o prÃªmio LEGO:"
                                 }), n.jsx("div", {
                                     className: "mt-2 inline-block px-4 py-2 rounded-xl shadow-lg",
                                     style: {
@@ -36281,7 +36281,7 @@ const wo = () => {
                                     })
                                 }), n.jsx("div", {
                                     className: "mt-3 text-[12px] font-semibold text-white/90",
-                                    children: "Redirecionando para a loja LEGO... 🧱"
+                                    children: "Redirecionando para a loja LEGO... ðŸ§±"
                                 })]
                             }), n.jsx("div", {
                                 className: "flex h-2 w-full",
@@ -36342,40 +36342,40 @@ const wo = () => {
     city: "",
     state: "",
     neighborhood: "",
-    country: "Brasil 🇧🇷"
+    country: "Brasil ðŸ‡§ðŸ‡·"
 }
   , Mo = [{
     id: "padrao",
     name: "Correios PAC",
-    desc: "Entrega padrão",
-    deadline: "10 dias úteis",
-    eta: "até 10 dias úteis",
+    desc: "Entrega padrÃ£o",
+    deadline: "10 dias Ãºteis",
+    eta: "atÃ© 10 dias Ãºteis",
     price: 17.53,
     icon: $f,
     color: "#6b7280",
-    badge: "💰 MAIS BARATO",
+    badge: "ðŸ’° MAIS BARATO",
     badgeColor: "#6b7280"
 }, {
     id: "express",
     name: "Correios SEDEX",
     desc: "Entrega expressa",
-    deadline: "5 dias úteis",
-    eta: "até 5 dias úteis",
+    deadline: "5 dias Ãºteis",
+    eta: "atÃ© 5 dias Ãºteis",
     price: 24.54,
     icon: Kr,
     color: "#0055a4",
-    badge: "⭐ MAIS ESCOLHIDO",
+    badge: "â­ MAIS ESCOLHIDO",
     badgeColor: "#0055a4"
 }, {
     id: "ultra",
     name: "SEDEX 10 Premium",
-    desc: "Entrega ultrarrápida",
-    deadline: "1 dia útil",
-    eta: "amanhã na sua casa",
+    desc: "Entrega ultrarrÃ¡pida",
+    deadline: "1 dia Ãºtil",
+    eta: "amanhÃ£ na sua casa",
     price: 29.43,
     icon: xs,
     color: "#009b48",
-    badge: "⚡ MAIS RÁPIDO",
+    badge: "âš¡ MAIS RÃPIDO",
     badgeColor: "#009b48"
 }]
   , e8 = e => {
@@ -36607,7 +36607,7 @@ const wo = () => {
                     label: "Nome completo",
                     value: i.name,
                     onChange: h("name"),
-                    placeholder: "Ex: João Silva"
+                    placeholder: "Ex: JoÃ£o Silva"
                 }), n.jsx(wn, {
                     label: "Email",
                     value: i.email,
@@ -36627,12 +36627,12 @@ const wo = () => {
                         style: {
                             fontFamily: "'Fredoka', 'Inter', sans-serif"
                         },
-                        children: "Endereço de entrega"
+                        children: "EndereÃ§o de entrega"
                     }), n.jsx(wn, {
-                        label: "Endereço",
+                        label: "EndereÃ§o",
                         value: i.street,
                         onChange: h("street"),
-                        placeholder: "Rua, número, complemento"
+                        placeholder: "Rua, nÃºmero, complemento"
                     }), n.jsxs("div", {
                         className: "grid grid-cols-2 gap-3 mt-3",
                         children: [n.jsx(wn, {
@@ -36645,7 +36645,7 @@ const wo = () => {
                             label: "Cidade",
                             value: i.city,
                             onChange: h("city"),
-                            placeholder: "São Paulo"
+                            placeholder: "SÃ£o Paulo"
                         })]
                     }), n.jsxs("div", {
                         className: "grid grid-cols-2 gap-3 mt-3",
@@ -36657,10 +36657,10 @@ const wo = () => {
                         }), n.jsxs("div", {
                             children: [n.jsx("label", {
                                 className: "block text-[12px] font-bold text-gray-900 mb-1.5",
-                                children: "País"
+                                children: "PaÃ­s"
                             }), n.jsx("div", {
                                 className: "w-full px-4 py-3 bg-[#fff8d8] border-2 border-[#fdc500] rounded-xl text-[14px] text-gray-700",
-                                children: "Brasil 🇧🇷"
+                                children: "Brasil ðŸ‡§ðŸ‡·"
                             })]
                         })]
                     })]
@@ -36672,7 +36672,7 @@ const wo = () => {
                         background: "#e3000f",
                         fontFamily: "'Fredoka', 'Inter', sans-serif"
                     },
-                    children: "Continuar para entrega →"
+                    children: "Continuar para entrega â†’"
                 })]
             }), a === 2 && n.jsxs("div", {
                 className: "px-5 pb-6 space-y-4",
@@ -36729,14 +36729,14 @@ const wo = () => {
                                 children: [i.street, i.neighborhood ? `, ${i.neighborhood}` : ""]
                             }), n.jsxs("div", {
                                 className: "text-[13px] text-gray-700",
-                                children: [i.cep, " • ", i.city, " / ", i.state]
+                                children: [i.cep, " â€¢ ", i.city, " / ", i.state]
                             }), n.jsx("button", {
                                 onClick: () => o(1),
                                 className: "mt-2 text-[12px] font-bold underline",
                                 style: {
                                     color: "#0055a4"
                                 },
-                                children: "Alterar endereço"
+                                children: "Alterar endereÃ§o"
                             })]
                         })]
                     })
@@ -36745,7 +36745,7 @@ const wo = () => {
                     style: {
                         fontFamily: "'Fredoka', 'Inter', sans-serif"
                     },
-                    children: "Escolha o frete 🚚"
+                    children: "Escolha o frete ðŸšš"
                 }), n.jsx("div", {
                     className: "space-y-3",
                     children: Mo.map(g => {
@@ -36806,7 +36806,7 @@ const wo = () => {
                                         style: {
                                             color: g.color
                                         },
-                                        children: ["📦 ", g.eta]
+                                        children: ["ðŸ“¦ ", g.eta]
                                     })]
                                 }), n.jsx("div", {
                                     className: "w-5 h-5 rounded-full border-2 flex items-center justify-center",
@@ -36832,7 +36832,7 @@ const wo = () => {
                             children: "Produto"
                         }), n.jsx("span", {
                             className: "font-semibold text-[#009b48]",
-                            children: "Grátis"
+                            children: "GrÃ¡tis"
                         })]
                     }), n.jsxs("div", {
                         className: "flex items-center justify-between text-[13px] text-gray-600 mb-2",
@@ -36859,7 +36859,7 @@ const wo = () => {
                         children: [n.jsx(gs, {
                             size: 14,
                             className: "text-[#009b48]"
-                        }), "Pagamento via PIX • Aprovação imediata"]
+                        }), "Pagamento via PIX â€¢ AprovaÃ§Ã£o imediata"]
                     })]
                 }), n.jsx("button", {
                     onClick: m,
@@ -36868,11 +36868,11 @@ const wo = () => {
                         background: "linear-gradient(135deg,#009b48,#00b85a)",
                         fontFamily: "'Fredoka', 'Inter', sans-serif"
                     },
-                    children: "Pagar com PIX agora 🚀"
+                    children: "Pagar com PIX agora ðŸš€"
                 }), n.jsx("button", {
                     onClick: () => o(1),
                     className: "w-full text-center text-[12px] text-gray-500 underline",
-                    children: "← Voltar para dados"
+                    children: "â† Voltar para dados"
                 })]
             })]
         })
@@ -36895,50 +36895,50 @@ const wo = () => {
     })]
 })
   , s8 = [{
-    name: "Troféu Oficial FIFA World Cup 2026™",
+    name: "TrofÃ©u Oficial FIFA World Cup 2026â„¢",
     img: "https://www.legolandia.shop/images/trofeulego.png",
     price: "R$599,99"
 }, {
-    name: "LEGO® Editions Bola de Futebol",
+    name: "LEGOÂ® Editions Bola de Futebol",
     img: "https://www.legolandia.shop/images/bolalego.png",
     price: "R$599,99"
 }, {
-    name: "Lionel Messi – Lenda do Futebol",
+    name: "Lionel Messi â€“ Lenda do Futebol",
     img: "https://www.legolandia.shop/images/messilego.png",
     price: "R$499,99"
 }, {
-    name: "Cristiano Ronaldo – Lenda do Futebol",
+    name: "Cristiano Ronaldo â€“ Lenda do Futebol",
     img: "https://www.legolandia.shop/images/cr7lego.png",
     price: "R$499,99"
 }, {
-    name: "Vini Jr. – Destaques do Futebol",
+    name: "Vini Jr. â€“ Destaques do Futebol",
     img: "https://www.legolandia.shop/images/vini.png",
     price: "R$299,99"
 }, {
-    name: "Emblema Oficial FIFA World Cup 2026™",
+    name: "Emblema Oficial FIFA World Cup 2026â„¢",
     img: "https://www.legolandia.shop/images/emblema.png",
     price: "R$299,99"
 }, {
-    name: "Lionel Messi – Celebração",
+    name: "Lionel Messi â€“ CelebraÃ§Ã£o",
     img: "https://www.legolandia.shop/images/messi.png",
     price: "R$599,99"
 }, {
-    name: "Cristiano Ronaldo – Destaques",
+    name: "Cristiano Ronaldo â€“ Destaques",
     img: "https://www.legolandia.shop/images/cr7.png",
     price: "R$299,99"
 }, {
-    name: "Kylian Mbappé – Destaques do Futebol",
+    name: "Kylian MbappÃ© â€“ Destaques do Futebol",
     img: "https://www.legolandia.shop/images/mbappe.png",
     price: "R$299,99"
 }, {
-    name: "Lionel Messi – Destaques do Futebol",
+    name: "Lionel Messi â€“ Destaques do Futebol",
     img: "https://www.legolandia.shop/images/messi2.png",
     price: "R$299,99"
 }]
-  , n8 = ["João", "Pedro", "Lucas", "Miguel", "Arthur", "Gabriel", "Rafael", "Bruno", "Felipe", "Daniel", "Maria", "Ana", "Julia", "Sofia", "Isabella", "Helena", "Camila", "Larissa", "Beatriz", "Mariana", "Fernanda", "Carla"]
+  , n8 = ["JoÃ£o", "Pedro", "Lucas", "Miguel", "Arthur", "Gabriel", "Rafael", "Bruno", "Felipe", "Daniel", "Maria", "Ana", "Julia", "Sofia", "Isabella", "Helena", "Camila", "Larissa", "Beatriz", "Mariana", "Fernanda", "Carla"]
   , a8 = ["S.", "O.", "M.", "L.", "P.", "R.", "C.", "F.", "G.", "A."]
-  , o8 = ["São Paulo, SP", "Rio de Janeiro, RJ", "Belo Horizonte, MG", "Curitiba, PR", "Porto Alegre, RS", "Salvador, BA", "Fortaleza, CE", "Brasília, DF", "Recife, PE", "Manaus, AM", "Goiânia, GO", "Florianópolis, SC", "Vitória, ES", "Campinas, SP", "Natal, RN"]
-  , i8 = ["agora", "há 12s", "há 28s", "há 45s", "há 1 min", "há 2 min", "há 3 min"]
+  , o8 = ["SÃ£o Paulo, SP", "Rio de Janeiro, RJ", "Belo Horizonte, MG", "Curitiba, PR", "Porto Alegre, RS", "Salvador, BA", "Fortaleza, CE", "BrasÃ­lia, DF", "Recife, PE", "Manaus, AM", "GoiÃ¢nia, GO", "FlorianÃ³polis, SC", "VitÃ³ria, ES", "Campinas, SP", "Natal, RN"]
+  , i8 = ["agora", "hÃ¡ 12s", "hÃ¡ 28s", "hÃ¡ 45s", "hÃ¡ 1 min", "hÃ¡ 2 min", "hÃ¡ 3 min"]
   , l8 = Array.from({
     length: 20
 }, (e, t) => `https://randomuser.me/api/portraits/men/${t + 10}.jpg`)
@@ -37019,7 +37019,7 @@ const wo = () => {
                         className: "text-[12px] font-semibold text-gray-900 truncate",
                         children: [e.first, " ", e.last]
                     }), n.jsx("span", {
-                        className: "inline-flex items-center justify-center w-3.5 h-3.5 rounded-full bg-[#ff5000] shrink-0",
+                        className: "inline-flex items-center justify-center w-3.5 h-3.5 rounded-full bg-[#ff6a00] shrink-0",
                         children: n.jsx("svg", {
                             width: "8",
                             height: "8",
@@ -37036,10 +37036,10 @@ const wo = () => {
                     })]
                 }), n.jsxs("div", {
                     className: "text-[11px] text-gray-500 leading-tight truncate",
-                    children: [e.city, " • ", e.time]
+                    children: [e.city, " â€¢ ", e.time]
                 }), n.jsxs("div", {
                     className: "text-[11.5px] font-medium text-gray-800 truncate mt-0.5",
-                    children: ["🎁 Resgatou: ", n.jsx("span", {
+                    children: ["ðŸŽ Resgatou: ", n.jsx("span", {
                         className: "text-[#e3000f] font-semibold",
                         children: e.product.name
                     })]
@@ -37053,10 +37053,10 @@ const wo = () => {
     id: "trofeu",
     badge: "EXCLUSIVO",
     badgeColor: "#e3000f",
-    category: "Colecionáveis",
-    name: "Troféu Oficial do Campeonato do Mundo™ da FIFA",
-    desc: "Construa o prêmio máximo do futebol e alcance a vitória com este modelo de réplica.",
-    pieces: "2842 peças",
+    category: "ColecionÃ¡veis",
+    name: "TrofÃ©u Oficial do Campeonato do Mundoâ„¢ da FIFA",
+    desc: "Construa o prÃªmio mÃ¡ximo do futebol e alcance a vitÃ³ria com este modelo de rÃ©plica.",
+    pieces: "2842 peÃ§as",
     age: "12+",
     oldPrice: "R$599,99",
     img: "https://www.legolandia.shop/images/trofeulego.png"
@@ -37064,21 +37064,21 @@ const wo = () => {
     id: "bola",
     badge: "NOVO",
     badgeColor: "#009b48",
-    category: "Colecionáveis",
-    name: "LEGO® Editions Bola de Futebol",
-    desc: "Dê o pontapé inicial à criatividade com um conjunto colecionável inspirado em uma bola de futebol.",
-    pieces: "1498 peças",
+    category: "ColecionÃ¡veis",
+    name: "LEGOÂ® Editions Bola de Futebol",
+    desc: "DÃª o pontapÃ© inicial Ã  criatividade com um conjunto colecionÃ¡vel inspirado em uma bola de futebol.",
+    pieces: "1498 peÃ§as",
     age: "10+",
     oldPrice: "R$599,99",
     img: "https://www.legolandia.shop/images/bolalego.png"
 }, {
     id: "messi-lenda",
-    badge: "PROMOÇÃO",
+    badge: "PROMOÃ‡ÃƒO",
     badgeColor: "#ff8c1a",
     category: "Minifiguras",
-    name: "Lionel Messi – Lenda do Futebol",
-    desc: "Inspire-se no gênio do futebol com esta minifigura colecionável do Messi.",
-    pieces: "958 peças",
+    name: "Lionel Messi â€“ Lenda do Futebol",
+    desc: "Inspire-se no gÃªnio do futebol com esta minifigura colecionÃ¡vel do Messi.",
+    pieces: "958 peÃ§as",
     age: "12+",
     oldPrice: "R$499,99",
     img: "https://www.legolandia.shop/images/messilego.png"
@@ -37087,9 +37087,9 @@ const wo = () => {
     badge: "EXCLUSIVO",
     badgeColor: "#e3000f",
     category: "Minifiguras",
-    name: "Cristiano Ronaldo – Lenda do Futebol",
-    desc: "Minifigura colecionável do Cristiano Ronaldo, recriando momentos mágicos dentro de campo.",
-    pieces: "854 peças",
+    name: "Cristiano Ronaldo â€“ Lenda do Futebol",
+    desc: "Minifigura colecionÃ¡vel do Cristiano Ronaldo, recriando momentos mÃ¡gicos dentro de campo.",
+    pieces: "854 peÃ§as",
     age: "12+",
     oldPrice: "R$499,99",
     img: "https://www.legolandia.shop/images/cr7lego.png"
@@ -37098,9 +37098,9 @@ const wo = () => {
     badge: "MINIFIGURAS",
     badgeColor: "#0055a4",
     category: "Minifiguras",
-    name: "Vini Jr. – Destaques do Futebol",
-    desc: "Velocidade, habilidade e dribles incríveis com esta minifigura do Vinícius Júnior.",
-    pieces: "510 peças",
+    name: "Vini Jr. â€“ Destaques do Futebol",
+    desc: "Velocidade, habilidade e dribles incrÃ­veis com esta minifigura do VinÃ­cius JÃºnior.",
+    pieces: "510 peÃ§as",
     age: "10+",
     oldPrice: "R$299,99",
     img: "https://www.legolandia.shop/images/vini.png"
@@ -37108,10 +37108,10 @@ const wo = () => {
     id: "emblema",
     badge: "NOVO",
     badgeColor: "#009b48",
-    category: "Colecionáveis",
-    name: "Emblema Oficial FIFA World Cup 2026™",
-    desc: "Emblema oficial construído em peças com detalhes marcantes e acabamento premium.",
-    pieces: "298 peças",
+    category: "ColecionÃ¡veis",
+    name: "Emblema Oficial FIFA World Cup 2026â„¢",
+    desc: "Emblema oficial construÃ­do em peÃ§as com detalhes marcantes e acabamento premium.",
+    pieces: "298 peÃ§as",
     age: "10+",
     oldPrice: "R$299,99",
     img: "https://www.legolandia.shop/images/emblema.png"
@@ -37120,20 +37120,20 @@ const wo = () => {
     badge: "MINIFIGURAS",
     badgeColor: "#0055a4",
     category: "Minifiguras",
-    name: "Lionel Messi – Celebração",
-    desc: "Messi em celebração construído em peças com detalhes marcantes e acabamento premium.",
-    pieces: "1427 peças",
+    name: "Lionel Messi â€“ CelebraÃ§Ã£o",
+    desc: "Messi em celebraÃ§Ã£o construÃ­do em peÃ§as com detalhes marcantes e acabamento premium.",
+    pieces: "1427 peÃ§as",
     age: "14+",
     oldPrice: "R$599,99",
     img: "https://www.legolandia.shop/images/messi.png"
 }, {
     id: "cr7-destaques",
-    badge: "PROMOÇÃO",
+    badge: "PROMOÃ‡ÃƒO",
     badgeColor: "#ff8c1a",
     category: "Minifiguras",
-    name: "Cristiano Ronaldo – Destaques do Futebol",
-    desc: "Cena icônica de celebração do CR7 com elementos dinâmicos e detalhes vibrantes.",
-    pieces: "490 peças",
+    name: "Cristiano Ronaldo â€“ Destaques do Futebol",
+    desc: "Cena icÃ´nica de celebraÃ§Ã£o do CR7 com elementos dinÃ¢micos e detalhes vibrantes.",
+    pieces: "490 peÃ§as",
     age: "10+",
     oldPrice: "R$299,99",
     img: "https://www.legolandia.shop/images/cr7.png"
@@ -37142,9 +37142,9 @@ const wo = () => {
     badge: "MINIFIGURAS",
     badgeColor: "#0055a4",
     category: "Minifiguras",
-    name: "Kylian Mbappé – Destaques do Futebol",
-    desc: "Mbappé em pose de chute com uniforme azul clássico e detalhes dinâmicos.",
-    pieces: "490 peças",
+    name: "Kylian MbappÃ© â€“ Destaques do Futebol",
+    desc: "MbappÃ© em pose de chute com uniforme azul clÃ¡ssico e detalhes dinÃ¢micos.",
+    pieces: "490 peÃ§as",
     age: "10+",
     oldPrice: "R$299,99",
     img: "https://www.legolandia.shop/images/mbappe.png"
@@ -37153,14 +37153,14 @@ const wo = () => {
     badge: "NOVO",
     badgeColor: "#009b48",
     category: "Minifiguras",
-    name: "Lionel Messi – Destaques do Futebol",
-    desc: "Messi em cena icônica com bola, trave e detalhes dinâmicos que recriam jogadas decisivas.",
-    pieces: "500 peças",
+    name: "Lionel Messi â€“ Destaques do Futebol",
+    desc: "Messi em cena icÃ´nica com bola, trave e detalhes dinÃ¢micos que recriam jogadas decisivas.",
+    pieces: "500 peÃ§as",
     age: "10+",
     oldPrice: "R$299,99",
     img: "https://www.legolandia.shop/images/messi2.png"
 }]
-  , m8 = ["Todos", "Colecionáveis", "Minifiguras"]
+  , m8 = ["Todos", "ColecionÃ¡veis", "Minifiguras"]
   , Bu = () => n.jsx("div", {
     className: "flex h-3 w-full",
     children: Array.from({
@@ -37254,8 +37254,8 @@ const wo = () => {
         }));
         _.length > 0 && Jn("ViewContent", {
             content_type: "product",
-            content_category: "Brinquedos > LEGO > Coleção FIFA 2026",
-            content_name: "Coleção LEGO FIFA World Cup 2026",
+            content_category: "Brinquedos > LEGO > ColeÃ§Ã£o FIFA 2026",
+            content_name: "ColeÃ§Ã£o LEGO FIFA World Cup 2026",
             currency: "BRL",
             contents: uo(_)
         })
@@ -37368,10 +37368,10 @@ const wo = () => {
                         style: {
                             fontFamily: "'Fredoka', 'Inter', sans-serif"
                         },
-                        children: ["Coleção FIFA", n.jsx("br", {}), "World Cup 2026"]
+                        children: ["ColeÃ§Ã£o FIFA", n.jsx("br", {}), "World Cup 2026"]
                     }), n.jsx("p", {
                         className: "text-[13px] opacity-95 mt-2 max-w-[300px] mx-auto drop-shadow-md",
-                        children: "Construa a emoção do maior torneio de futebol do mundo, peça a peça!"
+                        children: "Construa a emoÃ§Ã£o do maior torneio de futebol do mundo, peÃ§a a peÃ§a!"
                     }), n.jsx("button", {
                         onClick: () => {
                             var _;
@@ -37385,7 +37385,7 @@ const wo = () => {
                             background: "#fdc500",
                             fontFamily: "'Fredoka', 'Inter', sans-serif"
                         },
-                        children: "Ver Produtos ⚽"
+                        children: "Ver Produtos âš½"
                     })]
                 })]
             }), n.jsxs("div", {
@@ -37403,7 +37403,7 @@ const wo = () => {
                     }), n.jsx("span", {
                         className: "relative inline-flex rounded-full h-2 w-2 bg-white"
                     })]
-                }), "🔥 ", a, " pessoas estão vendo esta página agora"]
+                }), "ðŸ”¥ ", a, " pessoas estÃ£o vendo esta pÃ¡gina agora"]
             }), n.jsxs("div", {
                 className: "px-4 py-4",
                 style: {
@@ -37411,7 +37411,7 @@ const wo = () => {
                 },
                 children: [n.jsx("p", {
                     className: "text-center text-gray-900 font-bold text-[14px] mb-2",
-                    children: "Esta promoção termina em:"
+                    children: "Esta promoÃ§Ã£o termina em:"
                 }), n.jsx("div", {
                     className: "flex justify-center gap-2",
                     children: [{
@@ -37447,7 +37447,7 @@ const wo = () => {
                     className: "flex items-center gap-2 mb-3",
                     children: [n.jsx("span", {
                         className: "text-[15px]",
-                        children: "🧱"
+                        children: "ðŸ§±"
                     }), n.jsx("span", {
                         className: "text-[14px] font-black text-gray-900 uppercase",
                         children: "Categorias"
@@ -37516,7 +37516,7 @@ const wo = () => {
                                 children: _.desc
                             }), n.jsxs("div", {
                                 className: "text-[12px] text-gray-500 mt-3",
-                                children: [_.pieces, " • ", _.age]
+                                children: [_.pieces, " â€¢ ", _.age]
                             }), ( () => {
                                 const N = u[_.id] ?? 0
                                   , S = Math.max(8, Math.min(100, N / 8 * 100))
@@ -37539,7 +37539,7 @@ const wo = () => {
                                                 style: {
                                                     color: P
                                                 },
-                                                children: A ? "Últimas unidades!" : T ? "Estoque baixo" : "Em estoque"
+                                                children: A ? "Ãšltimas unidades!" : T ? "Estoque baixo" : "Em estoque"
                                             })]
                                         }), n.jsxs("span", {
                                             className: "text-[11.5px] font-bold text-gray-700",
@@ -37586,7 +37586,7 @@ const wo = () => {
                                         boxShadow: "0 6px 18px rgba(253, 197, 0, 0.6), 0 2px 4px rgba(0,0,0,0.2)",
                                         textShadow: "0 1px 0 rgba(255,255,255,0.4)"
                                     },
-                                    children: "🛒 Resgatar"
+                                    children: "ðŸ›’ Resgatar"
                                 })]
                             })]
                         })]
@@ -37666,7 +37666,7 @@ function sa(e) {
         value: e,
         currency: "EUR"
     }),
-    console.log("✅ TikTok PT Pixel: InitiateCheckout", e))
+    console.log("âœ… TikTok PT Pixel: InitiateCheckout", e))
 }
 const Ul = 0
   , Yc = 169.99
@@ -37677,8 +37677,8 @@ const Ul = 0
   , fr = e => e.toLocaleString("pt-PT", {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2
-}) + " €"
-  , b8 = ["Aveiro", "Beja", "Braga", "Bragança", "Castelo Branco", "Coimbra", "Évora", "Faro", "Guarda", "Leiria", "Lisboa", "Portalegre", "Porto", "Santarém", "Setúbal", "Viana do Castelo", "Vila Real", "Viseu", "Açores", "Madeira"]
+}) + " â‚¬"
+  , b8 = ["Aveiro", "Beja", "Braga", "BraganÃ§a", "Castelo Branco", "Coimbra", "Ã‰vora", "Faro", "Guarda", "Leiria", "Lisboa", "Portalegre", "Porto", "SantarÃ©m", "SetÃºbal", "Viana do Castelo", "Vila Real", "Viseu", "AÃ§ores", "Madeira"]
   , ax = {
     name: "",
     phone: "",
@@ -37877,7 +37877,7 @@ const Ul = 0
                                 style: {
                                     color: "rgb(0, 137, 123)"
                                 },
-                                children: "Finalização da compra segura garantida"
+                                children: "FinalizaÃ§Ã£o da compra segura garantida"
                             })]
                         })]
                     }), n.jsx("div", {
@@ -37961,7 +37961,7 @@ const Ul = 0
                                 })]
                             }), n.jsx("span", {
                                 className: "text-sm font-medium text-gray-900",
-                                children: "Endereço de entrega"
+                                children: "EndereÃ§o de entrega"
                             })]
                         }), n.jsxs("button", {
                             className: "flex items-center gap-1",
@@ -37974,7 +37974,7 @@ const Ul = 0
                                 height: "14",
                                 viewBox: "0 0 24 24",
                                 fill: "none",
-                                stroke: "#e11d48",
+                                stroke: "#f04e00",
                                 strokeWidth: "2.5",
                                 strokeLinecap: "round",
                                 children: [n.jsx("line", {
@@ -37990,14 +37990,14 @@ const Ul = 0
                                 })]
                             }), n.jsx("span", {
                                 className: "text-sm font-medium",
-                                children: "Adicionar endereço"
+                                children: "Adicionar endereÃ§o"
                             })]
                         })]
                     })
                 }), d && n.jsx("div", {
                     className: "h-[6px] w-full",
                     style: {
-                        backgroundImage: "repeating-linear-gradient(90deg, #e11d48 0 18px, #5fc4d0 18px 36px)"
+                        backgroundImage: "repeating-linear-gradient(90deg, #f04e00 0 18px, #5fc4d0 18px 36px)"
                     }
                 }), n.jsxs("div", {
                     className: "bg-white mt-2",
@@ -38005,7 +38005,7 @@ const Ul = 0
                         className: "flex items-center justify-between px-4 pt-3 pb-2",
                         children: [n.jsx("span", {
                             className: "text-sm font-bold text-gray-900",
-                            children: "LEGO® Portugal"
+                            children: "LEGOÂ® Portugal"
                         }), n.jsxs("button", {
                             className: "flex items-center gap-1 text-sm text-gray-400",
                             children: ["Adicionar nota", n.jsx("svg", {
@@ -38026,14 +38026,14 @@ const Ul = 0
                         className: "px-4 py-3 border-t border-gray-100 flex gap-3",
                         children: [n.jsx("img", {
                             src: "https://tktkklego-promotions.online/produtos/lego-trophy-43020/capa/trophy1.jpg",
-                            alt: "LEGO Troféu",
+                            alt: "LEGO TrofÃ©u",
                             className: "w-20 h-20 object-contain rounded-md bg-gray-50 shrink-0",
                             loading: "eager"
                         }), n.jsxs("div", {
                             className: "flex-1 min-w-0",
                             children: [n.jsx("p", {
                                 className: "text-sm text-gray-900 leading-snug line-clamp-2",
-                                children: "LEGO® Troféu Oficial FIFA World Cup™ 2026 — Edição Colecionador"
+                                children: "LEGOÂ® TrofÃ©u Oficial FIFA World Cupâ„¢ 2026 â€” EdiÃ§Ã£o Colecionador"
                             }), n.jsxs("div", {
                                 className: "flex items-baseline gap-2 mt-1",
                                 children: [n.jsx("span", {
@@ -38047,7 +38047,7 @@ const Ul = 0
                                 className: "flex items-center justify-between mt-1",
                                 children: [n.jsx("span", {
                                     className: "text-[11px] text-gray-500",
-                                    children: "Edição Colecionador"
+                                    children: "EdiÃ§Ã£o Colecionador"
                                 }), n.jsx("span", {
                                     className: "text-xs text-gray-700",
                                     children: "x1"
@@ -38067,11 +38067,11 @@ const Ul = 0
                                 width: "20",
                                 height: "15",
                                 rx: "2",
-                                stroke: "#e11d48",
+                                stroke: "#f04e00",
                                 strokeWidth: "1.8"
                             }), n.jsx("path", {
                                 d: "M8 10l4 4 4-4",
-                                stroke: "#e11d48",
+                                stroke: "#f04e00",
                                 strokeWidth: "2",
                                 strokeLinecap: "round",
                                 strokeLinejoin: "round"
@@ -38098,10 +38098,10 @@ const Ul = 0
                     children: [n.jsxs("div", {
                         children: [n.jsx("div", {
                             className: "text-sm font-bold text-gray-900",
-                            children: "Recebe até 24 de abr - 28 de abr"
+                            children: "Recebe atÃ© 24 de abr - 28 de abr"
                         }), n.jsx("div", {
                             className: "text-[11px] text-gray-500 mt-0.5",
-                            children: "Envio padrão"
+                            children: "Envio padrÃ£o"
                         })]
                     }), n.jsxs("div", {
                         className: "flex items-center gap-2",
@@ -38113,7 +38113,7 @@ const Ul = 0
                             style: {
                                 color: "rgb(0, 137, 123)"
                             },
-                            children: "Grátis"
+                            children: "GrÃ¡tis"
                         })]
                     })]
                 }), n.jsxs("div", {
@@ -38129,11 +38129,11 @@ const Ul = 0
                             width: "20",
                             height: "15",
                             rx: "2",
-                            stroke: "#e11d48",
+                            stroke: "#f04e00",
                             strokeWidth: "1.8"
                         }), n.jsx("path", {
                             d: "M8 10l4 4 4-4",
-                            stroke: "#e11d48",
+                            stroke: "#f04e00",
                             strokeWidth: "2",
                             strokeLinecap: "round",
                             strokeLinejoin: "round"
@@ -38147,7 +38147,7 @@ const Ul = 0
                             backgroundColor: "#e6f5f3",
                             color: "rgb(0, 137, 123)"
                         },
-                        children: "Envio grátis"
+                        children: "Envio grÃ¡tis"
                     })]
                 }), n.jsxs("div", {
                     className: "bg-white mt-2 px-4 py-4",
@@ -38188,7 +38188,7 @@ const Ul = 0
                             className: "flex items-center justify-between",
                             children: [n.jsx("span", {
                                 className: "text-xs text-gray-500",
-                                children: "Preço original"
+                                children: "PreÃ§o original"
                             }), n.jsx("span", {
                                 className: "text-xs text-gray-700",
                                 children: fr(Yc)
@@ -38209,7 +38209,7 @@ const Ul = 0
                             className: "flex items-center justify-between",
                             children: [n.jsx("span", {
                                 className: "text-xs text-gray-500",
-                                children: "Cupões do vendedor"
+                                children: "CupÃµes do vendedor"
                             }), n.jsxs("span", {
                                 className: "text-xs",
                                 style: {
@@ -38230,7 +38230,7 @@ const Ul = 0
                                 children: fr(_)
                             }), n.jsx("div", {
                                 className: "text-[10px] text-gray-400",
-                                children: "IVA incluído"
+                                children: "IVA incluÃ­do"
                             })]
                         })]
                     })]
@@ -38247,7 +38247,7 @@ const Ul = 0
                             children: n.jsxs("span", {
                                 className: "text-[10px] font-black tracking-tight",
                                 style: {
-                                    color: "#e11d48"
+                                    color: "#f04e00"
                                 },
                                 children: ["MB", n.jsx("br", {}), "WAY"]
                             })
@@ -38258,7 +38258,7 @@ const Ul = 0
                                 children: "MB WAY"
                             }), n.jsx("div", {
                                 className: "text-[10px] text-gray-400",
-                                children: "Confirma o pagamento na tua app. Instantâneo."
+                                children: "Confirma o pagamento na tua app. InstantÃ¢neo."
                             })]
                         }), n.jsx("div", {
                             className: `w-5 h-5 rounded-full border-2 flex items-center justify-center ${t === "mbway" ? "border-rose-500" : "border-gray-300"}`,
@@ -38287,7 +38287,7 @@ const Ul = 0
                                 children: "Multibanco"
                             }), n.jsx("div", {
                                 className: "text-[10px] text-gray-400",
-                                children: "Paga num terminal ATM ou através do homebanking."
+                                children: "Paga num terminal ATM ou atravÃ©s do homebanking."
                             })]
                         }), n.jsx("div", {
                             className: `w-5 h-5 rounded-full border-2 flex items-center justify-center ${t === "multibanco" ? "border-rose-500" : "border-gray-300"}`,
@@ -38308,7 +38308,7 @@ const Ul = 0
                             children: "Termos de uso e venda do TikTok Shop"
                         }), " e reconheces que leste e concordaste com a ", n.jsx("span", {
                             className: "font-bold text-gray-900",
-                            children: "Política de privacidade do TikTok"
+                            children: "PolÃ­tica de privacidade do TikTok"
                         }), "."]
                     })
                 })]
@@ -38321,13 +38321,13 @@ const Ul = 0
                     },
                     children: [n.jsx("span", {
                         className: "text-base",
-                        children: "☺"
+                        children: "â˜º"
                     }), n.jsxs("span", {
                         className: "text-sm font-medium",
                         style: {
                             color: "rgb(225, 29, 72)"
                         },
-                        children: ["Estás a poupar ", fr(x8), " neste pedido."]
+                        children: ["EstÃ¡s a poupar ", fr(x8), " neste pedido."]
                     })]
                 }), n.jsxs("div", {
                     className: "bg-white border-t border-gray-100 px-4 pt-2 pb-2",
@@ -38368,10 +38368,10 @@ const Ul = 0
                         className: "px-6 pt-6 pb-5 text-center",
                         children: [n.jsx("div", {
                             className: "text-[17px] font-bold text-gray-900 mb-2",
-                            children: "Adicionar endereço de entrega"
+                            children: "Adicionar endereÃ§o de entrega"
                         }), n.jsx("p", {
                             className: "text-[13px] text-gray-600 leading-relaxed",
-                            children: "A tua conta não tem um endereço de envio. Adiciona um para prosseguir com a finalização da compra."
+                            children: "A tua conta nÃ£o tem um endereÃ§o de envio. Adiciona um para prosseguir com a finalizaÃ§Ã£o da compra."
                         })]
                     }), n.jsxs("div", {
                         className: "flex border-t border-gray-100",
@@ -38416,7 +38416,7 @@ const Ul = 0
                                 })
                             }), n.jsx("div", {
                                 className: "flex-1 text-center text-base font-bold text-gray-900",
-                                children: "Adicionar endereço de entrega"
+                                children: "Adicionar endereÃ§o de entrega"
                             }), n.jsx("div", {
                                 className: "w-6"
                             })]
@@ -38427,7 +38427,7 @@ const Ul = 0
                             className: "px-4 pt-4",
                             children: [n.jsx("div", {
                                 className: "text-[15px] font-bold text-gray-900 mb-2",
-                                children: "Informações de contacto"
+                                children: "InformaÃ§Ãµes de contacto"
                             }), n.jsxs("div", {
                                 className: "bg-white rounded-xl px-4",
                                 children: [n.jsx("input", {
@@ -38458,7 +38458,7 @@ const Ul = 0
                                     style: {
                                         fontSize: 16
                                     },
-                                    placeholder: "NIF / Número de Contribuinte (opcional)",
+                                    placeholder: "NIF / NÃºmero de Contribuinte (opcional)",
                                     inputMode: "numeric",
                                     value: x.nif,
                                     onChange: T("nif")
@@ -38475,7 +38475,7 @@ const Ul = 0
                                 })]
                             }), n.jsx("div", {
                                 className: "text-[15px] font-bold text-gray-900 mt-5 mb-2",
-                                children: "Informações de endereço"
+                                children: "InformaÃ§Ãµes de endereÃ§o"
                             }), n.jsxs("div", {
                                 className: "bg-white rounded-xl px-4",
                                 children: [n.jsx("input", {
@@ -38483,7 +38483,7 @@ const Ul = 0
                                     style: {
                                         fontSize: 16
                                     },
-                                    placeholder: "Código Postal (ex: 1000-001)",
+                                    placeholder: "CÃ³digo Postal (ex: 1000-001)",
                                     inputMode: "numeric",
                                     value: x.postal,
                                     onChange: T("postal")
@@ -38541,7 +38541,7 @@ const Ul = 0
                                     style: {
                                         fontSize: 16
                                     },
-                                    placeholder: 'Nº da porta. Usa "s/n" se não houver',
+                                    placeholder: 'NÂº da porta. Usa "s/n" se nÃ£o houver',
                                     value: x.numero,
                                     onChange: T("numero")
                                 })]
@@ -38551,10 +38551,10 @@ const Ul = 0
                         className: "fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] bg-white border-t border-gray-100 px-4 pt-3 pb-3 z-10",
                         children: [n.jsxs("p", {
                             className: "text-[11px] text-gray-500 text-center mb-2 leading-relaxed",
-                            children: ["Lê a ", n.jsx("span", {
+                            children: ["LÃª a ", n.jsx("span", {
                                 className: "font-bold text-gray-900",
-                                children: "Política de privacidade do TikTok"
-                            }), " para saberes como usamos as tuas informações pessoais."]
+                                children: "PolÃ­tica de privacidade do TikTok"
+                            }), " para saberes como usamos as tuas informaÃ§Ãµes pessoais."]
                         }), n.jsx("button", {
                             onClick: A,
                             disabled: !N,
@@ -38575,7 +38575,7 @@ const Ul = 0
   , y8 = e => e.toLocaleString("pt-PT", {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2
-}) + " €"
+}) + " â‚¬"
   , w8 = () => {
     const e = je()
       , t = p.useMemo( () => {
@@ -38667,7 +38667,7 @@ const Ul = 0
                     throw new Error(((w = b == null ? void 0 : b.data) == null ? void 0 : w.message) || b.error);
                 const _ = (b == null ? void 0 : b.transactionID) || (b == null ? void 0 : b.id);
                 if (!_)
-                    throw new Error("Resposta inválida do gateway");
+                    throw new Error("Resposta invÃ¡lida do gateway");
                 h(_),
                 l("waiting"),
                 x(_)
@@ -38723,7 +38723,7 @@ const Ul = 0
                     children: [n.jsx("div", {
                         className: "px-3 py-2 border-[3px] rounded",
                         style: {
-                            borderColor: "#e11d48"
+                            borderColor: "#f04e00"
                         },
                         children: n.jsx("span", {
                             className: "text-2xl font-black",
@@ -38738,10 +38738,10 @@ const Ul = 0
                     })]
                 }), n.jsx("h1", {
                     className: "text-[19px] font-bold text-gray-900 text-center",
-                    children: "Confirma o teu número MB WAY"
+                    children: "Confirma o teu nÃºmero MB WAY"
                 }), n.jsx("p", {
                     className: "text-[13px] text-gray-500 text-center mt-2 leading-relaxed max-w-[320px]",
-                    children: "Iremos enviar uma notificação de pagamento diretamente para a tua app MB WAY."
+                    children: "Iremos enviar uma notificaÃ§Ã£o de pagamento diretamente para a tua app MB WAY."
                 }), n.jsxs("div", {
                     className: "w-full mt-8 bg-gray-50 rounded-xl flex items-center px-4",
                     children: [n.jsx("span", {
@@ -38780,21 +38780,21 @@ const Ul = 0
                                 opacity: "0.25"
                             }), n.jsx("path", {
                                 d: "M12 2a10 10 0 0 1 10 10",
-                                stroke: "#e11d48",
+                                stroke: "#f04e00",
                                 strokeWidth: "3",
                                 strokeLinecap: "round"
                             })]
-                        }), "Aguardando confirmação na tua app MB WAY…"]
+                        }), "Aguardando confirmaÃ§Ã£o na tua app MB WAYâ€¦"]
                     }), u && n.jsxs("div", {
                         className: "text-[10px] text-gray-400 mt-1",
-                        children: ["ID: ", u.slice(0, 8), "…"]
+                        children: ["ID: ", u.slice(0, 8), "â€¦"]
                     })]
                 }), i === "completed" && n.jsx("div", {
                     className: "mt-6 text-sm font-semibold",
                     style: {
                         color: "rgb(0, 137, 123)"
                     },
-                    children: "✓ Pagamento confirmado! A redirecionar…"
+                    children: "âœ“ Pagamento confirmado! A redirecionarâ€¦"
                 }), c && n.jsx("div", {
                     className: "mt-6 text-sm text-center",
                     style: {
@@ -38812,7 +38812,7 @@ const Ul = 0
                         backgroundColor: "rgb(225, 29, 72)",
                         opacity: !m || a || i === "waiting" || i === "completed" ? .4 : 1
                     },
-                    children: a ? "A processar…" : i === "waiting" ? "A aguardar confirmação…" : "Confirmar pagamento"
+                    children: a ? "A processarâ€¦" : i === "waiting" ? "A aguardar confirmaÃ§Ã£oâ€¦" : "Confirmar pagamento"
                 })
             })]
         })
@@ -38852,7 +38852,7 @@ const Aw = {
     id: "wap-premier-2600",
     slug: "",
     route: "/wrap",
-    name: "Lavadora de Alta Pressão 1800W 2000PSI WAP Premier 2600",
+    name: "Lavadora de Alta PressÃ£o 1800W 2000PSI WAP Premier 2600",
     shortName: "Premier 2600",
     ref: "FW004196 (127V) / FW004197 (220V)",
     tagline: "Uma lavadora diferente para quem quer desejar ser diferente!",
@@ -38871,14 +38871,14 @@ const Aw = {
     width: "29cm",
     depth: "81cm",
     weight: "7,5Kg",
-    description: ["Potente, robusta e eficiente, a lavadora de alta pressão WAP Premier 2600 é a melhor opção para limpar as sujeiras mais profundas com rapidez e agilidade, economizando tempo e até 80% de água se comparada à mangueira comum. Com bico turbo, potência de 1800W e pressão máxima de 2000 PSI é o equipamento perfeito para a remoção de níveis incrustados de sujeira em diversos tipos de pisos e superfícies.", "Equipada com alça e rodas que facilitam o transporte, a WAP Premier 2600 conta com cabo elétrico de 5 metros, mangueira de alta pressão de 5 metros, trava de segurança da pistola, bico regulável (concentrado ou leque), aplicador de detergente e o sistema stop total, que corta o fluxo de água e a energia do motor ao soltar o gatilho, poupando energia e aumentando a vida útil do motor.", "A lavadora de alta pressão conta também com bomba axial com cabeçote de alumínio e pistões em aço inox que conferem mais durabilidade para o produto. Para deixar o produto mais completo, a máquina vem equipada também com o bico turbo que possibilita a limpeza de sujeiras pesadas de forma mais prática e rápida."],
+    description: ["Potente, robusta e eficiente, a lavadora de alta pressÃ£o WAP Premier 2600 Ã© a melhor opÃ§Ã£o para limpar as sujeiras mais profundas com rapidez e agilidade, economizando tempo e atÃ© 80% de Ã¡gua se comparada Ã  mangueira comum. Com bico turbo, potÃªncia de 1800W e pressÃ£o mÃ¡xima de 2000 PSI Ã© o equipamento perfeito para a remoÃ§Ã£o de nÃ­veis incrustados de sujeira em diversos tipos de pisos e superfÃ­cies.", "Equipada com alÃ§a e rodas que facilitam o transporte, a WAP Premier 2600 conta com cabo elÃ©trico de 5 metros, mangueira de alta pressÃ£o de 5 metros, trava de seguranÃ§a da pistola, bico regulÃ¡vel (concentrado ou leque), aplicador de detergente e o sistema stop total, que corta o fluxo de Ã¡gua e a energia do motor ao soltar o gatilho, poupando energia e aumentando a vida Ãºtil do motor.", "A lavadora de alta pressÃ£o conta tambÃ©m com bomba axial com cabeÃ§ote de alumÃ­nio e pistÃµes em aÃ§o inox que conferem mais durabilidade para o produto. Para deixar o produto mais completo, a mÃ¡quina vem equipada tambÃ©m com o bico turbo que possibilita a limpeza de sujeiras pesadas de forma mais prÃ¡tica e rÃ¡pida."],
     discountBadge: "20% OFF"
 }
   , Rw = {
     id: "wap-wl-1820",
     slug: "wl1820",
     route: "/wrap/wl1820",
-    name: "Lavadora de Alta Pressão 1400W 1500PSI WAP WL 1820",
+    name: "Lavadora de Alta PressÃ£o 1400W 1500PSI WAP WL 1820",
     shortName: "WL 1820",
     ref: "FW004180 (127V) / FW004181 (220V)",
     tagline: "Compacta e potente para o dia a dia da sua casa.",
@@ -38897,17 +38897,17 @@ const Aw = {
     width: "27cm",
     depth: "75cm",
     weight: "5,8Kg",
-    description: ["A WAP WL 1820 é a escolha ideal para quem busca uma lavadora compacta, leve e com excelente desempenho. Com 1400W de potência e 1500 PSI de pressão máxima, ela remove sujeiras com facilidade em pisos, calçadas, carros e motos.", "Possui bico regulável que alterna entre jatos concentrado e leque, mangueira de alta pressão de 4 metros e cabo elétrico generoso. Sistema Total Stop que aumenta a vida útil do motor e economiza energia.", "Design moderno, fácil de transportar e armazenar. A solução perfeita para quem quer praticidade sem abrir mão da potência WAP."],
+    description: ["A WAP WL 1820 Ã© a escolha ideal para quem busca uma lavadora compacta, leve e com excelente desempenho. Com 1400W de potÃªncia e 1500 PSI de pressÃ£o mÃ¡xima, ela remove sujeiras com facilidade em pisos, calÃ§adas, carros e motos.", "Possui bico regulÃ¡vel que alterna entre jatos concentrado e leque, mangueira de alta pressÃ£o de 4 metros e cabo elÃ©trico generoso. Sistema Total Stop que aumenta a vida Ãºtil do motor e economiza energia.", "Design moderno, fÃ¡cil de transportar e armazenar. A soluÃ§Ã£o perfeita para quem quer praticidade sem abrir mÃ£o da potÃªncia WAP."],
     discountBadge: "20% OFF"
 }
   , Ow = {
     id: "wap-lider-2200",
     slug: "lider2200",
     route: "/wrap/lider2200",
-    name: "Lavadora de Alta Pressão 1750W 1800PSI WAP Líder 2200",
-    shortName: "Líder 2200",
+    name: "Lavadora de Alta PressÃ£o 1750W 1800PSI WAP LÃ­der 2200",
+    shortName: "LÃ­der 2200",
     ref: "FW004220 (127V) / FW004221 (220V)",
-    tagline: "Líder em performance para limpeza pesada.",
+    tagline: "LÃ­der em performance para limpeza pesada.",
     price: 64.9,
     oldPrice: 259,
     image: "/wrap/related/lider2200-1.jpg",
@@ -38923,17 +38923,17 @@ const Aw = {
     width: "28cm",
     depth: "78cm",
     weight: "6,9Kg",
-    description: ["A WAP Líder 2200 combina potência de 1750W com 1800 PSI de pressão máxima para enfrentar as sujeiras mais difíceis com facilidade. Ideal para uso doméstico intenso e pequenos serviços profissionais.", "Conta com bomba axial reforçada, bico regulável, mangueira de alta pressão de 5 metros e sistema Total Stop. Possui rodas e alça que facilitam o transporte para qualquer ambiente.", "Robusta, durável e com a qualidade WAP que você já conhece. A escolha certa para quem precisa de eficiência no dia a dia."],
+    description: ["A WAP LÃ­der 2200 combina potÃªncia de 1750W com 1800 PSI de pressÃ£o mÃ¡xima para enfrentar as sujeiras mais difÃ­ceis com facilidade. Ideal para uso domÃ©stico intenso e pequenos serviÃ§os profissionais.", "Conta com bomba axial reforÃ§ada, bico regulÃ¡vel, mangueira de alta pressÃ£o de 5 metros e sistema Total Stop. Possui rodas e alÃ§a que facilitam o transporte para qualquer ambiente.", "Robusta, durÃ¡vel e com a qualidade WAP que vocÃª jÃ¡ conhece. A escolha certa para quem precisa de eficiÃªncia no dia a dia."],
     discountBadge: "20% OFF"
 }
   , Iw = {
     id: "wap-agil-1800",
     slug: "agil1800",
     route: "/wrap/agil1800",
-    name: "Lavadora de Alta Pressão 1400W 1300PSI WAP Ágil 1800",
-    shortName: "Ágil 1800",
+    name: "Lavadora de Alta PressÃ£o 1400W 1300PSI WAP Ãgil 1800",
+    shortName: "Ãgil 1800",
     ref: "FW004178 (127V) / FW004179 (220V)",
-    tagline: "Ágil, leve e perfeita para limpezas rápidas.",
+    tagline: "Ãgil, leve e perfeita para limpezas rÃ¡pidas.",
     price: 49.9,
     oldPrice: 199,
     image: "/wrap/related/agil1800-1.jpg",
@@ -38949,17 +38949,17 @@ const Aw = {
     width: "25cm",
     depth: "70cm",
     weight: "4,9Kg",
-    description: ["A WAP Ágil 1800 é a lavadora compacta perfeita para limpezas rápidas no dia a dia. Com 1400W de potência e 1300 PSI, oferece desempenho surpreendente em um equipamento leve e fácil de manusear.", "Possui design ergonômico, bico regulável, mangueira de alta pressão de 3 metros e cabo elétrico de 5 metros. Sistema Total Stop para maior durabilidade do motor.", "Excelente para apartamentos, áreas externas pequenas, motos, bicicletas e jardim. A solução prática para sua casa."],
+    description: ["A WAP Ãgil 1800 Ã© a lavadora compacta perfeita para limpezas rÃ¡pidas no dia a dia. Com 1400W de potÃªncia e 1300 PSI, oferece desempenho surpreendente em um equipamento leve e fÃ¡cil de manusear.", "Possui design ergonÃ´mico, bico regulÃ¡vel, mangueira de alta pressÃ£o de 3 metros e cabo elÃ©trico de 5 metros. Sistema Total Stop para maior durabilidade do motor.", "Excelente para apartamentos, Ã¡reas externas pequenas, motos, bicicletas e jardim. A soluÃ§Ã£o prÃ¡tica para sua casa."],
     discountBadge: "20% OFF"
 }
   , Lw = {
     id: "wap-ousada-plus-2200",
     slug: "ousada2200",
     route: "/wrap/ousada2200",
-    name: "Lavadora de Alta Pressão 1500W 1750PSI WAP Ousada Plus 2200",
+    name: "Lavadora de Alta PressÃ£o 1500W 1750PSI WAP Ousada Plus 2200",
     shortName: "Ousada Plus 2200",
     ref: "FW004222 (127V) / FW004223 (220V)",
-    tagline: "Ousada na potência e no design.",
+    tagline: "Ousada na potÃªncia e no design.",
     price: 59.9,
     oldPrice: 239,
     image: "/wrap/related/ousada2200-1.jpg",
@@ -38975,7 +38975,7 @@ const Aw = {
     width: "28cm",
     depth: "76cm",
     weight: "6,2Kg",
-    description: ["A WAP Ousada Plus 2200 traz potência de 1500W e 1750 PSI de pressão máxima, em um design moderno e arrojado. Perfeita para limpeza completa de áreas externas, veículos e equipamentos.", "Equipada com bico regulável, mangueira de alta pressão de 5 metros, aplicador de detergente e sistema Total Stop. Rodas e alça reforçadas para mobilidade total.", "Ousada no desempenho, prática no uso. A WAP Ousada Plus 2200 é a escolha de quem não abre mão de qualidade."],
+    description: ["A WAP Ousada Plus 2200 traz potÃªncia de 1500W e 1750 PSI de pressÃ£o mÃ¡xima, em um design moderno e arrojado. Perfeita para limpeza completa de Ã¡reas externas, veÃ­culos e equipamentos.", "Equipada com bico regulÃ¡vel, mangueira de alta pressÃ£o de 5 metros, aplicador de detergente e sistema Total Stop. Rodas e alÃ§a reforÃ§adas para mobilidade total.", "Ousada no desempenho, prÃ¡tica no uso. A WAP Ousada Plus 2200 Ã© a escolha de quem nÃ£o abre mÃ£o de qualidade."],
     discountBadge: "20% OFF"
 }
   , _8 = [Aw, Rw, Ow, Iw, Lw]
@@ -38997,7 +38997,7 @@ const E8 = p.lazy( () => pe( () => import("./WapReviewsPopup-eUVRaEgy.js"), []))
     avatar: "/images/panela-mimo/avatar-f1.jpg",
     date: "12/02/2026",
     title: "Excelente lavadora!",
-    text: "Comprei para lavar o quintal e o carro. A pressão é muito forte, tira sujeira pesada com facilidade. Recomendo demais!",
+    text: "Comprei para lavar o quintal e o carro. A pressÃ£o Ã© muito forte, tira sujeira pesada com facilidade. Recomendo demais!",
     photos: ["/wrap/review-completa.webp", "/wrap/review-frente.webp"],
     helpful: 14
 }, {
@@ -39005,15 +39005,15 @@ const E8 = p.lazy( () => pe( () => import("./WapReviewsPopup-eUVRaEgy.js"), []))
     avatar: "/images/panela-mimo/avatar-ana.jpeg",
     date: "28/01/2026",
     title: "Muito boa, super potente!",
-    text: "A lavadora funciona muito bem, pressão excelente. As rodas facilitam muito o transporte. Produto top, recomendo!",
+    text: "A lavadora funciona muito bem, pressÃ£o excelente. As rodas facilitam muito o transporte. Produto top, recomendo!",
     photos: ["/wrap/review-caixa.webp", "/wrap/review-caixa2.webp"],
     helpful: 8
 }, {
     name: "Roberto F.",
     avatar: "/images/panela-mimo/avatar-f2.jpg",
     date: "15/01/2026",
-    title: "Melhor custo-benefício",
-    text: "Já tive outras lavadoras e essa é de longe a melhor nessa faixa de preço. O bico turbo faz toda a diferença na limpeza pesada. Motor potente e silencioso.",
+    title: "Melhor custo-benefÃ­cio",
+    text: "JÃ¡ tive outras lavadoras e essa Ã© de longe a melhor nessa faixa de preÃ§o. O bico turbo faz toda a diferenÃ§a na limpeza pesada. Motor potente e silencioso.",
     photos: ["/wrap/review-uso1.webp"],
     helpful: 21
 }];
@@ -39051,13 +39051,13 @@ function nl({product: e}) {
         if (v(""),
         x(null),
         E.length !== 8) {
-            v("CEP inválido");
+            v("CEP invÃ¡lido");
             return
         }
         w(!0);
         try {
             const j = await (await fetch(`https://viacep.com.br/ws/${E}/json/`)).json();
-            j.erro ? v("CEP não encontrado") : x({
+            j.erro ? v("CEP nÃ£o encontrado") : x({
                 city: j.localidade,
                 state: j.uf
             })
@@ -39123,7 +39123,7 @@ function nl({product: e}) {
             children: [n.jsx("span", {
                 className: "font-bold text-orange-400",
                 children: "75% de desconto"
-            }), " em todo o site 🔥"]
+            }), " em todo o site ðŸ”¥"]
         }), n.jsx("header", {
             className: "border-b border-neutral-200 bg-white sticky top-0 z-30",
             children: n.jsxs("div", {
@@ -39150,7 +39150,7 @@ function nl({product: e}) {
                         className: "flex items-center gap-1.5 text-neutral-700 hover:text-orange-500",
                         children: [n.jsx(an, {
                             className: "w-4 h-4"
-                        }), " Assistência Técnica"]
+                        }), " AssistÃªncia TÃ©cnica"]
                     }), n.jsxs("button", {
                         className: "flex items-center gap-1.5 text-neutral-700 hover:text-orange-500",
                         children: [n.jsx(ti, {
@@ -39171,7 +39171,7 @@ function nl({product: e}) {
             })
         }), n.jsxs("div", {
             className: "max-w-7xl mx-auto px-3 md:px-4 pt-3 md:pt-4 text-[11px] md:text-xs text-neutral-500 break-words",
-            children: ["Home > Lavadoras de Alta Pressão > ", n.jsx("span", {
+            children: ["Home > Lavadoras de Alta PressÃ£o > ", n.jsx("span", {
                 className: "text-neutral-900",
                 children: e.shortName
             })]
@@ -39255,14 +39255,14 @@ function nl({product: e}) {
                         })]
                     }), n.jsx("p", {
                         className: "text-sm text-neutral-500",
-                        children: "à vista no pix ou boleto"
+                        children: "Ã  vista no pix ou boleto"
                     })]
                 }), n.jsxs("div", {
                     ref: A,
                     className: `mt-6 rounded-xl transition-all ${C ? "ring-2 ring-red-500 ring-offset-4 animate-pulse bg-red-50 p-3 -m-3" : ""}`,
                     children: [n.jsx("p", {
                         className: `text-sm font-medium mb-2 ${C ? "text-red-600 font-bold" : ""}`,
-                        children: C ? "⚠ Selecione a tensão / voltagem para continuar:" : "Selecione a tensão / voltagem:"
+                        children: C ? "âš  Selecione a tensÃ£o / voltagem para continuar:" : "Selecione a tensÃ£o / voltagem:"
                     }), n.jsx("div", {
                         className: "flex gap-2",
                         children: ["127V", "220V"].map(E => n.jsx("button", {
@@ -39343,16 +39343,16 @@ function nl({product: e}) {
                                 className: "text-xs text-neutral-600",
                                 children: ["Receba em ", n.jsx("span", {
                                     className: "font-semibold text-neutral-900",
-                                    children: "2 a 4 dias úteis"
+                                    children: "2 a 4 dias Ãºteis"
                                 })]
                             })]
                         }), n.jsx("span", {
                             className: "text-sm font-bold text-green-600",
-                            children: "GRÁTIS"
+                            children: "GRÃTIS"
                         })]
                     }), n.jsx("button", {
                         className: "mt-2 text-xs text-orange-500 hover:underline",
-                        children: "Não sei meu CEP"
+                        children: "NÃ£o sei meu CEP"
                     })]
                 })]
             })]
@@ -39396,7 +39396,7 @@ function nl({product: e}) {
                 className: "bg-white rounded-2xl border border-neutral-200 p-4",
                 children: [n.jsx("h2", {
                     className: "font-bold text-neutral-900 text-sm md:text-base text-center mb-1",
-                    children: "📦 VEJA COMO ELA CHEGA EM CASA"
+                    children: "ðŸ“¦ VEJA COMO ELA CHEGA EM CASA"
                 }), n.jsx("p", {
                     className: "text-xs text-neutral-500 text-center mb-3",
                     children: "Assista o unboxing completo"
@@ -39424,7 +39424,7 @@ function nl({product: e}) {
                     className: "relative w-full rounded-xl overflow-hidden group block",
                     children: [n.jsx("img", {
                         src: Ir(r[0]),
-                        alt: "Veja o vídeo",
+                        alt: "Veja o vÃ­deo",
                         className: "w-full aspect-square object-contain bg-neutral-50",
                         loading: "lazy",
                         decoding: "async"
@@ -39453,13 +39453,13 @@ function nl({product: e}) {
                 className: "border-b border-neutral-200 flex gap-4 md:gap-6 overflow-x-auto scrollbar-hide",
                 children: [{
                     id: "desc",
-                    label: "Descrição"
+                    label: "DescriÃ§Ã£o"
                 }, {
                     id: "spec",
-                    label: "Especificações"
+                    label: "EspecificaÃ§Ãµes"
                 }, {
                     id: "ficha",
-                    label: "Ficha técnica"
+                    label: "Ficha tÃ©cnica"
                 }].map(E => n.jsx("button", {
                     onClick: () => h(E.id),
                     className: `pb-3 text-sm font-semibold border-b-2 transition ${u === E.id ? "border-orange-500 text-orange-500" : "border-transparent text-neutral-500"}`,
@@ -39477,28 +39477,28 @@ function nl({product: e}) {
                 }), u === "spec" && n.jsxs("ul", {
                     className: "list-disc pl-5 space-y-1",
                     children: [n.jsxs("li", {
-                        children: ["Potência: ", e.power]
+                        children: ["PotÃªncia: ", e.power]
                     }), n.jsxs("li", {
-                        children: ["Pressão máxima: ", e.pressure]
+                        children: ["PressÃ£o mÃ¡xima: ", e.pressure]
                     }), n.jsxs("li", {
-                        children: ["Vazão: ", e.flow]
+                        children: ["VazÃ£o: ", e.flow]
                     }), n.jsx("li", {
-                        children: "Cabo elétrico: 5m"
+                        children: "Cabo elÃ©trico: 5m"
                     }), n.jsx("li", {
                         children: "Mangueira: 5m"
                     }), n.jsx("li", {
-                        children: "Bomba axial com cabeçote em alumínio"
+                        children: "Bomba axial com cabeÃ§ote em alumÃ­nio"
                     })]
                 }), u === "ficha" && n.jsxs("ul", {
                     className: "list-disc pl-5 space-y-1",
                     children: [n.jsx("li", {
-                        children: "Tensão: 127V ou 220V"
+                        children: "TensÃ£o: 127V ou 220V"
                     }), n.jsx("li", {
-                        children: "Frequência: 60Hz"
+                        children: "FrequÃªncia: 60Hz"
                     }), n.jsxs("li", {
                         children: ["Peso: ", e.weight]
                     }), n.jsxs("li", {
-                        children: ["Dimensões: ", e.height, " x ", e.width, " x ", e.depth]
+                        children: ["DimensÃµes: ", e.height, " x ", e.width, " x ", e.depth]
                     }), n.jsx("li", {
                         children: "Garantia: 12 meses"
                     })]
@@ -39508,7 +39508,7 @@ function nl({product: e}) {
             className: "max-w-7xl mx-auto px-3 md:px-4 mt-8 md:mt-10",
             children: [n.jsx("h2", {
                 className: "text-xl md:text-2xl font-bold mb-4",
-                children: "Avaliações dos Clientes"
+                children: "AvaliaÃ§Ãµes dos Clientes"
             }), n.jsxs("div", {
                 className: "grid md:grid-cols-3 gap-4 md:gap-6",
                 children: [n.jsxs("div", {
@@ -39523,7 +39523,7 @@ function nl({product: e}) {
                         }, E))
                     }), n.jsxs("p", {
                         className: "text-sm text-neutral-500",
-                        children: [e.reviewsCount, " avaliações"]
+                        children: [e.reviewsCount, " avaliaÃ§Ãµes"]
                     }), n.jsx("div", {
                         className: "mt-4 space-y-1.5 text-left",
                         children: [{
@@ -39617,12 +39617,12 @@ function nl({product: e}) {
                             }, k))
                         }), n.jsxs("p", {
                             className: "text-xs text-neutral-500 mt-3",
-                            children: ["Útil (", E.helpful, ")"]
+                            children: ["Ãštil (", E.helpful, ")"]
                         })]
                     }, R)), n.jsx("button", {
                         onClick: () => N(!0),
                         className: "w-full py-3 border-2 border-neutral-300 rounded-lg font-semibold text-sm hover:border-orange-500 hover:text-orange-500",
-                        children: "Ver mais avaliações (29 restantes)"
+                        children: "Ver mais avaliaÃ§Ãµes (29 restantes)"
                     })]
                 })]
             })]
@@ -39632,7 +39632,7 @@ function nl({product: e}) {
                 icon: n.jsx(Yh, {
                     className: "w-6 h-6"
                 }),
-                t: "Parcelas até 10x",
+                t: "Parcelas atÃ© 10x",
                 s: "sem juros"
             }, {
                 icon: n.jsx(ot, {
@@ -39707,7 +39707,7 @@ function nl({product: e}) {
                             children: M(E.price)
                         }), n.jsxs("p", {
                             className: "text-[10px] text-neutral-500",
-                            children: ["até 10x de ", M(E.price / 10)]
+                            children: ["atÃ© 10x de ", M(E.price / 10)]
                         }), n.jsx("span", {
                             className: "mt-3 inline-block text-center bg-black text-white text-xs font-bold py-2 rounded-lg group-hover:bg-orange-500 transition",
                             children: "Ver produto"
@@ -39727,7 +39727,7 @@ function nl({product: e}) {
                     }), "p"]
                 }), n.jsx("p", {
                     className: "mt-3 text-sm text-neutral-400 max-w-md",
-                    children: "A WAP é líder no Brasil em lavadoras de alta pressão e soluções de limpeza para o dia a dia."
+                    children: "A WAP Ã© lÃ­der no Brasil em lavadoras de alta pressÃ£o e soluÃ§Ãµes de limpeza para o dia a dia."
                 }), n.jsx("div", {
                     className: "mt-4 flex gap-2",
                     children: [sk, ik, fk, hk].map( (E, R) => n.jsx("a", {
@@ -39761,7 +39761,7 @@ function nl({product: e}) {
                                 children: n.jsx("a", {
                                     href: "#",
                                     className: "hover:text-orange-400",
-                                    children: "Política de Privacidade"
+                                    children: "PolÃ­tica de Privacidade"
                                 })
                             }), n.jsx("li", {
                                 children: n.jsx("a", {
@@ -39793,13 +39793,13 @@ function nl({product: e}) {
                                 children: n.jsx("a", {
                                     href: "#",
                                     className: "hover:text-orange-400",
-                                    children: "Assistência Técnica"
+                                    children: "AssistÃªncia TÃ©cnica"
                                 })
                             }), n.jsx("li", {
                                 children: n.jsx("a", {
                                     href: "#",
                                     className: "hover:text-orange-400",
-                                    children: "Trocas e Devoluções"
+                                    children: "Trocas e DevoluÃ§Ãµes"
                                 })
                             }), n.jsx("li", {
                                 children: n.jsx("a", {
@@ -39842,7 +39842,7 @@ function nl({product: e}) {
                             children: [n.jsx(an, {
                                 className: "w-4 h-4 text-orange-500 shrink-0 mt-0.5"
                             }), n.jsx("span", {
-                                children: "R. Young, 530 – Água Branca, São Paulo – SP"
+                                children: "R. Young, 530 â€“ Ãgua Branca, SÃ£o Paulo â€“ SP"
                             })]
                         })]
                     })]
@@ -39864,9 +39864,9 @@ function nl({product: e}) {
                 children: n.jsxs("div", {
                     className: "max-w-7xl mx-auto px-4 py-5 text-center text-[11px] text-neutral-500 space-y-1.5",
                     children: [n.jsx("p", {
-                        children: "© 2025 WW COMÉRCIO ELETRÔNICO LTDA – CNPJ 54.169.135/0001-04"
+                        children: "Â© 2025 WW COMÃ‰RCIO ELETRÃ”NICO LTDA â€“ CNPJ 54.169.135/0001-04"
                     }), n.jsx("p", {
-                        children: "Os preços e condições de pagamento são válidos para o dia de hoje e exclusivos via Internet. Ofertas válidas até o término de nossos estoques."
+                        children: "Os preÃ§os e condiÃ§Ãµes de pagamento sÃ£o vÃ¡lidos para o dia de hoje e exclusivos via Internet. Ofertas vÃ¡lidas atÃ© o tÃ©rmino de nossos estoques."
                     })]
                 })
             })]
@@ -39892,7 +39892,7 @@ function nl({product: e}) {
                         children: M(e.price)
                     }), i && n.jsxs("p", {
                         className: "text-[10px] text-orange-600 font-semibold leading-none",
-                        children: ["Tensão: ", i]
+                        children: ["TensÃ£o: ", i]
                     })]
                 }), n.jsx("button", {
                     onClick: O,
@@ -39986,10 +39986,10 @@ const Vl = () => {
         className: "min-h-screen bg-white flex flex-col items-center justify-center px-4 overflow-hidden",
         children: [n.jsx("h1", {
             className: "text-[26px] sm:text-3xl font-bold text-slate-900 tracking-tight text-center mb-3",
-            children: "Verificação de segurança"
+            children: "VerificaÃ§Ã£o de seguranÃ§a"
         }), n.jsx("p", {
             className: "text-sm text-slate-500 text-center mb-8 max-w-[420px]",
-            children: "Confirme que você é humano para continuar com segurança."
+            children: "Confirme que vocÃª Ã© humano para continuar com seguranÃ§a."
         }), n.jsxs("div", {
             className: "relative w-full max-w-[460px]",
             children: [n.jsx("div", {
@@ -40005,7 +40005,7 @@ const Vl = () => {
                         children: [n.jsxs("button", {
                             onClick: s,
                             disabled: t !== "idle",
-                            "aria-label": "Não sou um robô",
+                            "aria-label": "NÃ£o sou um robÃ´",
                             "aria-busy": t === "verifying",
                             "aria-checked": t === "verified",
                             role: "checkbox",
@@ -40026,7 +40026,7 @@ const Vl = () => {
                             })]
                         }), n.jsx("span", {
                             className: `text-[15px] font-medium select-none transition-colors ${t === "verified" ? "text-emerald-600" : t === "verifying" ? "text-slate-500" : "text-slate-800"}`,
-                            children: t === "verifying" ? "Verificando..." : t === "verified" ? "Verificado!" : "Não sou um robô"
+                            children: t === "verifying" ? "Verificando..." : t === "verified" ? "Verificado!" : "NÃ£o sou um robÃ´"
                         })]
                     }), n.jsxs("div", {
                         className: "flex flex-col items-center gap-1 select-none",
@@ -40060,12 +40060,12 @@ const Vl = () => {
                     children: n.jsxs("div", {
                         className: "flex items-center justify-between text-[11px] text-slate-400",
                         children: [n.jsx("span", {
-                            children: "Privacidade • Termos"
+                            children: "Privacidade â€¢ Termos"
                         }), n.jsxs("span", {
                             className: "flex items-center gap-1",
                             children: [n.jsx("span", {
                                 className: `w-1.5 h-1.5 rounded-full ${t === "verified" ? "bg-emerald-500" : t === "verifying" ? "bg-amber-500 animate-pulse" : "bg-slate-400"}`
-                            }), t === "verified" ? "Sessão validada" : t === "verifying" ? "Analisando..." : "Aguardando interação"]
+                            }), t === "verified" ? "SessÃ£o validada" : t === "verifying" ? "Analisando..." : "Aguardando interaÃ§Ã£o"]
                         })]
                     })
                 })]
@@ -40204,7 +40204,7 @@ var ap = {};
                 try {
                     j = new Worker(URL.createObjectURL(new Blob([I])))
                 } catch (U) {
-                    return typeof console < "u" && typeof console.warn == "function" && console.warn("🎊 Could not load worker", U),
+                    return typeof console < "u" && typeof console.warn == "function" && console.warn("ðŸŽŠ Could not load worker", U),
                     null
                 }
                 V(j)
@@ -40604,56 +40604,56 @@ const $8 = e => {
     "corre-4-creme": [{
         name: "An***a",
         avatar: "/tenis/img/r_comentario_perfil_69057bf3c07df1.27285669.jpg",
-        text: "Gente, esse tênis é MUITO leve 😍 Peguei numa oferta que tava rolando e saiu quase de graça kkk",
+        text: "Gente, esse tÃªnis Ã© MUITO leve ðŸ˜ Peguei numa oferta que tava rolando e saiu quase de graÃ§a kkk",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057bf3c0bd80.80230700.webp", "/tenis/img/r_comentario_foto_69057bf3c0e007.09645329.webp"]
     }, {
         name: "Lu***as",
         avatar: "/tenis/img/r_comentario_perfil_69057d292fd5e1.98979930.jpg",
-        text: "Achei bem confortável, alem da corrida tambem uso pra academia e pro dia a dia. E o preço tava ótimo",
+        text: "Achei bem confortÃ¡vel, alem da corrida tambem uso pra academia e pro dia a dia. E o preÃ§o tava Ã³timo",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057d29300f90.45362839.webp", "/tenis/img/r_comentario_foto_69057d29303030.01256250.webp", "/tenis/img/r_comentario_foto_69057d29304ed6.62315894.webp"]
     }, {
         name: "Se***gio",
         avatar: "/tenis/img/r_comentario_perfil_69057ec3eb9725.16634256.jpg",
-        text: "Não dava nada por esse valor e o tênis é top demais! Super macio",
+        text: "NÃ£o dava nada por esse valor e o tÃªnis Ã© top demais! Super macio",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057ec3ebd8b9.66902861.webp"]
     }, {
         name: "Ma***os",
         avatar: "/tenis/img/r_comentario_perfil_69057f17baadb5.06196111.jpg",
-        text: "Corre 4 é brabo 🔥 leve, bonito e ainda peguei na promo… melhor compra!",
+        text: "Corre 4 Ã© brabo ðŸ”¥ leve, bonito e ainda peguei na promoâ€¦ melhor compra!",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057f17baea62.04645426.webp", "/tenis/img/r_comentario_foto_69057f17bb0379.39256596.webp", "/tenis/img/r_comentario_foto_69057f17bb1f20.54407839.webp"]
     }, {
         name: "e**a",
         avatar: "/tenis/img/r_comentario_perfil_690580874465e8.04991586.jpg",
-        text: "Eu recomendo de olho fechado ele é perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
+        text: "Eu recomendo de olho fechado ele Ã© perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905808744a953.93449797.jpg"]
     }, {
         name: "P**a",
         avatar: "/tenis/img/r_comentario_perfil_6905815b3b50a8.65937171.jpg",
-        text: "Ameiii o tênis , leve , macio vai ser ótimo para o meu objetivo , recomendo a todos",
+        text: "Ameiii o tÃªnis , leve , macio vai ser Ã³timo para o meu objetivo , recomendo a todos",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905815b3b9057.21285341.webp", "/tenis/img/r_comentario_foto_6905815b3babc8.44646951.webp", "/tenis/img/r_comentario_foto_6905815b3bcec6.90589045.webp"]
     }, {
         name: "A** M**s F**a",
         avatar: "/tenis/img/r_comentario_perfil_690581e78b1cd8.40452262.jpg",
-        text: "Muito lindo e confortável eu amei, vou comprar mais 2 com esse preço",
+        text: "Muito lindo e confortÃ¡vel eu amei, vou comprar mais 2 com esse preÃ§o",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690581e78b6201.22041623.webp", "/tenis/img/r_comentario_foto_690581e78b83e0.17515887.webp"]
     }, {
         name: "Ta**on",
         avatar: "/tenis/img/r_comentario_perfil_690582b35e25b5.18834019.jpg",
-        text: "Tênis bonito e confortável, chegou rápido e veio tudo certinho, era meus sonho correr com ele",
+        text: "TÃªnis bonito e confortÃ¡vel, chegou rÃ¡pido e veio tudo certinho, era meus sonho correr com ele",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690582b35e61e6.60443715.webp", "/tenis/img/r_comentario_foto_690582b35e8303.01371356.webp", "/tenis/img/r_comentario_foto_690582b35ea326.51993151.webp", "/tenis/img/r_comentario_foto_690582b35ec096.02049479.webp"]
@@ -40662,56 +40662,56 @@ const $8 = e => {
     "corre-4-preto": [{
         name: "An***a",
         avatar: "/tenis/img/r_comentario_perfil_69057bf3c07df1.27285669.jpg",
-        text: "Gente, esse tênis é MUITO leve 😍 Peguei numa oferta que tava rolando e saiu quase de graça kkk",
+        text: "Gente, esse tÃªnis Ã© MUITO leve ðŸ˜ Peguei numa oferta que tava rolando e saiu quase de graÃ§a kkk",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057bf3c0bd80.80230700.webp", "/tenis/img/r_comentario_foto_69057bf3c0e007.09645329.webp"]
     }, {
         name: "Lu***as",
         avatar: "/tenis/img/r_comentario_perfil_69057d292fd5e1.98979930.jpg",
-        text: "Achei bem confortável, alem da corrida tambem uso pra academia e pro dia a dia. E o preço tava ótimo",
+        text: "Achei bem confortÃ¡vel, alem da corrida tambem uso pra academia e pro dia a dia. E o preÃ§o tava Ã³timo",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057d29300f90.45362839.webp", "/tenis/img/r_comentario_foto_69057d29303030.01256250.webp", "/tenis/img/r_comentario_foto_69057d29304ed6.62315894.webp"]
     }, {
         name: "Se***gio",
         avatar: "/tenis/img/r_comentario_perfil_69057ec3eb9725.16634256.jpg",
-        text: "Não dava nada por esse valor e o tênis é top demais! Super macio",
+        text: "NÃ£o dava nada por esse valor e o tÃªnis Ã© top demais! Super macio",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057ec3ebd8b9.66902861.webp"]
     }, {
         name: "Ma***os",
         avatar: "/tenis/img/r_comentario_perfil_69057f17baadb5.06196111.jpg",
-        text: "Corre 4 é brabo 🔥 leve, bonito e ainda peguei na promo… melhor compra!",
+        text: "Corre 4 Ã© brabo ðŸ”¥ leve, bonito e ainda peguei na promoâ€¦ melhor compra!",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057f17baea62.04645426.webp", "/tenis/img/r_comentario_foto_69057f17bb0379.39256596.webp", "/tenis/img/r_comentario_foto_69057f17bb1f20.54407839.webp"]
     }, {
         name: "e**a",
         avatar: "/tenis/img/r_comentario_perfil_690580874465e8.04991586.jpg",
-        text: "Eu recomendo de olho fechado ele é perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
+        text: "Eu recomendo de olho fechado ele Ã© perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905808744a953.93449797.jpg"]
     }, {
         name: "P**a",
         avatar: "/tenis/img/r_comentario_perfil_6905815b3b50a8.65937171.jpg",
-        text: "Ameiii o tênis , leve , macio vai ser ótimo para o meu objetivo , recomendo a todos",
+        text: "Ameiii o tÃªnis , leve , macio vai ser Ã³timo para o meu objetivo , recomendo a todos",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905815b3b9057.21285341.webp", "/tenis/img/r_comentario_foto_6905815b3babc8.44646951.webp", "/tenis/img/r_comentario_foto_6905815b3bcec6.90589045.webp"]
     }, {
         name: "A** M**s F**a",
         avatar: "/tenis/img/r_comentario_perfil_690581e78b1cd8.40452262.jpg",
-        text: "Muito lindo e confortável eu amei, vou comprar mais 2 com esse preço",
+        text: "Muito lindo e confortÃ¡vel eu amei, vou comprar mais 2 com esse preÃ§o",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690581e78b6201.22041623.webp", "/tenis/img/r_comentario_foto_690581e78b83e0.17515887.webp"]
     }, {
         name: "Ta**on",
         avatar: "/tenis/img/r_comentario_perfil_690582b35e25b5.18834019.jpg",
-        text: "Tênis bonito e confortável, chegou rápido e veio tudo certinho, era meus sonho correr com ele",
+        text: "TÃªnis bonito e confortÃ¡vel, chegou rÃ¡pido e veio tudo certinho, era meus sonho correr com ele",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690582b35e61e6.60443715.webp", "/tenis/img/r_comentario_foto_690582b35e8303.01371356.webp", "/tenis/img/r_comentario_foto_690582b35ea326.51993151.webp", "/tenis/img/r_comentario_foto_690582b35ec096.02049479.webp"]
@@ -40719,56 +40719,56 @@ const $8 = e => {
     "corre-4-branco": [{
         name: "An***a",
         avatar: "/tenis/img/r_comentario_perfil_69057bf3c07df1.27285669.jpg",
-        text: "Gente, esse tênis é MUITO leve 😍 Peguei numa oferta que tava rolando e saiu quase de graça kkk",
+        text: "Gente, esse tÃªnis Ã© MUITO leve ðŸ˜ Peguei numa oferta que tava rolando e saiu quase de graÃ§a kkk",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057bf3c0bd80.80230700.webp", "/tenis/img/r_comentario_foto_69057bf3c0e007.09645329.webp"]
     }, {
         name: "Lu***as",
         avatar: "/tenis/img/r_comentario_perfil_69057d292fd5e1.98979930.jpg",
-        text: "Achei bem confortável, alem da corrida tambem uso pra academia e pro dia a dia. E o preço tava ótimo",
+        text: "Achei bem confortÃ¡vel, alem da corrida tambem uso pra academia e pro dia a dia. E o preÃ§o tava Ã³timo",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057d29300f90.45362839.webp", "/tenis/img/r_comentario_foto_69057d29303030.01256250.webp", "/tenis/img/r_comentario_foto_69057d29304ed6.62315894.webp"]
     }, {
         name: "Se***gio",
         avatar: "/tenis/img/r_comentario_perfil_69057ec3eb9725.16634256.jpg",
-        text: "Não dava nada por esse valor e o tênis é top demais! Super macio",
+        text: "NÃ£o dava nada por esse valor e o tÃªnis Ã© top demais! Super macio",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057ec3ebd8b9.66902861.webp"]
     }, {
         name: "Ma***os",
         avatar: "/tenis/img/r_comentario_perfil_69057f17baadb5.06196111.jpg",
-        text: "Corre 4 é brabo 🔥 leve, bonito e ainda peguei na promo… melhor compra!",
+        text: "Corre 4 Ã© brabo ðŸ”¥ leve, bonito e ainda peguei na promoâ€¦ melhor compra!",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057f17baea62.04645426.webp", "/tenis/img/r_comentario_foto_69057f17bb0379.39256596.webp", "/tenis/img/r_comentario_foto_69057f17bb1f20.54407839.webp"]
     }, {
         name: "e**a",
         avatar: "/tenis/img/r_comentario_perfil_690580874465e8.04991586.jpg",
-        text: "Eu recomendo de olho fechado ele é perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
+        text: "Eu recomendo de olho fechado ele Ã© perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905808744a953.93449797.jpg"]
     }, {
         name: "P**a",
         avatar: "/tenis/img/r_comentario_perfil_6905815b3b50a8.65937171.jpg",
-        text: "Ameiii o tênis , leve , macio vai ser ótimo para o meu objetivo , recomendo a todos",
+        text: "Ameiii o tÃªnis , leve , macio vai ser Ã³timo para o meu objetivo , recomendo a todos",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905815b3b9057.21285341.webp", "/tenis/img/r_comentario_foto_6905815b3babc8.44646951.webp", "/tenis/img/r_comentario_foto_6905815b3bcec6.90589045.webp"]
     }, {
         name: "A** M**s F**a",
         avatar: "/tenis/img/r_comentario_perfil_690581e78b1cd8.40452262.jpg",
-        text: "Muito lindo e confortável eu amei, vou comprar mais 2 com esse preço",
+        text: "Muito lindo e confortÃ¡vel eu amei, vou comprar mais 2 com esse preÃ§o",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690581e78b6201.22041623.webp", "/tenis/img/r_comentario_foto_690581e78b83e0.17515887.webp"]
     }, {
         name: "Ta**on",
         avatar: "/tenis/img/r_comentario_perfil_690582b35e25b5.18834019.jpg",
-        text: "Tênis bonito e confortável, chegou rápido e veio tudo certinho, era meus sonho correr com ele",
+        text: "TÃªnis bonito e confortÃ¡vel, chegou rÃ¡pido e veio tudo certinho, era meus sonho correr com ele",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690582b35e61e6.60443715.webp", "/tenis/img/r_comentario_foto_690582b35e8303.01371356.webp", "/tenis/img/r_comentario_foto_690582b35ea326.51993151.webp", "/tenis/img/r_comentario_foto_690582b35ec096.02049479.webp"]
@@ -40776,56 +40776,56 @@ const $8 = e => {
     "corre-4-rosa": [{
         name: "An***a",
         avatar: "/tenis/img/r_comentario_perfil_69057bf3c07df1.27285669.jpg",
-        text: "Gente, esse tênis é MUITO leve 😍 Peguei numa oferta que tava rolando e saiu quase de graça kkk",
+        text: "Gente, esse tÃªnis Ã© MUITO leve ðŸ˜ Peguei numa oferta que tava rolando e saiu quase de graÃ§a kkk",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057bf3c0bd80.80230700.webp", "/tenis/img/r_comentario_foto_69057bf3c0e007.09645329.webp"]
     }, {
         name: "Lu***as",
         avatar: "/tenis/img/r_comentario_perfil_69057d292fd5e1.98979930.jpg",
-        text: "Achei bem confortável, alem da corrida tambem uso pra academia e pro dia a dia. E o preço tava ótimo",
+        text: "Achei bem confortÃ¡vel, alem da corrida tambem uso pra academia e pro dia a dia. E o preÃ§o tava Ã³timo",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057d29300f90.45362839.webp", "/tenis/img/r_comentario_foto_69057d29303030.01256250.webp", "/tenis/img/r_comentario_foto_69057d29304ed6.62315894.webp"]
     }, {
         name: "Se***gio",
         avatar: "/tenis/img/r_comentario_perfil_69057ec3eb9725.16634256.jpg",
-        text: "Não dava nada por esse valor e o tênis é top demais! Super macio",
+        text: "NÃ£o dava nada por esse valor e o tÃªnis Ã© top demais! Super macio",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057ec3ebd8b9.66902861.webp"]
     }, {
         name: "Ma***os",
         avatar: "/tenis/img/r_comentario_perfil_69057f17baadb5.06196111.jpg",
-        text: "Corre 4 é brabo 🔥 leve, bonito e ainda peguei na promo… melhor compra!",
+        text: "Corre 4 Ã© brabo ðŸ”¥ leve, bonito e ainda peguei na promoâ€¦ melhor compra!",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057f17baea62.04645426.webp", "/tenis/img/r_comentario_foto_69057f17bb0379.39256596.webp", "/tenis/img/r_comentario_foto_69057f17bb1f20.54407839.webp"]
     }, {
         name: "e**a",
         avatar: "/tenis/img/r_comentario_perfil_690580874465e8.04991586.jpg",
-        text: "Eu recomendo de olho fechado ele é perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
+        text: "Eu recomendo de olho fechado ele Ã© perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905808744a953.93449797.jpg"]
     }, {
         name: "P**a",
         avatar: "/tenis/img/r_comentario_perfil_6905815b3b50a8.65937171.jpg",
-        text: "Ameiii o tênis , leve , macio vai ser ótimo para o meu objetivo , recomendo a todos",
+        text: "Ameiii o tÃªnis , leve , macio vai ser Ã³timo para o meu objetivo , recomendo a todos",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905815b3b9057.21285341.webp", "/tenis/img/r_comentario_foto_6905815b3babc8.44646951.webp", "/tenis/img/r_comentario_foto_6905815b3bcec6.90589045.webp"]
     }, {
         name: "A** M**s F**a",
         avatar: "/tenis/img/r_comentario_perfil_690581e78b1cd8.40452262.jpg",
-        text: "Muito lindo e confortável eu amei, vou comprar mais 2 com esse preço",
+        text: "Muito lindo e confortÃ¡vel eu amei, vou comprar mais 2 com esse preÃ§o",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690581e78b6201.22041623.webp", "/tenis/img/r_comentario_foto_690581e78b83e0.17515887.webp"]
     }, {
         name: "Ta**on",
         avatar: "/tenis/img/r_comentario_perfil_690582b35e25b5.18834019.jpg",
-        text: "Tênis bonito e confortável, chegou rápido e veio tudo certinho, era meus sonho correr com ele",
+        text: "TÃªnis bonito e confortÃ¡vel, chegou rÃ¡pido e veio tudo certinho, era meus sonho correr com ele",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690582b35e61e6.60443715.webp", "/tenis/img/r_comentario_foto_690582b35e8303.01371356.webp", "/tenis/img/r_comentario_foto_690582b35ea326.51993151.webp", "/tenis/img/r_comentario_foto_690582b35ec096.02049479.webp"]
@@ -40833,56 +40833,56 @@ const $8 = e => {
     "corre-4-laranja": [{
         name: "An***a",
         avatar: "/tenis/img/r_comentario_perfil_69057bf3c07df1.27285669.jpg",
-        text: "Gente, esse tênis é MUITO leve 😍 Peguei numa oferta que tava rolando e saiu quase de graça kkk",
+        text: "Gente, esse tÃªnis Ã© MUITO leve ðŸ˜ Peguei numa oferta que tava rolando e saiu quase de graÃ§a kkk",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057bf3c0bd80.80230700.webp", "/tenis/img/r_comentario_foto_69057bf3c0e007.09645329.webp"]
     }, {
         name: "Lu***as",
         avatar: "/tenis/img/r_comentario_perfil_69057d292fd5e1.98979930.jpg",
-        text: "Achei bem confortável, alem da corrida tambem uso pra academia e pro dia a dia. E o preço tava ótimo",
+        text: "Achei bem confortÃ¡vel, alem da corrida tambem uso pra academia e pro dia a dia. E o preÃ§o tava Ã³timo",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057d29300f90.45362839.webp", "/tenis/img/r_comentario_foto_69057d29303030.01256250.webp", "/tenis/img/r_comentario_foto_69057d29304ed6.62315894.webp"]
     }, {
         name: "Se***gio",
         avatar: "/tenis/img/r_comentario_perfil_69057ec3eb9725.16634256.jpg",
-        text: "Não dava nada por esse valor e o tênis é top demais! Super macio",
+        text: "NÃ£o dava nada por esse valor e o tÃªnis Ã© top demais! Super macio",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057ec3ebd8b9.66902861.webp"]
     }, {
         name: "Ma***os",
         avatar: "/tenis/img/r_comentario_perfil_69057f17baadb5.06196111.jpg",
-        text: "Corre 4 é brabo 🔥 leve, bonito e ainda peguei na promo… melhor compra!",
+        text: "Corre 4 Ã© brabo ðŸ”¥ leve, bonito e ainda peguei na promoâ€¦ melhor compra!",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057f17baea62.04645426.webp", "/tenis/img/r_comentario_foto_69057f17bb0379.39256596.webp", "/tenis/img/r_comentario_foto_69057f17bb1f20.54407839.webp"]
     }, {
         name: "e**a",
         avatar: "/tenis/img/r_comentario_perfil_690580874465e8.04991586.jpg",
-        text: "Eu recomendo de olho fechado ele é perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
+        text: "Eu recomendo de olho fechado ele Ã© perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905808744a953.93449797.jpg"]
     }, {
         name: "P**a",
         avatar: "/tenis/img/r_comentario_perfil_6905815b3b50a8.65937171.jpg",
-        text: "Ameiii o tênis , leve , macio vai ser ótimo para o meu objetivo , recomendo a todos",
+        text: "Ameiii o tÃªnis , leve , macio vai ser Ã³timo para o meu objetivo , recomendo a todos",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905815b3b9057.21285341.webp", "/tenis/img/r_comentario_foto_6905815b3babc8.44646951.webp", "/tenis/img/r_comentario_foto_6905815b3bcec6.90589045.webp"]
     }, {
         name: "A** M**s F**a",
         avatar: "/tenis/img/r_comentario_perfil_690581e78b1cd8.40452262.jpg",
-        text: "Muito lindo e confortável eu amei, vou comprar mais 2 com esse preço",
+        text: "Muito lindo e confortÃ¡vel eu amei, vou comprar mais 2 com esse preÃ§o",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690581e78b6201.22041623.webp", "/tenis/img/r_comentario_foto_690581e78b83e0.17515887.webp"]
     }, {
         name: "Ta**on",
         avatar: "/tenis/img/r_comentario_perfil_690582b35e25b5.18834019.jpg",
-        text: "Tênis bonito e confortável, chegou rápido e veio tudo certinho, era meus sonho correr com ele",
+        text: "TÃªnis bonito e confortÃ¡vel, chegou rÃ¡pido e veio tudo certinho, era meus sonho correr com ele",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690582b35e61e6.60443715.webp", "/tenis/img/r_comentario_foto_690582b35e8303.01371356.webp", "/tenis/img/r_comentario_foto_690582b35ea326.51993151.webp", "/tenis/img/r_comentario_foto_690582b35ec096.02049479.webp"]
@@ -40890,28 +40890,28 @@ const $8 = e => {
     "grafeno-3": [{
         name: "D*vi O**",
         avatar: "/tenis/img/r_comentario_perfil_69085f699c7059.16651458.jpg",
-        text: "Tênis super leve, rápido, respirável, estável, muitas qualidades que só encontrei nos super tênis. Vinha de desilusão com duas marcas famosas, inclusive tênis bem mais caros. Enfim achei no Grafeno o tênis para minha primeira maratona.",
+        text: "TÃªnis super leve, rÃ¡pido, respirÃ¡vel, estÃ¡vel, muitas qualidades que sÃ³ encontrei nos super tÃªnis. Vinha de desilusÃ£o com duas marcas famosas, inclusive tÃªnis bem mais caros. Enfim achei no Grafeno o tÃªnis para minha primeira maratona.",
         rating: 5,
         date: "2025-11-03",
         photos: ["/tenis/img/r_comentario_foto_69085f699cb971.58630582.jpg"]
     }, {
         name: "A**a",
         avatar: "/tenis/img/r_comentario_perfil_6908be083a4380.67190435.jpg",
-        text: "Tênis lindo, leve e responsivo. Foi minha escolha para o primeiro tênis de placa, só tenho elogios a fazer. A durabilidade do solado também é ótima, superior à do corre 4. Minha única ressalva é que a forma dele é pequena, o que me fez ter que trocá-lo na primeira vez que comprei. Para referência: meu corre 4 é tamanho 37, mas o grafeno 3 é 38. Comprem sempre um número a mais.",
+        text: "TÃªnis lindo, leve e responsivo. Foi minha escolha para o primeiro tÃªnis de placa, sÃ³ tenho elogios a fazer. A durabilidade do solado tambÃ©m Ã© Ã³tima, superior Ã  do corre 4. Minha Ãºnica ressalva Ã© que a forma dele Ã© pequena, o que me fez ter que trocÃ¡-lo na primeira vez que comprei. Para referÃªncia: meu corre 4 Ã© tamanho 37, mas o grafeno 3 Ã© 38. Comprem sempre um nÃºmero a mais.",
         rating: 5,
         date: "2025-11-03",
         photos: ["/tenis/img/r_comentario_foto_6908be083a9095.09955528.jpg"]
     }, {
         name: "T**e B**s",
         avatar: "/tenis/img/r_comentario_perfil_6908bf76ec42e6.49865577.jpg",
-        text: "Eu já conhecia o modelo, mais não tinha experimentado, já corrir com ele já ganhei troféu por faixa etária, muito satisfeit",
+        text: "Eu jÃ¡ conhecia o modelo, mais nÃ£o tinha experimentado, jÃ¡ corrir com ele jÃ¡ ganhei trofÃ©u por faixa etÃ¡ria, muito satisfeit",
         rating: 5,
         date: "2025-11-03",
         photos: ["/tenis/img/r_comentario_foto_6908bf76eca7e4.88378809.webp"]
     }, {
         name: "K**o",
         avatar: "/tenis/img/r_comentario_perfil_6908bfb6cdac96.57331003.jpg",
-        text: "Show de tênis! Muito estável e bonito!Espero em breve fazer uma meia maratona c",
+        text: "Show de tÃªnis! Muito estÃ¡vel e bonito!Espero em breve fazer uma meia maratona c",
         rating: 5,
         date: "2025-11-03",
         photos: ["/tenis/img/r_comentario_foto_6908bfb6cdfa99.93926490.webp"]
@@ -40926,28 +40926,28 @@ const $8 = e => {
     "supra-2": [{
         name: "Ale**",
         avatar: "/tenis/img/r_comentario_perfil_6908f5dc469881.81141316.jpg",
-        text: "Corri apenas 50 km com ele. A sola começou a descolar por volta dos 45 km — foi o único problema que tive. Mesmo assim, foi o melhor tênis que já experimentei.",
+        text: "Corri apenas 50 km com ele. A sola comeÃ§ou a descolar por volta dos 45 km â€” foi o Ãºnico problema que tive. Mesmo assim, foi o melhor tÃªnis que jÃ¡ experimentei.",
         rating: 5,
         date: "2025-11-03",
         photos: ["/tenis/img/r_comentario_foto_6908f5dc46eaf4.28683479.webp"]
     }, {
         name: "Jac***",
         avatar: "/tenis/img/r_comentario_perfil_6908f6191ae593.21027684.jpg",
-        text: "Excelente tênis, leve e confortável. Reduz impacto para quem já tem algum problema nos pés.",
+        text: "Excelente tÃªnis, leve e confortÃ¡vel. Reduz impacto para quem jÃ¡ tem algum problema nos pÃ©s.",
         rating: 5,
         date: "2025-11-03",
         photos: ["/tenis/img/r_comentario_foto_6908f6191b16b1.90198731.webp"]
     }, {
         name: "Kai** F***",
         avatar: "/tenis/img/r_comentario_perfil_6908f675c6de73.38980649.jpg",
-        text: "Ótimo , mas, tem um defeito que deveria ser corrigido. a lingua do tenis deveria ser presa , nao solta como é.",
+        text: "Ã“timo , mas, tem um defeito que deveria ser corrigido. a lingua do tenis deveria ser presa , nao solta como Ã©.",
         rating: 5,
         date: "2025-11-03",
         photos: ["/tenis/img/r_comentario_foto_6908f675c726b5.14843692.webp", "/tenis/img/r_comentario_foto_6908f675c74ff4.77600534.webp", "/tenis/img/r_comentario_foto_6908f675c77df6.89400645.webp"]
     }, {
         name: "A**a",
         avatar: "/tenis/img/r_comentario_perfil_6908f6afe6c320.87336061.jpeg",
-        text: "ameeiiiiii. meu deus realizei meu sonho de ter esse tenis , muito bom pelo preço aqui do tiktok recomendoooo",
+        text: "ameeiiiiii. meu deus realizei meu sonho de ter esse tenis , muito bom pelo preÃ§o aqui do tiktok recomendoooo",
         rating: 5,
         date: "2025-11-03",
         photos: ["/tenis/img/r_comentario_foto_6908f6afe6ef80.30574918.webp"]
@@ -40962,7 +40962,7 @@ const $8 = e => {
     "trilha-2": [{
         name: "A**a",
         avatar: "/tenis/img/r_comentario_perfil_691767e86edcb8.64063306.jpg",
-        text: "Usei na prova de trilha Desafio 28 Praias Ubatuba, no percurso de 9km. Achei bem confortável em todos os terrenos e nas travessias de águas também. Encaixa bem, não deixa os pés enxarcados e não fica entrando pedras e muita terra em seu interior. O solado cumpre o que promete em termos de gripe, sem escorregões nas ladeiras ou ribanceira. Foi perfeito! Gostei! Recomendo!",
+        text: "Usei na prova de trilha Desafio 28 Praias Ubatuba, no percurso de 9km. Achei bem confortÃ¡vel em todos os terrenos e nas travessias de Ã¡guas tambÃ©m. Encaixa bem, nÃ£o deixa os pÃ©s enxarcados e nÃ£o fica entrando pedras e muita terra em seu interior. O solado cumpre o que promete em termos de gripe, sem escorregÃµes nas ladeiras ou ribanceira. Foi perfeito! Gostei! Recomendo!",
         rating: 5,
         date: "2025-11-14",
         photos: ["/tenis/img/r_comentario_foto_691767e86f2a82.27321681.jpg"]
@@ -40984,56 +40984,56 @@ const $8 = e => {
     "corre-4-multicor": [{
         name: "An***a",
         avatar: "/tenis/img/r_comentario_perfil_69057bf3c07df1.27285669.jpg",
-        text: "Gente, esse tênis é MUITO leve 😍 Peguei numa oferta que tava rolando e saiu quase de graça kkk",
+        text: "Gente, esse tÃªnis Ã© MUITO leve ðŸ˜ Peguei numa oferta que tava rolando e saiu quase de graÃ§a kkk",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057bf3c0bd80.80230700.webp", "/tenis/img/r_comentario_foto_69057bf3c0e007.09645329.webp"]
     }, {
         name: "Lu***as",
         avatar: "/tenis/img/r_comentario_perfil_69057d292fd5e1.98979930.jpg",
-        text: "Achei bem confortável, alem da corrida tambem uso pra academia e pro dia a dia. E o preço tava ótimo",
+        text: "Achei bem confortÃ¡vel, alem da corrida tambem uso pra academia e pro dia a dia. E o preÃ§o tava Ã³timo",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057d29300f90.45362839.webp", "/tenis/img/r_comentario_foto_69057d29303030.01256250.webp", "/tenis/img/r_comentario_foto_69057d29304ed6.62315894.webp"]
     }, {
         name: "Se***gio",
         avatar: "/tenis/img/r_comentario_perfil_69057ec3eb9725.16634256.jpg",
-        text: "Não dava nada por esse valor e o tênis é top demais! Super macio",
+        text: "NÃ£o dava nada por esse valor e o tÃªnis Ã© top demais! Super macio",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057ec3ebd8b9.66902861.webp"]
     }, {
         name: "Ma***os",
         avatar: "/tenis/img/r_comentario_perfil_69057f17baadb5.06196111.jpg",
-        text: "Corre 4 é brabo 🔥 leve, bonito e ainda peguei na promo… melhor compra!",
+        text: "Corre 4 Ã© brabo ðŸ”¥ leve, bonito e ainda peguei na promoâ€¦ melhor compra!",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057f17baea62.04645426.webp", "/tenis/img/r_comentario_foto_69057f17bb0379.39256596.webp", "/tenis/img/r_comentario_foto_69057f17bb1f20.54407839.webp"]
     }, {
         name: "e**a",
         avatar: "/tenis/img/r_comentario_perfil_690580874465e8.04991586.jpg",
-        text: "Eu recomendo de olho fechado ele é perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
+        text: "Eu recomendo de olho fechado ele Ã© perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905808744a953.93449797.jpg"]
     }, {
         name: "P**a",
         avatar: "/tenis/img/r_comentario_perfil_6905815b3b50a8.65937171.jpg",
-        text: "Ameiii o tênis , leve , macio vai ser ótimo para o meu objetivo , recomendo a todos",
+        text: "Ameiii o tÃªnis , leve , macio vai ser Ã³timo para o meu objetivo , recomendo a todos",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905815b3b9057.21285341.webp", "/tenis/img/r_comentario_foto_6905815b3babc8.44646951.webp", "/tenis/img/r_comentario_foto_6905815b3bcec6.90589045.webp"]
     }, {
         name: "A** M**s F**a",
         avatar: "/tenis/img/r_comentario_perfil_690581e78b1cd8.40452262.jpg",
-        text: "Muito lindo e confortável eu amei, vou comprar mais 2 com esse preço",
+        text: "Muito lindo e confortÃ¡vel eu amei, vou comprar mais 2 com esse preÃ§o",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690581e78b6201.22041623.webp", "/tenis/img/r_comentario_foto_690581e78b83e0.17515887.webp"]
     }, {
         name: "Ta**on",
         avatar: "/tenis/img/r_comentario_perfil_690582b35e25b5.18834019.jpg",
-        text: "Tênis bonito e confortável, chegou rápido e veio tudo certinho, era meus sonho correr com ele",
+        text: "TÃªnis bonito e confortÃ¡vel, chegou rÃ¡pido e veio tudo certinho, era meus sonho correr com ele",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690582b35e61e6.60443715.webp", "/tenis/img/r_comentario_foto_690582b35e8303.01371356.webp", "/tenis/img/r_comentario_foto_690582b35ea326.51993151.webp", "/tenis/img/r_comentario_foto_690582b35ec096.02049479.webp"]
@@ -41041,56 +41041,56 @@ const $8 = e => {
     "corre-4-50-anos": [{
         name: "An***a",
         avatar: "/tenis/img/r_comentario_perfil_69057bf3c07df1.27285669.jpg",
-        text: "Gente, esse tênis é MUITO leve 😍 Peguei numa oferta que tava rolando e saiu quase de graça kkk",
+        text: "Gente, esse tÃªnis Ã© MUITO leve ðŸ˜ Peguei numa oferta que tava rolando e saiu quase de graÃ§a kkk",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057bf3c0bd80.80230700.webp", "/tenis/img/r_comentario_foto_69057bf3c0e007.09645329.webp"]
     }, {
         name: "Lu***as",
         avatar: "/tenis/img/r_comentario_perfil_69057d292fd5e1.98979930.jpg",
-        text: "Achei bem confortável, alem da corrida tambem uso pra academia e pro dia a dia. E o preço tava ótimo",
+        text: "Achei bem confortÃ¡vel, alem da corrida tambem uso pra academia e pro dia a dia. E o preÃ§o tava Ã³timo",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057d29300f90.45362839.webp", "/tenis/img/r_comentario_foto_69057d29303030.01256250.webp", "/tenis/img/r_comentario_foto_69057d29304ed6.62315894.webp"]
     }, {
         name: "Se***gio",
         avatar: "/tenis/img/r_comentario_perfil_69057ec3eb9725.16634256.jpg",
-        text: "Não dava nada por esse valor e o tênis é top demais! Super macio",
+        text: "NÃ£o dava nada por esse valor e o tÃªnis Ã© top demais! Super macio",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057ec3ebd8b9.66902861.webp"]
     }, {
         name: "Ma***os",
         avatar: "/tenis/img/r_comentario_perfil_69057f17baadb5.06196111.jpg",
-        text: "Corre 4 é brabo 🔥 leve, bonito e ainda peguei na promo… melhor compra!",
+        text: "Corre 4 Ã© brabo ðŸ”¥ leve, bonito e ainda peguei na promoâ€¦ melhor compra!",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057f17baea62.04645426.webp", "/tenis/img/r_comentario_foto_69057f17bb0379.39256596.webp", "/tenis/img/r_comentario_foto_69057f17bb1f20.54407839.webp"]
     }, {
         name: "e**a",
         avatar: "/tenis/img/r_comentario_perfil_690580874465e8.04991586.jpg",
-        text: "Eu recomendo de olho fechado ele é perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
+        text: "Eu recomendo de olho fechado ele Ã© perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905808744a953.93449797.jpg"]
     }, {
         name: "P**a",
         avatar: "/tenis/img/r_comentario_perfil_6905815b3b50a8.65937171.jpg",
-        text: "Ameiii o tênis , leve , macio vai ser ótimo para o meu objetivo , recomendo a todos",
+        text: "Ameiii o tÃªnis , leve , macio vai ser Ã³timo para o meu objetivo , recomendo a todos",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905815b3b9057.21285341.webp", "/tenis/img/r_comentario_foto_6905815b3babc8.44646951.webp", "/tenis/img/r_comentario_foto_6905815b3bcec6.90589045.webp"]
     }, {
         name: "A** M**s F**a",
         avatar: "/tenis/img/r_comentario_perfil_690581e78b1cd8.40452262.jpg",
-        text: "Muito lindo e confortável eu amei, vou comprar mais 2 com esse preço",
+        text: "Muito lindo e confortÃ¡vel eu amei, vou comprar mais 2 com esse preÃ§o",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690581e78b6201.22041623.webp", "/tenis/img/r_comentario_foto_690581e78b83e0.17515887.webp"]
     }, {
         name: "Ta**on",
         avatar: "/tenis/img/r_comentario_perfil_690582b35e25b5.18834019.jpg",
-        text: "Tênis bonito e confortável, chegou rápido e veio tudo certinho, era meus sonho correr com ele",
+        text: "TÃªnis bonito e confortÃ¡vel, chegou rÃ¡pido e veio tudo certinho, era meus sonho correr com ele",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690582b35e61e6.60443715.webp", "/tenis/img/r_comentario_foto_690582b35e8303.01371356.webp", "/tenis/img/r_comentario_foto_690582b35ea326.51993151.webp", "/tenis/img/r_comentario_foto_690582b35ec096.02049479.webp"]
@@ -41098,56 +41098,56 @@ const $8 = e => {
     turbo: [{
         name: "An***a",
         avatar: "/tenis/img/r_comentario_perfil_69057bf3c07df1.27285669.jpg",
-        text: "Gente, esse tênis é MUITO leve 😍 Peguei numa oferta que tava rolando e saiu quase de graça kkk",
+        text: "Gente, esse tÃªnis Ã© MUITO leve ðŸ˜ Peguei numa oferta que tava rolando e saiu quase de graÃ§a kkk",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057bf3c0bd80.80230700.webp", "/tenis/img/r_comentario_foto_69057bf3c0e007.09645329.webp"]
     }, {
         name: "Lu***as",
         avatar: "/tenis/img/r_comentario_perfil_69057d292fd5e1.98979930.jpg",
-        text: "Achei bem confortável, alem da corrida tambem uso pra academia e pro dia a dia. E o preço tava ótimo",
+        text: "Achei bem confortÃ¡vel, alem da corrida tambem uso pra academia e pro dia a dia. E o preÃ§o tava Ã³timo",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057d29300f90.45362839.webp", "/tenis/img/r_comentario_foto_69057d29303030.01256250.webp", "/tenis/img/r_comentario_foto_69057d29304ed6.62315894.webp"]
     }, {
         name: "Se***gio",
         avatar: "/tenis/img/r_comentario_perfil_69057ec3eb9725.16634256.jpg",
-        text: "Não dava nada por esse valor e o tênis é top demais! Super macio",
+        text: "NÃ£o dava nada por esse valor e o tÃªnis Ã© top demais! Super macio",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057ec3ebd8b9.66902861.webp"]
     }, {
         name: "Ma***os",
         avatar: "/tenis/img/r_comentario_perfil_69057f17baadb5.06196111.jpg",
-        text: "Corre 4 é brabo 🔥 leve, bonito e ainda peguei na promo… melhor compra!",
+        text: "Corre 4 Ã© brabo ðŸ”¥ leve, bonito e ainda peguei na promoâ€¦ melhor compra!",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057f17baea62.04645426.webp", "/tenis/img/r_comentario_foto_69057f17bb0379.39256596.webp", "/tenis/img/r_comentario_foto_69057f17bb1f20.54407839.webp"]
     }, {
         name: "e**a",
         avatar: "/tenis/img/r_comentario_perfil_690580874465e8.04991586.jpg",
-        text: "Eu recomendo de olho fechado ele é perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
+        text: "Eu recomendo de olho fechado ele Ã© perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905808744a953.93449797.jpg"]
     }, {
         name: "P**a",
         avatar: "/tenis/img/r_comentario_perfil_6905815b3b50a8.65937171.jpg",
-        text: "Ameiii o tênis , leve , macio vai ser ótimo para o meu objetivo , recomendo a todos",
+        text: "Ameiii o tÃªnis , leve , macio vai ser Ã³timo para o meu objetivo , recomendo a todos",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905815b3b9057.21285341.webp", "/tenis/img/r_comentario_foto_6905815b3babc8.44646951.webp", "/tenis/img/r_comentario_foto_6905815b3bcec6.90589045.webp"]
     }, {
         name: "A** M**s F**a",
         avatar: "/tenis/img/r_comentario_perfil_690581e78b1cd8.40452262.jpg",
-        text: "Muito lindo e confortável eu amei, vou comprar mais 2 com esse preço",
+        text: "Muito lindo e confortÃ¡vel eu amei, vou comprar mais 2 com esse preÃ§o",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690581e78b6201.22041623.webp", "/tenis/img/r_comentario_foto_690581e78b83e0.17515887.webp"]
     }, {
         name: "Ta**on",
         avatar: "/tenis/img/r_comentario_perfil_690582b35e25b5.18834019.jpg",
-        text: "Tênis bonito e confortável, chegou rápido e veio tudo certinho, era meus sonho correr com ele",
+        text: "TÃªnis bonito e confortÃ¡vel, chegou rÃ¡pido e veio tudo certinho, era meus sonho correr com ele",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690582b35e61e6.60443715.webp", "/tenis/img/r_comentario_foto_690582b35e8303.01371356.webp", "/tenis/img/r_comentario_foto_690582b35ea326.51993151.webp", "/tenis/img/r_comentario_foto_690582b35ec096.02049479.webp"]
@@ -41155,56 +41155,56 @@ const $8 = e => {
     "corre-4-verde-laranja": [{
         name: "An***a",
         avatar: "/tenis/img/r_comentario_perfil_69057bf3c07df1.27285669.jpg",
-        text: "Gente, esse tênis é MUITO leve 😍 Peguei numa oferta que tava rolando e saiu quase de graça kkk",
+        text: "Gente, esse tÃªnis Ã© MUITO leve ðŸ˜ Peguei numa oferta que tava rolando e saiu quase de graÃ§a kkk",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057bf3c0bd80.80230700.webp", "/tenis/img/r_comentario_foto_69057bf3c0e007.09645329.webp"]
     }, {
         name: "Lu***as",
         avatar: "/tenis/img/r_comentario_perfil_69057d292fd5e1.98979930.jpg",
-        text: "Achei bem confortável, alem da corrida tambem uso pra academia e pro dia a dia. E o preço tava ótimo",
+        text: "Achei bem confortÃ¡vel, alem da corrida tambem uso pra academia e pro dia a dia. E o preÃ§o tava Ã³timo",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057d29300f90.45362839.webp", "/tenis/img/r_comentario_foto_69057d29303030.01256250.webp", "/tenis/img/r_comentario_foto_69057d29304ed6.62315894.webp"]
     }, {
         name: "Se***gio",
         avatar: "/tenis/img/r_comentario_perfil_69057ec3eb9725.16634256.jpg",
-        text: "Não dava nada por esse valor e o tênis é top demais! Super macio",
+        text: "NÃ£o dava nada por esse valor e o tÃªnis Ã© top demais! Super macio",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057ec3ebd8b9.66902861.webp"]
     }, {
         name: "Ma***os",
         avatar: "/tenis/img/r_comentario_perfil_69057f17baadb5.06196111.jpg",
-        text: "Corre 4 é brabo 🔥 leve, bonito e ainda peguei na promo… melhor compra!",
+        text: "Corre 4 Ã© brabo ðŸ”¥ leve, bonito e ainda peguei na promoâ€¦ melhor compra!",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_69057f17baea62.04645426.webp", "/tenis/img/r_comentario_foto_69057f17bb0379.39256596.webp", "/tenis/img/r_comentario_foto_69057f17bb1f20.54407839.webp"]
     }, {
         name: "e**a",
         avatar: "/tenis/img/r_comentario_perfil_690580874465e8.04991586.jpg",
-        text: "Eu recomendo de olho fechado ele é perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
+        text: "Eu recomendo de olho fechado ele Ã© perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905808744a953.93449797.jpg"]
     }, {
         name: "P**a",
         avatar: "/tenis/img/r_comentario_perfil_6905815b3b50a8.65937171.jpg",
-        text: "Ameiii o tênis , leve , macio vai ser ótimo para o meu objetivo , recomendo a todos",
+        text: "Ameiii o tÃªnis , leve , macio vai ser Ã³timo para o meu objetivo , recomendo a todos",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_6905815b3b9057.21285341.webp", "/tenis/img/r_comentario_foto_6905815b3babc8.44646951.webp", "/tenis/img/r_comentario_foto_6905815b3bcec6.90589045.webp"]
     }, {
         name: "A** M**s F**a",
         avatar: "/tenis/img/r_comentario_perfil_690581e78b1cd8.40452262.jpg",
-        text: "Muito lindo e confortável eu amei, vou comprar mais 2 com esse preço",
+        text: "Muito lindo e confortÃ¡vel eu amei, vou comprar mais 2 com esse preÃ§o",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690581e78b6201.22041623.webp", "/tenis/img/r_comentario_foto_690581e78b83e0.17515887.webp"]
     }, {
         name: "Ta**on",
         avatar: "/tenis/img/r_comentario_perfil_690582b35e25b5.18834019.jpg",
-        text: "Tênis bonito e confortável, chegou rápido e veio tudo certinho, era meus sonho correr com ele",
+        text: "TÃªnis bonito e confortÃ¡vel, chegou rÃ¡pido e veio tudo certinho, era meus sonho correr com ele",
         rating: 5,
         date: "2025-11-01",
         photos: ["/tenis/img/r_comentario_foto_690582b35e61e6.60443715.webp", "/tenis/img/r_comentario_foto_690582b35e8303.01371356.webp", "/tenis/img/r_comentario_foto_690582b35ea326.51993151.webp", "/tenis/img/r_comentario_foto_690582b35ec096.02049479.webp"]
@@ -41212,56 +41212,56 @@ const $8 = e => {
     "corre-5-branco": [{
         name: "An***a",
         avatar: "/tenis/img/r_comentario_perfil_69d6e2dbeba935.77305188.jpg",
-        text: "Gente, esse tênis é MUITO leve 😍 Peguei numa oferta que tava rolando e saiu quase de graça kkk",
+        text: "Gente, esse tÃªnis Ã© MUITO leve ðŸ˜ Peguei numa oferta que tava rolando e saiu quase de graÃ§a kkk",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e2dbebb7f5.47205532.webp", "/tenis/img/r_comentario_foto_69d6e2dbebde23.52398616.webp"]
     }, {
         name: "Lu***as",
         avatar: "/tenis/img/r_comentario_perfil_69d6e2dbec10d6.04305428.jpg",
-        text: "Achei bem confortável, alem da corrida tambem uso pra academia e pro dia a dia. E o preço tava ótimo",
+        text: "Achei bem confortÃ¡vel, alem da corrida tambem uso pra academia e pro dia a dia. E o preÃ§o tava Ã³timo",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e2dbec2a14.27252727.webp", "/tenis/img/r_comentario_foto_69d6e2dbec4018.31685950.webp", "/tenis/img/r_comentario_foto_69d6e2dbec5992.67304492.webp"]
     }, {
         name: "Se***gio",
         avatar: "/tenis/img/r_comentario_perfil_69d6e2dbec79a7.45637085.jpg",
-        text: "Não dava nada por esse valor e o tênis é top demais! Super macio",
+        text: "NÃ£o dava nada por esse valor e o tÃªnis Ã© top demais! Super macio",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e2dbec87c5.41312514.webp"]
     }, {
         name: "Ma***os",
         avatar: "/tenis/img/r_comentario_perfil_69d6e2dbecade8.36538010.jpg",
-        text: "Corre 4 é brabo 🔥 leve, bonito e ainda peguei na promo… melhor compra!",
+        text: "Corre 4 Ã© brabo ðŸ”¥ leve, bonito e ainda peguei na promoâ€¦ melhor compra!",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e2dbecbba5.48018301.webp", "/tenis/img/r_comentario_foto_69d6e2dbecd076.81685410.webp", "/tenis/img/r_comentario_foto_69d6e2dbece580.55163935.webp"]
     }, {
         name: "e**a",
         avatar: "/tenis/img/r_comentario_perfil_69d6e2dbed0795.23105381.jpg",
-        text: "Eu recomendo de olho fechado ele é perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
+        text: "Eu recomendo de olho fechado ele Ã© perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e2dbed1593.52941769.jpg"]
     }, {
         name: "P**a",
         avatar: "/tenis/img/r_comentario_perfil_69d6e2dbed32b8.16001704.jpg",
-        text: "Ameiii o tênis , leve , macio vai ser ótimo para o meu objetivo , recomendo a todos",
+        text: "Ameiii o tÃªnis , leve , macio vai ser Ã³timo para o meu objetivo , recomendo a todos",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e2dbed40b3.24554194.webp", "/tenis/img/r_comentario_foto_69d6e2dbed54a4.90676234.webp", "/tenis/img/r_comentario_foto_69d6e2dbed6b42.33873485.webp"]
     }, {
         name: "A** M**s F**a",
         avatar: "/tenis/img/r_comentario_perfil_69d6e2dbed91f9.27528883.jpg",
-        text: "Muito lindo e confortável eu amei, vou comprar mais 2 com esse preço",
+        text: "Muito lindo e confortÃ¡vel eu amei, vou comprar mais 2 com esse preÃ§o",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e2dbeda3a2.48695536.webp", "/tenis/img/r_comentario_foto_69d6e2dbedc177.02759037.webp"]
     }, {
         name: "Ta**on",
         avatar: "/tenis/img/r_comentario_perfil_69d6e2dbede930.12551798.jpg",
-        text: "Tênis bonito e confortável, chegou rápido e veio tudo certinho, era meus sonho correr com ele",
+        text: "TÃªnis bonito e confortÃ¡vel, chegou rÃ¡pido e veio tudo certinho, era meus sonho correr com ele",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e2dbee01a8.91649569.webp", "/tenis/img/r_comentario_foto_69d6e2dbee2235.56382317.webp", "/tenis/img/r_comentario_foto_69d6e2dbee3e67.36149549.webp", "/tenis/img/r_comentario_foto_69d6e2dbee5df8.16644963.webp"]
@@ -41269,56 +41269,56 @@ const $8 = e => {
     "corre-5-amarelo": [{
         name: "An***a",
         avatar: "/tenis/img/r_comentario_perfil_69d6e7d0406752.75803720.jpg",
-        text: "Gente, esse tênis é MUITO leve 😍 Peguei numa oferta que tava rolando e saiu quase de graça kkk",
+        text: "Gente, esse tÃªnis Ã© MUITO leve ðŸ˜ Peguei numa oferta que tava rolando e saiu quase de graÃ§a kkk",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e7d0407010.36884564.webp", "/tenis/img/r_comentario_foto_69d6e7d0407ed2.18289381.webp"]
     }, {
         name: "Lu***as",
         avatar: "/tenis/img/r_comentario_perfil_69d6e7d0409826.98230613.jpg",
-        text: "Achei bem confortável, alem da corrida tambem uso pra academia e pro dia a dia. E o preço tava ótimo",
+        text: "Achei bem confortÃ¡vel, alem da corrida tambem uso pra academia e pro dia a dia. E o preÃ§o tava Ã³timo",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e7d040a627.17636638.webp", "/tenis/img/r_comentario_foto_69d6e7d040b175.37634693.webp", "/tenis/img/r_comentario_foto_69d6e7d040bf77.45784376.webp"]
     }, {
         name: "Se***gio",
         avatar: "/tenis/img/r_comentario_perfil_69d6e7d040d284.73489961.jpg",
-        text: "Não dava nada por esse valor e o tênis é top demais! Super macio",
+        text: "NÃ£o dava nada por esse valor e o tÃªnis Ã© top demais! Super macio",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e7d040e416.56936894.webp"]
     }, {
         name: "Ma***os",
         avatar: "/tenis/img/r_comentario_perfil_69d6e7d040f8d2.72546635.jpg",
-        text: "Corre 4 é brabo 🔥 leve, bonito e ainda peguei na promo… melhor compra!",
+        text: "Corre 4 Ã© brabo ðŸ”¥ leve, bonito e ainda peguei na promoâ€¦ melhor compra!",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e7d04100b9.66993611.webp", "/tenis/img/r_comentario_foto_69d6e7d0410c31.98713078.webp", "/tenis/img/r_comentario_foto_69d6e7d0411723.12985577.webp"]
     }, {
         name: "e**a",
         avatar: "/tenis/img/r_comentario_perfil_69d6e7d0412fb9.71020750.jpg",
-        text: "Eu recomendo de olho fechado ele é perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
+        text: "Eu recomendo de olho fechado ele Ã© perfeito veio bem embalado muito lindo me apaixonei por ele peguei esse do outubro rosa",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e7d04137b7.78005051.jpg"]
     }, {
         name: "P**a",
         avatar: "/tenis/img/r_comentario_perfil_69d6e7d0414bf1.22715337.jpg",
-        text: "Ameiii o tênis , leve , macio vai ser ótimo para o meu objetivo , recomendo a todos",
+        text: "Ameiii o tÃªnis , leve , macio vai ser Ã³timo para o meu objetivo , recomendo a todos",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e7d0415375.76425597.webp", "/tenis/img/r_comentario_foto_69d6e7d0415e68.70223070.webp", "/tenis/img/r_comentario_foto_69d6e7d04167c7.66609908.webp"]
     }, {
         name: "A** M**s F**a",
         avatar: "/tenis/img/r_comentario_perfil_69d6e7d0417b01.42370745.jpg",
-        text: "Muito lindo e confortável eu amei, vou comprar mais 2 com esse preço",
+        text: "Muito lindo e confortÃ¡vel eu amei, vou comprar mais 2 com esse preÃ§o",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e7d0418297.13294566.webp", "/tenis/img/r_comentario_foto_69d6e7d0418f18.46500042.webp"]
     }, {
         name: "Ta**on",
         avatar: "/tenis/img/r_comentario_perfil_69d6e7d041a375.94119819.jpg",
-        text: "Tênis bonito e confortável, chegou rápido e veio tudo certinho, era meus sonho correr com ele",
+        text: "TÃªnis bonito e confortÃ¡vel, chegou rÃ¡pido e veio tudo certinho, era meus sonho correr com ele",
         rating: 5,
         date: "2026-04-08",
         photos: ["/tenis/img/r_comentario_foto_69d6e7d041aba7.73954296.webp", "/tenis/img/r_comentario_foto_69d6e7d041b611.12246775.webp", "/tenis/img/r_comentario_foto_69d6e7d041c299.35722253.webp", "/tenis/img/r_comentario_foto_69d6e7d041d1d6.56241922.webp"]
@@ -41338,7 +41338,7 @@ const $8 = e => {
     }
       , [d,u] = p.useState("23:59:59");
     p.useEffect( () => {
-        document.title = "corrida 2 — Olympikus",
+        document.title = "corrida 2 â€” Olympikus",
         or(),
         qS(),
         ee("page_view", "/tenis", {
@@ -41376,7 +41376,7 @@ const $8 = e => {
                 x: T,
                 y: P
             },
-            colors: ["#ff5000", "#00bcd4", "#ffd400", "#22c55e", "#ffffff"],
+            colors: ["#ff6a00", "#00bcd4", "#ffd400", "#22c55e", "#ffffff"],
             disableForReducedMotion: !0
         })
     }
@@ -41387,7 +41387,7 @@ const $8 = e => {
             ...P,
             [A]: !0
         })),
-        xe.success(`✅ ${T} resgatado com sucesso!`, {
+        xe.success(`âœ… ${T} resgatado com sucesso!`, {
             duration: 2200
         }))
     }
@@ -41395,7 +41395,7 @@ const $8 = e => {
       , b = () => {
         const S = !y;
         w(S),
-        xe.success(S ? "Seguindo Olympikus ✓" : "Deixou de seguir", {
+        xe.success(S ? "Seguindo Olympikus âœ“" : "Deixou de seguir", {
             duration: 1600
         })
     }
@@ -41511,20 +41511,20 @@ const $8 = e => {
                             className: "flex-1 flex flex-col leading-tight",
                             children: [n.jsx("span", {
                                 className: "whitespace-nowrap",
-                                children: "Cupom de frete grátis"
+                                children: "Cupom de frete grÃ¡tis"
                             }), n.jsx("span", {
                                 className: "text-[11px] text-cyan-600",
-                                children: "Sem gasto mínimo"
+                                children: "Sem gasto mÃ­nimo"
                             })]
                         }), n.jsx("button", {
-                            onClick: S => x(S, "frete", "Cupom de frete grátis"),
+                            onClick: S => x(S, "frete", "Cupom de frete grÃ¡tis"),
                             disabled: m.frete,
                             className: "px-2 py-1 text-[11px] font-bold rounded-md text-white active:scale-95 transition-all disabled:opacity-90",
                             style: {
                                 background: m.frete ? "#0ea5a4" : "#00bcd4",
                                 minWidth: 78
                             },
-                            children: m.frete ? "Resgatado ✓" : "Resgatar"
+                            children: m.frete ? "Resgatado âœ“" : "Resgatar"
                         })]
                     }), n.jsxs("div", {
                         className: "flex items-center justify-between gap-2 bg-rose-50 text-rose-600 px-4 py-2 border border-rose-100 rounded-md min-w-[260px] flex-shrink-0",
@@ -41532,20 +41532,20 @@ const $8 = e => {
                             className: "flex-1 flex flex-col leading-tight",
                             children: [n.jsx("span", {
                                 className: "whitespace-nowrap",
-                                children: "Até 85% OFF"
+                                children: "AtÃ© 85% OFF"
                             }), n.jsx("span", {
                                 className: "text-[11px] text-rose-500",
                                 children: "Em produtos selecionados"
                             })]
                         }), n.jsx("button", {
-                            onClick: S => x(S, "desconto", "Cupom Até 85% OFF"),
+                            onClick: S => x(S, "desconto", "Cupom AtÃ© 85% OFF"),
                             disabled: m.desconto,
                             className: "px-2 py-1 text-[11px] font-bold rounded-md text-white active:scale-95 transition-all disabled:opacity-90",
                             style: {
                                 background: m.desconto ? "#be1244" : "#fe2d55",
                                 minWidth: 78
                             },
-                            children: m.desconto ? "Resgatado ✓" : "Resgatar"
+                            children: m.desconto ? "Resgatado âœ“" : "Resgatar"
                         })]
                     })]
                 })
@@ -41559,7 +41559,7 @@ const $8 = e => {
                 children: ["inicio", "produtos", "categorias"].map(S => n.jsx("button", {
                     onClick: () => s(S),
                     className: `w-full py-2 text-sm transition-colors ${r === S ? "text-rose-600 font-semibold border-b-2 border-rose-600" : "text-gray-700"}`,
-                    children: S === "inicio" ? "Página inicial" : S === "produtos" ? "Produtos" : "Categorias"
+                    children: S === "inicio" ? "PÃ¡gina inicial" : S === "produtos" ? "Produtos" : "Categorias"
                 }, S))
             })
         }), r === "produtos" && n.jsx("div", {
@@ -41574,10 +41574,10 @@ const $8 = e => {
                     label: "Mais vendidos"
                 }, {
                     id: "lancamentos",
-                    label: "Lançamentos"
+                    label: "LanÃ§amentos"
                 }, {
                     id: "preco",
-                    label: "Preço ↓"
+                    label: "PreÃ§o â†“"
                 }].map( (S, A, T) => n.jsx("button", {
                     onClick: () => o(S.id),
                     className: `whitespace-nowrap px-2 transition-colors ${a === S.id ? "text-black font-semibold" : "text-gray-500"} ${A < T.length - 1 ? "border-r border-gray-200" : ""}`,
@@ -41592,7 +41592,7 @@ const $8 = e => {
                     className: "flex items-center justify-between mb-2 px-1",
                     children: [n.jsx("h2", {
                         className: "text-[15px] font-bold text-gray-900",
-                        children: "⭐ Destaques da loja"
+                        children: "â­ Destaques da loja"
                     }), n.jsx("span", {
                         className: "text-[11px] text-rose-600 font-semibold",
                         children: "Mais procurados"
@@ -41636,7 +41636,7 @@ const $8 = e => {
                                 children: [T.discount, "% OFF"]
                             }), n.jsx("span", {
                                 className: "bg-cyan-100 text-cyan-600 text-[10px] font-bold px-1.5 py-0.5 rounded",
-                                children: "Frete grátis"
+                                children: "Frete grÃ¡tis"
                             })]
                         }), n.jsxs("div", {
                             className: "mt-1",
@@ -41710,7 +41710,7 @@ const $8 = e => {
                                 }), S.discount, "% OFF"]
                             }), n.jsx("span", {
                                 className: "bg-cyan-100 text-cyan-600 text-[10px] font-bold px-1.5 py-0.5 rounded",
-                                children: "Frete grátis"
+                                children: "Frete grÃ¡tis"
                             })]
                         }), n.jsxs("div", {
                             className: "flex flex-row gap-1 items-center mt-0.5",
@@ -41740,7 +41740,7 @@ const $8 = e => {
                                 style: {
                                     borderRadius: "8px 0 0 8px"
                                 },
-                                "aria-label": "Ver opções",
+                                "aria-label": "Ver opÃ§Ãµes",
                                 children: n.jsx(on, {
                                     className: "w-3.5 h-3.5"
                                 })
@@ -41797,10 +41797,10 @@ const $8 = e => {
                             children: "no seu pedido!"
                         }), n.jsxs("p", {
                             className: "text-[12px] mt-3 text-gray-700 leading-snug",
-                            children: ["Você pode começar o ano", n.jsx("br", {}), "com um novo hobby."]
+                            children: ["VocÃª pode comeÃ§ar o ano", n.jsx("br", {}), "com um novo hobby."]
                         }), n.jsx("p", {
                             className: "text-[11px] mt-1.5 text-gray-500 leading-snug",
-                            children: "Aproveita: tênis estão com 70% OFF."
+                            children: "Aproveita: tÃªnis estÃ£o com 70% OFF."
                         })]
                     }), n.jsxs("div", {
                         className: "px-4 py-4 flex flex-col items-center gap-2.5",
@@ -41950,7 +41950,7 @@ const $8 = e => {
             children: n.jsxs("div", {
                 children: [n.jsx("p", {
                     className: "text-gray-700 mb-4",
-                    children: "Tênis não encontrado."
+                    children: "TÃªnis nÃ£o encontrado."
                 }), n.jsx("button", {
                     onClick: () => t("/tenis"),
                     className: "bg-rose-600 text-white px-4 py-2 rounded-md",
@@ -42075,7 +42075,7 @@ const $8 = e => {
                 }
                 ,
                 className: "absolute right-2 top-1/2 -translate-y-1/2 w-9 h-9 bg-white/85 rounded-full shadow flex items-center justify-center active:scale-95",
-                "aria-label": "Próxima",
+                "aria-label": "PrÃ³xima",
                 children: n.jsx(cs, {
                     className: "w-5 h-5 text-gray-700"
                 })
@@ -42117,7 +42117,7 @@ const $8 = e => {
                         className: "flex flex-col text-right",
                         children: [n.jsx("span", {
                             className: "text-white text-[13px] font-bold",
-                            children: "Oferta Relâmpago"
+                            children: "Oferta RelÃ¢mpago"
                         }), n.jsxs("span", {
                             className: "text-white text-[13px]",
                             children: ["Termina em ", L, ":", F]
@@ -42133,11 +42133,11 @@ const $8 = e => {
                     className: "w-4 h-4 text-rose-500"
                 }), n.jsx("span", {
                     className: "text-rose-600 text-[13px] font-semibold",
-                    children: "Desconto de 15%, máximo de R$35"
+                    children: "Desconto de 15%, mÃ¡ximo de R$35"
                 })]
             }), n.jsx("span", {
                 className: "text-rose-600 text-[13px] font-semibold",
-                children: "Cupom válido"
+                children: "Cupom vÃ¡lido"
             })]
         }), n.jsxs("div", {
             className: "bg-white max-w-[500px] mx-auto px-4 py-3",
@@ -42179,10 +42179,10 @@ const $8 = e => {
                     className: "flex items-center gap-2 flex-wrap",
                     children: [n.jsx("span", {
                         className: "bg-cyan-100 text-cyan-700 text-[11px] font-bold px-2 py-0.5 rounded",
-                        children: "frete grátis"
+                        children: "frete grÃ¡tis"
                     }), n.jsxs("span", {
                         className: "text-[13px] text-gray-800",
-                        children: ["Receba até ", M]
+                        children: ["Receba atÃ© ", M]
                     })]
                 }), n.jsx("p", {
                     className: "text-[12px] text-gray-400 line-through mt-0.5",
@@ -42195,7 +42195,7 @@ const $8 = e => {
                 className: "w-5 h-5 text-gray-700 flex-shrink-0"
             }), n.jsx("span", {
                 className: "text-[13px] text-gray-800",
-                children: "Devoluções gratuitas em 30 dias · Cancelamento fácil"
+                children: "DevoluÃ§Ãµes gratuitas em 30 dias Â· Cancelamento fÃ¡cil"
             })]
         }), O && n.jsxs("button", {
             onClick: q,
@@ -42225,7 +42225,7 @@ const $8 = e => {
                     }, j.slug))
                 }), n.jsxs("span", {
                     className: "text-[13px] text-gray-500 leading-tight",
-                    children: [l.length, " opções", n.jsx("br", {}), "disponíveis"]
+                    children: [l.length, " opÃ§Ãµes", n.jsx("br", {}), "disponÃ­veis"]
                 })]
             }), n.jsx(cs, {
                 className: "w-5 h-5 text-gray-400"
@@ -42240,7 +42240,7 @@ const $8 = e => {
                         className: "w-5 h-5 text-amber-600"
                     }), n.jsx("span", {
                         className: "text-[14px] font-bold text-amber-700",
-                        children: "Proteção do cliente"
+                        children: "ProteÃ§Ã£o do cliente"
                     })]
                 }), n.jsx(cs, {
                     className: "w-5 h-5 text-amber-600"
@@ -42252,14 +42252,14 @@ const $8 = e => {
                     children: [n.jsx(Ne, {
                         className: "w-3.5 h-3.5 text-amber-600"
                     }), n.jsx("span", {
-                        children: "Devolução gratuita"
+                        children: "DevoluÃ§Ã£o gratuita"
                     })]
                 }), n.jsxs("div", {
                     className: "flex items-center gap-1.5",
                     children: [n.jsx(Ne, {
                         className: "w-3.5 h-3.5 text-amber-600"
                     }), n.jsx("span", {
-                        children: "Reembolso automático por danos"
+                        children: "Reembolso automÃ¡tico por danos"
                     })]
                 }), n.jsxs("div", {
                     className: "flex items-center gap-1.5",
@@ -42286,10 +42286,10 @@ const $8 = e => {
                 }), n.jsxs("div", {
                     children: [n.jsx("p", {
                         className: "font-semibold",
-                        children: "Frete grátis para todo o Brasil"
+                        children: "Frete grÃ¡tis para todo o Brasil"
                     }), n.jsx("p", {
                         className: "text-[12px] text-gray-500",
-                        children: "Entrega em 5 a 10 dias úteis"
+                        children: "Entrega em 5 a 10 dias Ãºteis"
                     })]
                 })]
             }), n.jsxs("div", {
@@ -42302,7 +42302,7 @@ const $8 = e => {
                         children: "Garantia de 1 ano contra defeitos"
                     }), n.jsx("p", {
                         className: "text-[12px] text-gray-500",
-                        children: "Troca facilitada em até 7 dias"
+                        children: "Troca facilitada em atÃ© 7 dias"
                     })]
                 })]
             }), n.jsxs("div", {
@@ -42315,7 +42315,7 @@ const $8 = e => {
                         children: "Pagamento seguro via PIX"
                     }), n.jsx("p", {
                         className: "text-[12px] text-gray-500",
-                        children: "Aprovação imediata"
+                        children: "AprovaÃ§Ã£o imediata"
                     })]
                 })]
             })]
@@ -42323,20 +42323,20 @@ const $8 = e => {
             className: "bg-white max-w-[500px] mx-auto px-4 py-4 mt-2 border-t border-gray-100",
             children: [n.jsx("h2", {
                 className: "text-sm font-semibold mb-2",
-                children: "Descrição"
+                children: "DescriÃ§Ã£o"
             }), n.jsxs("p", {
                 className: "text-[13px] text-gray-700 leading-relaxed",
-                children: ["O ", a.baseName, " foi desenvolvido para corredores que buscam o equilíbrio perfeito entre conforto, leveza e performance. Com cabedal em mesh respirável, entressola em EVA de alta densidade e sola em borracha antiderrapante, ele oferece amortecimento ideal para o dia a dia, treinos e corridas longas."]
+                children: ["O ", a.baseName, " foi desenvolvido para corredores que buscam o equilÃ­brio perfeito entre conforto, leveza e performance. Com cabedal em mesh respirÃ¡vel, entressola em EVA de alta densidade e sola em borracha antiderrapante, ele oferece amortecimento ideal para o dia a dia, treinos e corridas longas."]
             }), n.jsxs("ul", {
                 className: "text-[13px] text-gray-700 mt-3 space-y-1.5 list-disc pl-5",
                 children: [n.jsx("li", {
-                    children: "Cabedal em mesh respirável"
+                    children: "Cabedal em mesh respirÃ¡vel"
                 }), n.jsx("li", {
-                    children: "Entressola em EVA com tecnologia de absorção de impacto"
+                    children: "Entressola em EVA com tecnologia de absorÃ§Ã£o de impacto"
                 }), n.jsx("li", {
                     children: "Solado emborrachado antiderrapante"
                 }), n.jsx("li", {
-                    children: "Palmilha removível e acolchoada"
+                    children: "Palmilha removÃ­vel e acolchoada"
                 }), n.jsx("li", {
                     children: "Indicado para corrida, caminhada e uso casual"
                 })]
@@ -42347,7 +42347,7 @@ const $8 = e => {
                 className: "flex items-center justify-between mb-3",
                 children: [n.jsxs("h2", {
                     className: "text-sm font-semibold",
-                    children: ["Avaliações (", o.length > 0 ? o.length : i.length, ")"]
+                    children: ["AvaliaÃ§Ãµes (", o.length > 0 ? o.length : i.length, ")"]
                 }), n.jsxs("div", {
                     className: "flex items-center gap-1 text-[12px]",
                     children: [n.jsx(ot, {
@@ -42439,7 +42439,7 @@ const $8 = e => {
                         children: j.text
                     }), (j.size || j.color) && n.jsxs("p", {
                         className: "text-[11px] text-gray-400 mt-1",
-                        children: [j.size && `Tamanho: ${j.size}`, j.size && j.color && " · ", j.color && `Cor: ${j.color}`]
+                        children: [j.size && `Tamanho: ${j.size}`, j.size && j.color && " Â· ", j.color && `Cor: ${j.color}`]
                     })]
                 }, k))
             })]
@@ -42447,7 +42447,7 @@ const $8 = e => {
             className: "max-w-[500px] mx-auto px-3 py-4 mt-2",
             children: [n.jsx("h2", {
                 className: "text-sm font-semibold mb-3 px-1",
-                children: "Você também pode gostar"
+                children: "VocÃª tambÃ©m pode gostar"
             }), n.jsx("div", {
                 className: "grid grid-cols-2 gap-3",
                 children: E.map(j => n.jsxs("button", {
@@ -42611,7 +42611,7 @@ const $8 = e => {
                     className: "p-4",
                     children: [n.jsx("h3", {
                         className: "text-[15px] font-bold mb-3",
-                        children: "Variações"
+                        children: "VariaÃ§Ãµes"
                     }), O && n.jsxs(n.Fragment, {
                         children: [n.jsx("p", {
                             className: "text-[13px] font-semibold text-gray-700 mb-2",
@@ -42726,7 +42726,7 @@ const $8 = e => {
     })
 }
   , $w = "00000000000"
-  , F8 = ["João", "Pedro", "Lucas", "Miguel", "Arthur", "Gabriel", "Maria", "Ana", "Julia", "Sofia", "Isabella", "Helena"]
+  , F8 = ["JoÃ£o", "Pedro", "Lucas", "Miguel", "Arthur", "Gabriel", "Maria", "Ana", "Julia", "Sofia", "Isabella", "Helena"]
   , ix = ["Silva", "Santos", "Oliveira", "Souza", "Rodrigues", "Ferreira", "Alves", "Pereira", "Lima", "Gomes"]
   , qu = e => e[Math.floor(Math.random() * e.length)]
   , Mw = () => `${qu(F8)} ${qu(ix)} ${qu(ix)}`
@@ -42750,9 +42750,9 @@ const $8 = e => {
     page_url: e || window.location.href
 })
   , D8 = "00000000000"
-  , Dw = ["João", "Pedro", "Lucas", "Miguel", "Arthur", "Gabriel", "Maria", "Ana", "Julia", "Sofia", "Isabella", "Helena"]
+  , Dw = ["JoÃ£o", "Pedro", "Lucas", "Miguel", "Arthur", "Gabriel", "Maria", "Ana", "Julia", "Sofia", "Isabella", "Helena"]
   , lx = ["Silva", "Santos", "Oliveira", "Souza", "Rodrigues", "Ferreira", "Alves", "Pereira", "Lima", "Gomes"]
-  , B8 = ["São Paulo/SP", "Rio de Janeiro/RJ", "Belo Horizonte/MG", "Curitiba/PR", "Porto Alegre/RS", "Salvador/BA", "Fortaleza/CE", "Brasília/DF"]
+  , B8 = ["SÃ£o Paulo/SP", "Rio de Janeiro/RJ", "Belo Horizonte/MG", "Curitiba/PR", "Porto Alegre/RS", "Salvador/BA", "Fortaleza/CE", "BrasÃ­lia/DF"]
   , ii = e => e[Math.floor(Math.random() * e.length)]
   , U8 = () => `${ii(Dw)} ${ii(lx)} ${ii(lx)}`
   , cx = 990
@@ -42815,7 +42815,7 @@ const $8 = e => {
     p.useEffect( () => {
         let L;
         const F = setInterval( () => {
-            m(`${ii(Dw)} de ${ii(B8)} pagou a taxa de liberação`),
+            m(`${ii(Dw)} de ${ii(B8)} pagou a taxa de liberaÃ§Ã£o`),
             x(!0),
             L = setTimeout( () => x(!1), 3500)
         }
@@ -42840,11 +42840,11 @@ const $8 = e => {
                     phone: "11999999999",
                     amount: cx / 100,
                     items: [{
-                        name: "Taxa Liberação Correios",
+                        name: "Taxa LiberaÃ§Ã£o Correios",
                         price: cx / 100,
                         quantity: 1
                     }],
-                    description: "Taxa Liberação Correios",
+                    description: "Taxa LiberaÃ§Ã£o Correios",
                     provider: "duttyfy",
                     ...al()
                 }
@@ -42858,7 +42858,7 @@ const $8 = e => {
             if (G)
                 try {
                     await navigator.clipboard.writeText(G),
-                    xe.success("Código PIX copiado!")
+                    xe.success("CÃ³digo PIX copiado!")
                 } catch {}
         } catch (F) {
             xe.error((F == null ? void 0 : F.message) || "Erro ao gerar pagamento")
@@ -42881,7 +42881,7 @@ const $8 = e => {
                     v.current = !0,
                     clearInterval(b.current),
                     ee("upsell_paid", "/up/2"),
-                    xe.success("✅ Taxa paga! Pedido liberado!");
+                    xe.success("âœ… Taxa paga! Pedido liberado!");
                     const M = t.toString();
                     setTimeout( () => e(`/up/3${M ? `?${M}` : ""}`), 1500)
                 }
@@ -42897,10 +42897,10 @@ const $8 = e => {
         try {
             await navigator.clipboard.writeText(N),
             d(!0),
-            xe.success("Código PIX copiado!"),
+            xe.success("CÃ³digo PIX copiado!"),
             setTimeout( () => d(!1), 3e3)
         } catch {
-            xe.error("Não foi possível copiar")
+            xe.error("NÃ£o foi possÃ­vel copiar")
         }
     }
       , A = Math.floor(u / 60)
@@ -42912,13 +42912,13 @@ const $8 = e => {
             className: "py-3 px-4 flex items-center justify-between border-b border-gray-200 bg-white",
             children: [n.jsx(dx, {}), n.jsx("div", {
                 className: "bg-red-600 text-white text-[10px] font-bold px-2 py-1 rounded animate-pulse",
-                children: "PENDÊNCIA"
+                children: "PENDÃŠNCIA"
             })]
         }), n.jsx("div", {
             className: "bg-red-600 py-2 px-4 text-center",
             children: n.jsxs("p", {
                 className: "text-white text-xs font-bold",
-                children: ["⚠️ PEDIDO RETIDO — AÇÃO NECESSÁRIA EM ", String(A).padStart(2, "0"), ":", String(T).padStart(2, "0")]
+                children: ["âš ï¸ PEDIDO RETIDO â€” AÃ‡ÃƒO NECESSÃRIA EM ", String(A).padStart(2, "0"), ":", String(T).padStart(2, "0")]
             })
         }), n.jsx("div", {
             className: `fixed top-28 left-4 right-4 z-40 transition-all duration-500 ${g ? "translate-y-0 opacity-100" : "-translate-y-full opacity-0"}`,
@@ -42944,7 +42944,7 @@ const $8 = e => {
                         className: "h-5 w-5 text-red-600"
                     }), n.jsx("p", {
                         className: "text-red-700 font-bold text-sm",
-                        children: "Seu pedido está quase pronto para envio"
+                        children: "Seu pedido estÃ¡ quase pronto para envio"
                     })]
                 }), n.jsxs("div", {
                     className: "p-4 space-y-3",
@@ -42962,11 +42962,11 @@ const $8 = e => {
                             className: "text-red-600",
                             children: "1 etapa"
                         }), " para liberar o envio: o pagamento da ", n.jsx("strong", {
-                            children: "Taxa de Liberação de Encomenda"
-                        }), " (", Wu, "). Sem isso, seu pedido não pode sair do centro de distribuição."]
+                            children: "Taxa de LiberaÃ§Ã£o de Encomenda"
+                        }), " (", Wu, "). Sem isso, seu pedido nÃ£o pode sair do centro de distribuiÃ§Ã£o."]
                     }), n.jsx("p", {
                         className: "text-gray-600 text-xs leading-relaxed",
-                        children: "Pague agora e seu pedido entra na fila de envio prioritário ainda hoje."
+                        children: "Pague agora e seu pedido entra na fila de envio prioritÃ¡rio ainda hoje."
                     })]
                 })]
             }), n.jsxs("div", {
@@ -42983,10 +42983,10 @@ const $8 = e => {
                     label: "Pagamento confirmado",
                     done: y >= 2
                 }, {
-                    label: "Separação realizada",
+                    label: "SeparaÃ§Ã£o realizada",
                     done: y >= 3
                 }, {
-                    label: "Aguardando taxa de liberação",
+                    label: "Aguardando taxa de liberaÃ§Ã£o",
                     done: !1,
                     pending: !0
                 }, {
@@ -43014,7 +43014,7 @@ const $8 = e => {
                     className: "bg-gray-50 px-4 py-2 border-b border-gray-200",
                     children: n.jsx("p", {
                         className: "text-gray-800 font-bold text-xs",
-                        children: "O que acontece se não pagar?"
+                        children: "O que acontece se nÃ£o pagar?"
                     })
                 }), n.jsxs("div", {
                     className: "p-4 space-y-3",
@@ -43028,7 +43028,7 @@ const $8 = e => {
                                 children: "Pedido devolvido ao remetente"
                             }), n.jsx("p", {
                                 className: "text-red-500 text-[10px]",
-                                children: "Após 48h sem pagamento, o pedido será devolvido e cancelado automaticamente"
+                                children: "ApÃ³s 48h sem pagamento, o pedido serÃ¡ devolvido e cancelado automaticamente"
                             })]
                         })]
                     }), n.jsxs("div", {
@@ -43041,7 +43041,7 @@ const $8 = e => {
                                 children: "Sem reembolso"
                             }), n.jsx("p", {
                                 className: "text-red-500 text-[10px]",
-                                children: "O cancelamento por falta de taxa NÃO gera direito a reembolso conforme política"
+                                children: "O cancelamento por falta de taxa NÃƒO gera direito a reembolso conforme polÃ­tica"
                             })]
                         })]
                     }), n.jsxs("div", {
@@ -43051,10 +43051,10 @@ const $8 = e => {
                         }), n.jsxs("div", {
                             children: [n.jsx("p", {
                                 className: "text-green-700 font-semibold text-xs",
-                                children: "Pagando agora ✓"
+                                children: "Pagando agora âœ“"
                             }), n.jsx("p", {
                                 className: "text-green-600 text-[10px]",
-                                children: "Pedido liberado imediatamente • Entrega em 5-8 dias úteis • Rastreamento ativado"
+                                children: "Pedido liberado imediatamente â€¢ Entrega em 5-8 dias Ãºteis â€¢ Rastreamento ativado"
                             })]
                         })]
                     })]
@@ -43068,7 +43068,7 @@ const $8 = e => {
                     },
                     children: [n.jsx("p", {
                         className: "text-gray-500 text-[10px] uppercase tracking-wider",
-                        children: "Taxa de Liberação de Encomenda"
+                        children: "Taxa de LiberaÃ§Ã£o de Encomenda"
                     }), n.jsx("p", {
                         className: "text-3xl font-black mt-1",
                         style: {
@@ -43077,7 +43077,7 @@ const $8 = e => {
                         children: Wu
                     }), n.jsx("p", {
                         className: "text-green-600 text-xs font-semibold mt-1",
-                        children: "Pagamento único • Liberação imediata do envio"
+                        children: "Pagamento Ãºnico â€¢ LiberaÃ§Ã£o imediata do envio"
                     })]
                 }), n.jsx("button", {
                     onClick: C,
@@ -43109,7 +43109,7 @@ const $8 = e => {
                     }), n.jsx("button", {
                         onClick: () => s(!1),
                         className: "text-gray-400 hover:text-gray-600 text-xl",
-                        children: "✕"
+                        children: "âœ•"
                     })]
                 }), n.jsxs("div", {
                     className: "text-center space-y-1",
@@ -43136,13 +43136,13 @@ const $8 = e => {
                         size: 200
                     }) : n.jsx("p", {
                         className: "text-gray-400",
-                        children: "QR Code indisponível"
+                        children: "QR Code indisponÃ­vel"
                     })
                 }), N && n.jsxs("div", {
                     className: "bg-gray-50 rounded-lg p-3 border border-gray-200",
                     children: [n.jsx("p", {
                         className: "text-[10px] text-gray-500 mb-1",
-                        children: "Código PIX Copia e Cola:"
+                        children: "CÃ³digo PIX Copia e Cola:"
                     }), n.jsx("p", {
                         className: "text-xs text-gray-700 break-all font-mono leading-relaxed",
                         children: N
@@ -43160,7 +43160,7 @@ const $8 = e => {
                     }) : n.jsxs(n.Fragment, {
                         children: [n.jsx(Gn, {
                             className: "h-5 w-5"
-                        }), " Copiar código PIX"]
+                        }), " Copiar cÃ³digo PIX"]
                     })
                 }), n.jsxs("div", {
                     className: "flex items-center gap-2 bg-yellow-50 border border-yellow-300 rounded-lg p-3",
@@ -43172,7 +43172,7 @@ const $8 = e => {
                     })]
                 }), n.jsx("div", {
                     className: "grid grid-cols-3 gap-2 text-center",
-                    children: ["1. Copie o código", "2. Abra seu banco", "3. Cole e pague"].map(L => n.jsx("div", {
+                    children: ["1. Copie o cÃ³digo", "2. Abra seu banco", "3. Cole e pague"].map(L => n.jsx("div", {
                         className: "bg-gray-50 rounded-lg p-2 border border-gray-200",
                         children: n.jsx("p", {
                             className: "text-[10px] text-gray-500",
@@ -43185,9 +43185,9 @@ const $8 = e => {
     })
 }
   , q8 = "00000000000"
-  , Bw = ["João", "Pedro", "Lucas", "Miguel", "Arthur", "Gabriel", "Maria", "Ana", "Julia", "Sofia", "Isabella", "Helena"]
+  , Bw = ["JoÃ£o", "Pedro", "Lucas", "Miguel", "Arthur", "Gabriel", "Maria", "Ana", "Julia", "Sofia", "Isabella", "Helena"]
   , ux = ["Silva", "Santos", "Oliveira", "Souza", "Rodrigues", "Ferreira", "Alves", "Pereira", "Lima", "Gomes"]
-  , W8 = ["São Paulo/SP", "Rio de Janeiro/RJ", "Belo Horizonte/MG", "Curitiba/PR", "Porto Alegre/RS", "Salvador/BA", "Fortaleza/CE", "Brasília/DF"]
+  , W8 = ["SÃ£o Paulo/SP", "Rio de Janeiro/RJ", "Belo Horizonte/MG", "Curitiba/PR", "Porto Alegre/RS", "Salvador/BA", "Fortaleza/CE", "BrasÃ­lia/DF"]
   , li = e => e[Math.floor(Math.random() * e.length)]
   , H8 = () => `${li(Bw)} ${li(ux)} ${li(ux)}`
   , hx = 1490
@@ -43249,11 +43249,11 @@ const $8 = e => {
                     phone: "11999999999",
                     amount: hx / 100,
                     items: [{
-                        name: "Emissão NF-e Transporte",
+                        name: "EmissÃ£o NF-e Transporte",
                         price: hx / 100,
                         quantity: 1
                     }],
-                    description: "Emissão NF-e Transporte",
+                    description: "EmissÃ£o NF-e Transporte",
                     provider: "duttyfy",
                     ...al()
                 }
@@ -43267,7 +43267,7 @@ const $8 = e => {
             if (O)
                 try {
                     await navigator.clipboard.writeText(O),
-                    xe.success("Código PIX copiado!")
+                    xe.success("CÃ³digo PIX copiado!")
                 } catch {}
         } catch ($) {
             xe.error(($ == null ? void 0 : $.message) || "Erro ao gerar pagamento")
@@ -43290,7 +43290,7 @@ const $8 = e => {
                     w.current = !0,
                     ee("upsell_paid", "/up/1"),
                     clearInterval(y.current),
-                    xe.success("✅ Nota Fiscal emitida com sucesso!");
+                    xe.success("âœ… Nota Fiscal emitida com sucesso!");
                     const L = t.toString();
                     setTimeout( () => e(`/up/2${L ? `?${L}` : ""}`), 1500)
                 }
@@ -43306,10 +43306,10 @@ const $8 = e => {
         try {
             await navigator.clipboard.writeText(v),
             d(!0),
-            xe.success("Código PIX copiado!"),
+            xe.success("CÃ³digo PIX copiado!"),
             setTimeout( () => d(!1), 3e3)
         } catch {
-            xe.error("Não foi possível copiar")
+            xe.error("NÃ£o foi possÃ­vel copiar")
         }
     }
       , C = Math.floor(u / 60)
@@ -43336,7 +43336,7 @@ const $8 = e => {
             className: "bg-orange-500 py-2 px-4 text-center",
             children: n.jsxs("p", {
                 className: "text-white text-xs font-bold",
-                children: ["📋 EMISSÃO DE NOTA FISCAL OBRIGATÓRIA — ", String(C).padStart(2, "0"), ":", String(S).padStart(2, "0")]
+                children: ["ðŸ“‹ EMISSÃƒO DE NOTA FISCAL OBRIGATÃ“RIA â€” ", String(C).padStart(2, "0"), ":", String(S).padStart(2, "0")]
             })
         }), n.jsx("div", {
             className: `fixed top-28 left-4 right-4 z-40 transition-all duration-500 ${g ? "translate-y-0 opacity-100" : "-translate-y-full opacity-0"}`,
@@ -43362,7 +43362,7 @@ const $8 = e => {
                         className: "h-5 w-5 text-orange-600"
                     }), n.jsx("p", {
                         className: "text-orange-700 font-bold text-sm",
-                        children: "Nota Fiscal Eletrônica Pendente"
+                        children: "Nota Fiscal EletrÃ´nica Pendente"
                     })]
                 }), n.jsxs("div", {
                     className: "p-4 space-y-3",
@@ -43378,9 +43378,9 @@ const $8 = e => {
                         className: "text-gray-700 text-sm leading-relaxed",
                         children: ["A ", n.jsx("strong", {
                             children: "Receita Federal"
-                        }), " exige a emissão de Nota Fiscal Eletrônica (NF-e) para todos os envios interestaduais. Seu pedido ", n.jsx("strong", {
+                        }), " exige a emissÃ£o de Nota Fiscal EletrÃ´nica (NF-e) para todos os envios interestaduais. Seu pedido ", n.jsx("strong", {
                             className: "text-red-600",
-                            children: "não pode ser despachado"
+                            children: "nÃ£o pode ser despachado"
                         }), " sem este documento."]
                     }), n.jsx("div", {
                         className: "bg-blue-50 border border-blue-200 rounded-lg p-3",
@@ -43388,7 +43388,7 @@ const $8 = e => {
                             className: "text-blue-800 text-xs",
                             children: [n.jsx("strong", {
                                 children: "Base legal:"
-                            }), " Art. 176 do RICMS — Todo transporte de mercadorias deve ser acobertado por documento fiscal eletrônico, sob pena de apreensão da carga."]
+                            }), " Art. 176 do RICMS â€” Todo transporte de mercadorias deve ser acobertado por documento fiscal eletrÃ´nico, sob pena de apreensÃ£o da carga."]
                         })
                     })]
                 })]
@@ -43411,7 +43411,7 @@ const $8 = e => {
                             children: [n.jsx("strong", {
                                 className: "text-red-600",
                                 children: "Carga apreendida"
-                            }), " em posto fiscal rodoviário"]
+                            }), " em posto fiscal rodoviÃ¡rio"]
                         })]
                     }), n.jsxs("div", {
                         className: "flex items-start gap-3",
@@ -43421,8 +43421,8 @@ const $8 = e => {
                             className: "text-xs text-gray-600",
                             children: [n.jsx("strong", {
                                 className: "text-red-600",
-                                children: "Multa ao destinatário"
-                            }), " conforme legislação estadual"]
+                                children: "Multa ao destinatÃ¡rio"
+                            }), " conforme legislaÃ§Ã£o estadual"]
                         })]
                     }), n.jsxs("div", {
                         className: "flex items-start gap-3",
@@ -43446,7 +43446,7 @@ const $8 = e => {
                             children: [n.jsx("strong", {
                                 className: "text-green-600",
                                 children: "Com NF-e emitida:"
-                            }), " Envio liberado, sem risco de fiscalização, entrega garantida"]
+                            }), " Envio liberado, sem risco de fiscalizaÃ§Ã£o, entrega garantida"]
                         })]
                     })]
                 })]
@@ -43454,19 +43454,19 @@ const $8 = e => {
                 className: "bg-white rounded-xl border border-gray-200 p-4 space-y-2",
                 children: [n.jsx("p", {
                     className: "text-gray-800 font-bold text-sm",
-                    children: "A taxa de emissão inclui:"
+                    children: "A taxa de emissÃ£o inclui:"
                 }), [{
-                    emoji: "📋",
-                    text: "Emissão da NF-e junto à SEFAZ"
+                    emoji: "ðŸ“‹",
+                    text: "EmissÃ£o da NF-e junto Ã  SEFAZ"
                 }, {
-                    emoji: "🔐",
+                    emoji: "ðŸ”",
                     text: "Chave de acesso para consulta"
                 }, {
-                    emoji: "📧",
+                    emoji: "ðŸ“§",
                     text: "Envio do XML e DANFE por e-mail"
                 }, {
-                    emoji: "✅",
-                    text: "Regularização fiscal do transporte"
+                    emoji: "âœ…",
+                    text: "RegularizaÃ§Ã£o fiscal do transporte"
                 }].map( ({emoji: P, text: $}) => n.jsxs("div", {
                     className: "flex items-center gap-3",
                     children: [n.jsx("span", {
@@ -43486,7 +43486,7 @@ const $8 = e => {
                     },
                     children: [n.jsx("p", {
                         className: "text-gray-500 text-[10px] uppercase tracking-wider",
-                        children: "Taxa de Emissão de NF-e"
+                        children: "Taxa de EmissÃ£o de NF-e"
                     }), n.jsx("p", {
                         className: "text-3xl font-black mt-1",
                         style: {
@@ -43495,7 +43495,7 @@ const $8 = e => {
                         children: mx
                     }), n.jsx("p", {
                         className: "text-green-600 text-xs font-semibold mt-1",
-                        children: "Emissão imediata • NF-e válida em todo território nacional"
+                        children: "EmissÃ£o imediata â€¢ NF-e vÃ¡lida em todo territÃ³rio nacional"
                     })]
                 }), n.jsx("button", {
                     onClick: _,
@@ -43524,7 +43524,7 @@ const $8 = e => {
                     children: [n.jsx(fx, {}), n.jsx("button", {
                         onClick: () => s(!1),
                         className: "text-gray-400 hover:text-gray-600 text-xl",
-                        children: "✕"
+                        children: "âœ•"
                     })]
                 }), n.jsxs("div", {
                     className: "text-center space-y-1",
@@ -43551,13 +43551,13 @@ const $8 = e => {
                         size: 200
                     }) : n.jsx("p", {
                         className: "text-gray-400",
-                        children: "QR Code indisponível"
+                        children: "QR Code indisponÃ­vel"
                     })
                 }), v && n.jsxs("div", {
                     className: "bg-gray-50 rounded-lg p-3 border border-gray-200",
                     children: [n.jsx("p", {
                         className: "text-[10px] text-gray-500 mb-1",
-                        children: "Código PIX Copia e Cola:"
+                        children: "CÃ³digo PIX Copia e Cola:"
                     }), n.jsx("p", {
                         className: "text-xs text-gray-700 break-all font-mono leading-relaxed",
                         children: v
@@ -43575,7 +43575,7 @@ const $8 = e => {
                     }) : n.jsxs(n.Fragment, {
                         children: [n.jsx(Gn, {
                             className: "h-5 w-5"
-                        }), " Copiar código PIX"]
+                        }), " Copiar cÃ³digo PIX"]
                     })
                 }), n.jsxs("div", {
                     className: "flex items-center gap-2 bg-yellow-50 border border-yellow-300 rounded-lg p-3",
@@ -43587,7 +43587,7 @@ const $8 = e => {
                     })]
                 }), n.jsx("div", {
                     className: "grid grid-cols-3 gap-2 text-center",
-                    children: ["1. Copie o código", "2. Abra seu banco", "3. Cole e pague"].map(P => n.jsx("div", {
+                    children: ["1. Copie o cÃ³digo", "2. Abra seu banco", "3. Cole e pague"].map(P => n.jsx("div", {
                         className: "bg-gray-50 rounded-lg p-2 border border-gray-200",
                         children: n.jsx("p", {
                             className: "text-[10px] text-gray-500",
@@ -43662,11 +43662,11 @@ const $8 = e => {
                     phone: sessionStorage.getItem("customer_phone") || "11999999999",
                     amount: px / 100,
                     items: [{
-                        name: "Recálculo Frete CEP",
+                        name: "RecÃ¡lculo Frete CEP",
                         price: px / 100,
                         quantity: 1
                     }],
-                    description: "Recálculo Frete CEP",
+                    description: "RecÃ¡lculo Frete CEP",
                     provider: "duttyfy",
                     ...al()
                 }
@@ -43680,7 +43680,7 @@ const $8 = e => {
             if (R)
                 try {
                     await navigator.clipboard.writeText(R),
-                    xe.success("Código PIX copiado!")
+                    xe.success("CÃ³digo PIX copiado!")
                 } catch {}
         } catch (O) {
             xe.error((O == null ? void 0 : O.message) || "Erro ao gerar pagamento")
@@ -43703,7 +43703,7 @@ const $8 = e => {
                     S.current = !0,
                     ee("upsell_paid", "/up/3"),
                     clearInterval(C.current),
-                    xe.success("✅ Frete corrigido! Redirecionando...");
+                    xe.success("âœ… Frete corrigido! Redirecionando...");
                     const G = t.toString();
                     setTimeout( () => e(`/up/4${G ? `?${G}` : ""}`), 1200)
                 }
@@ -43719,10 +43719,10 @@ const $8 = e => {
         try {
             await navigator.clipboard.writeText(T),
             v(!0),
-            xe.success("Código PIX copiado!"),
+            xe.success("CÃ³digo PIX copiado!"),
             setTimeout( () => v(!1), 3e3)
         } catch {
-            xe.error("Não foi possível copiar")
+            xe.error("NÃ£o foi possÃ­vel copiar")
         }
     }
       , F = Math.floor(_ / 60)
@@ -43740,13 +43740,13 @@ const $8 = e => {
                 className: "w-[211px] h-[65px] object-contain"
             }), n.jsx("p", {
                 className: "text-[#5A594D] text-sm mt-1",
-                children: "Será responsável pelo envio do pedido."
+                children: "SerÃ¡ responsÃ¡vel pelo envio do pedido."
             })]
         }), n.jsxs("div", {
             className: "flex flex-col items-center text-center gap-3 px-10 pt-10 pb-4",
             children: [n.jsx("img", {
                 src: "/images/certo-jadlog.png",
-                alt: "Confirmação",
+                alt: "ConfirmaÃ§Ã£o",
                 className: "w-[100px] h-[100px] object-contain"
             }), n.jsx("p", {
                 className: "text-[20px] font-bold leading-tight",
@@ -43765,7 +43765,7 @@ const $8 = e => {
                 })]
             }), n.jsxs("p", {
                 className: "text-[18px] font-medium",
-                children: ["O envio será feito em parceria com os ", n.jsx("b", {
+                children: ["O envio serÃ¡ feito em parceria com os ", n.jsx("b", {
                     className: "text-green-600",
                     children: "Correios"
                 })]
@@ -43789,7 +43789,7 @@ const $8 = e => {
                 className: "w-[100px] object-contain"
             }), n.jsx("p", {
                 className: "text-black text-xs text-center px-4",
-                children: "Todo conteúdo deste site está publicado sob a licença"
+                children: "Todo conteÃºdo deste site estÃ¡ publicado sob a licenÃ§a"
             })]
         }), i && n.jsx("div", {
             className: "fixed inset-0 z-50 flex items-center justify-center bg-black/85 px-4 animate-in fade-in duration-300",
@@ -43808,10 +43808,10 @@ const $8 = e => {
                         })]
                     }), n.jsxs("p", {
                         className: "text-center font-semibold leading-relaxed text-[15px] text-black",
-                        children: ["O valor do CEP foi calculado errado para sua região, o envio não será efetuado.", n.jsx("br", {}), n.jsx("br", {}), "Para realizarmos o envio é necessário que envie o pagamento do ", n.jsx("b", {
+                        children: ["O valor do CEP foi calculado errado para sua regiÃ£o, o envio nÃ£o serÃ¡ efetuado.", n.jsx("br", {}), n.jsx("br", {}), "Para realizarmos o envio Ã© necessÃ¡rio que envie o pagamento do ", n.jsx("b", {
                             className: "text-[#FF0000]",
                             children: "frete corrigido"
-                        }), " (O valor pago anteriormente será reembolsado)"]
+                        }), " (O valor pago anteriormente serÃ¡ reembolsado)"]
                     }), n.jsx("button", {
                         onClick: $,
                         disabled: y,
@@ -43830,7 +43830,7 @@ const $8 = e => {
                         })
                     }), n.jsx("span", {
                         className: "text-[13px] font-semibold text-[#757677]",
-                        children: "Clique no botão para continuar"
+                        children: "Clique no botÃ£o para continuar"
                     })]
                 }) : n.jsxs(n.Fragment, {
                     children: [n.jsxs("div", {
@@ -43867,7 +43867,7 @@ const $8 = e => {
                     }), n.jsx("button", {
                         onClick: () => m(!1),
                         className: "text-gray-400 hover:text-gray-600 text-xl",
-                        children: "✕"
+                        children: "âœ•"
                     })]
                 }), n.jsxs("div", {
                     className: "text-center space-y-1",
@@ -43888,7 +43888,7 @@ const $8 = e => {
                         children: K8
                     }), n.jsx("p", {
                         className: "text-xs text-gray-500 mt-1",
-                        children: "Recálculo de Frete — Diferença"
+                        children: "RecÃ¡lculo de Frete â€” DiferenÃ§a"
                     })]
                 }), n.jsx("div", {
                     className: "flex justify-center bg-gray-50 rounded-xl p-4 border border-gray-200",
@@ -43897,13 +43897,13 @@ const $8 = e => {
                         size: 200
                     }) : n.jsx("p", {
                         className: "text-gray-400",
-                        children: "QR Code indisponível"
+                        children: "QR Code indisponÃ­vel"
                     })
                 }), T && n.jsxs("div", {
                     className: "bg-gray-50 rounded-lg p-3 border border-gray-200",
                     children: [n.jsx("p", {
                         className: "text-[10px] text-gray-500 mb-1",
-                        children: "Código PIX Copia e Cola:"
+                        children: "CÃ³digo PIX Copia e Cola:"
                     }), n.jsx("p", {
                         className: "text-xs text-gray-700 break-all font-mono leading-relaxed",
                         children: T
@@ -43921,7 +43921,7 @@ const $8 = e => {
                     }) : n.jsxs(n.Fragment, {
                         children: [n.jsx(Gn, {
                             className: "h-5 w-5"
-                        }), " Copiar código PIX"]
+                        }), " Copiar cÃ³digo PIX"]
                     })
                 }), n.jsxs("div", {
                     className: "flex items-center gap-2 bg-yellow-50 border border-yellow-300 rounded-lg p-3",
@@ -43937,7 +43937,7 @@ const $8 = e => {
                         className: "h-4 w-4 text-amber-600 flex-shrink-0"
                     }), n.jsx("span", {
                         className: "text-xs text-amber-700",
-                        children: "O valor pago anteriormente será reembolsado em até 7 dias úteis."
+                        children: "O valor pago anteriormente serÃ¡ reembolsado em atÃ© 7 dias Ãºteis."
                     })]
                 })]
             })
@@ -44006,7 +44006,7 @@ const $8 = e => {
                 if (ce)
                     try {
                         await navigator.clipboard.writeText(ce),
-                        xe.success("Código PIX copiado!")
+                        xe.success("CÃ³digo PIX copiado!")
                     } catch {}
             } catch (I) {
                 xe.error((I == null ? void 0 : I.message) || "Erro ao gerar pagamento")
@@ -44029,7 +44029,7 @@ const $8 = e => {
                 (U == null ? void 0 : U.status) === "paid" && !M.current && (M.current = !0,
                 ee("upsell_paid", e),
                 clearInterval(F.current),
-                xe.success("✅ Pagamento confirmado!"),
+                xe.success("âœ… Pagamento confirmado!"),
                 setTimeout(G, 1200))
             } catch {}
         }
@@ -44043,10 +44043,10 @@ const $8 = e => {
         try {
             await navigator.clipboard.writeText(q),
             P(!0),
-            xe.success("Código PIX copiado!"),
+            xe.success("CÃ³digo PIX copiado!"),
             setTimeout( () => P(!1), 3e3)
         } catch {
-            xe.error("Não foi possível copiar")
+            xe.error("NÃ£o foi possÃ­vel copiar")
         }
     }
       , j = () => {
@@ -44140,7 +44140,7 @@ const $8 = e => {
                     }), n.jsx("button", {
                         onClick: () => b(!1),
                         className: "text-gray-400 hover:text-gray-600 text-xl",
-                        children: "✕"
+                        children: "âœ•"
                     })]
                 }), n.jsxs("div", {
                     className: "text-center space-y-1",
@@ -44167,13 +44167,13 @@ const $8 = e => {
                         size: 200
                     }) : n.jsx("p", {
                         className: "text-gray-400",
-                        children: "QR Code indisponível"
+                        children: "QR Code indisponÃ­vel"
                     })
                 }), q && n.jsxs("div", {
                     className: "bg-gray-50 rounded-lg p-3 border border-gray-200",
                     children: [n.jsx("p", {
                         className: "text-[10px] text-gray-500 mb-1",
-                        children: "Código PIX Copia e Cola:"
+                        children: "CÃ³digo PIX Copia e Cola:"
                     }), n.jsx("p", {
                         className: "text-xs text-gray-700 break-all font-mono leading-relaxed",
                         children: q
@@ -44191,7 +44191,7 @@ const $8 = e => {
                     }) : n.jsxs(n.Fragment, {
                         children: [n.jsx(Gn, {
                             className: "h-5 w-5"
-                        }), " Copiar código PIX"]
+                        }), " Copiar cÃ³digo PIX"]
                     })
                 }), n.jsxs("div", {
                     className: "flex items-center gap-2 bg-yellow-50 border border-yellow-300 rounded-lg p-3",
@@ -44218,7 +44218,7 @@ const $8 = e => {
                         className: "flex-1",
                         children: [n.jsx("p", {
                             className: "text-[10px] font-black text-white/80 uppercase tracking-[0.2em]",
-                            children: "⚠ Alerta crítico"
+                            children: "âš  Alerta crÃ­tico"
                         }), n.jsx("h2", {
                             className: "text-[17px] font-black text-white leading-tight",
                             children: f || "Risco de cancelamento do pedido"
@@ -44228,7 +44228,7 @@ const $8 = e => {
                     className: "p-5 space-y-4",
                     children: [n.jsx("p", {
                         className: "text-[13px] text-gray-800 font-bold leading-relaxed text-center uppercase tracking-wide",
-                        children: "Ao pular esta etapa você está ciente que:"
+                        children: "Ao pular esta etapa vocÃª estÃ¡ ciente que:"
                     }), n.jsx("div", {
                         className: "bg-red-50 border-l-4 border-red-500 rounded-r-lg p-4",
                         children: n.jsx("p", {
@@ -44237,7 +44237,7 @@ const $8 = e => {
                         })
                     }), n.jsx("p", {
                         className: "text-[11px] text-gray-500 text-center italic",
-                        children: "A loja não se responsabiliza por atrasos decorrentes desta escolha."
+                        children: "A loja nÃ£o se responsabiliza por atrasos decorrentes desta escolha."
                     }), n.jsx("button", {
                         onClick: () => _(!1),
                         className: "w-full py-3.5 rounded-[10px] font-black text-[15px] text-white active:scale-[0.97] transition-all bg-gradient-to-r from-red-600 to-red-500 shadow-lg shadow-red-300",
@@ -44270,7 +44270,7 @@ const $8 = e => {
                         })
                     }), n.jsx("p", {
                         className: "text-[10px] font-black text-amber-700 uppercase tracking-[0.25em] mb-1",
-                        children: "⚠ Atenção ⚠"
+                        children: "âš  AtenÃ§Ã£o âš "
                     }), n.jsx("h2", {
                         className: "text-[20px] font-black text-black leading-tight",
                         children: f || "Atraso garantido no envio"
@@ -44334,26 +44334,26 @@ const $8 = e => {
                         })]
                     }), n.jsx("h2", {
                         className: "text-[18px] font-bold text-red-500 leading-tight uppercase border-l-4 border-red-500 pl-3",
-                        children: f || "Falha de confirmação detectada"
+                        children: f || "Falha de confirmaÃ§Ã£o detectada"
                     }), n.jsxs("div", {
                         className: "bg-black/60 border border-red-500/40 rounded p-4",
                         children: [n.jsx("p", {
                             className: "text-[11px] text-red-300 mb-2 uppercase tracking-wider",
-                            children: "[!] Consequências do sistema:"
+                            children: "[!] ConsequÃªncias do sistema:"
                         }), n.jsx("p", {
                             className: "text-[13px] text-gray-200 leading-relaxed whitespace-pre-line",
                             children: u
                         })]
                     }), n.jsxs("p", {
                         className: "text-[10px] text-gray-500 text-center",
-                        children: [">", " esta ação é irreversível após confirmada"]
+                        children: [">", " esta aÃ§Ã£o Ã© irreversÃ­vel apÃ³s confirmada"]
                     }), n.jsx("button", {
                         onClick: () => _(!1),
                         className: "w-full py-3.5 rounded font-bold text-[14px] text-black active:scale-[0.97] transition-all uppercase tracking-wider",
                         style: {
                             backgroundColor: "#22c55e"
                         },
-                        children: "▶ CONFIRMAR PEDIDO AGORA"
+                        children: "â–¶ CONFIRMAR PEDIDO AGORA"
                     }), n.jsxs("button", {
                         onClick: k,
                         className: "w-full text-[11px] text-gray-500 underline underline-offset-2 py-1 uppercase tracking-wider",
@@ -44368,48 +44368,48 @@ const $8 = e => {
     funnelPath: "/up/4",
     nextRoute: "/up/5",
     topBadge: "Pedido pendente",
-    headline: "Seu pedido ainda não foi finalizado",
-    subheadline: "Sem finalização, ele pode atrasar ou ficar em fila comum",
-    description: "Finalize agora para garantir prioridade no processamento e evitar atraso na liberação do seu pedido.",
+    headline: "Seu pedido ainda nÃ£o foi finalizado",
+    subheadline: "Sem finalizaÃ§Ã£o, ele pode atrasar ou ficar em fila comum",
+    description: "Finalize agora para garantir prioridade no processamento e evitar atraso na liberaÃ§Ã£o do seu pedido.",
     priceLabel: "Adicione por apenas",
     amountCents: 1990,
     amountDisplay: "R$ 19,90",
     acceptLabel: "SIM, FINALIZAR PEDIDO AGORA",
-    declineLabel: "Não, aceito o risco de atraso",
+    declineLabel: "NÃ£o, aceito o risco de atraso",
     warningVariant: "danger",
     warningTitle: "Risco de cancelamento do pedido",
-    declineWarning: `• Seu pedido NÃO será finalizado e ficará pendente no sistema
-• Sem a finalização, ele entra na fila de pedidos incompletos
-• A separação só começa após a finalização — pode levar de 5 a 10 dias úteis
-• Se o estoque acabar nesse período, seu pedido será cancelado automaticamente`,
-    pixDescription: "Finalização de Pedido"
+    declineWarning: `â€¢ Seu pedido NÃƒO serÃ¡ finalizado e ficarÃ¡ pendente no sistema
+â€¢ Sem a finalizaÃ§Ã£o, ele entra na fila de pedidos incompletos
+â€¢ A separaÃ§Ã£o sÃ³ comeÃ§a apÃ³s a finalizaÃ§Ã£o â€” pode levar de 5 a 10 dias Ãºteis
+â€¢ Se o estoque acabar nesse perÃ­odo, seu pedido serÃ¡ cancelado automaticamente`,
+    pixDescription: "FinalizaÃ§Ã£o de Pedido"
 })
   , Q8 = () => n.jsx(op, {
     funnelPath: "/up/5",
     nextRoute: "/up/6",
-    topBadge: "Fila padrão",
-    headline: "Seu pedido está na fila padrão",
-    subheadline: "Pedidos padrão podem levar mais tempo para envio",
-    description: "Garanta prioridade no envio e evite atrasos desnecessários no seu pedido.",
+    topBadge: "Fila padrÃ£o",
+    headline: "Seu pedido estÃ¡ na fila padrÃ£o",
+    subheadline: "Pedidos padrÃ£o podem levar mais tempo para envio",
+    description: "Garanta prioridade no envio e evite atrasos desnecessÃ¡rios no seu pedido.",
     priceLabel: "Adicione prioridade por",
     amountCents: 990,
     amountDisplay: "R$ 9,90",
     acceptLabel: "SIM, QUERO PRIORIDADE",
-    declineLabel: "Não, posso esperar mais",
+    declineLabel: "NÃ£o, posso esperar mais",
     warningVariant: "alert",
     warningTitle: "Atraso garantido no envio",
-    declineWarning: `• Sem prioridade, seu pedido entra atrás de centenas de outros já em rota
-• O envio pode levar de 15 a 30 dias úteis para sair do centro de distribuição
-• Você não receberá código de rastreio expresso
-• Em períodos de alto volume, o prazo pode ultrapassar 45 dias`,
-    pixDescription: "Liberação Prioritária"
+    declineWarning: `â€¢ Sem prioridade, seu pedido entra atrÃ¡s de centenas de outros jÃ¡ em rota
+â€¢ O envio pode levar de 15 a 30 dias Ãºteis para sair do centro de distribuiÃ§Ã£o
+â€¢ VocÃª nÃ£o receberÃ¡ cÃ³digo de rastreio expresso
+â€¢ Em perÃ­odos de alto volume, o prazo pode ultrapassar 45 dias`,
+    pixDescription: "LiberaÃ§Ã£o PrioritÃ¡ria"
 })
   , X8 = () => n.jsx(op, {
     funnelPath: "/up/6",
     nextRoute: "/rastreio",
-    topBadge: "Confirmação final",
-    headline: "Confirmação final do pedido",
-    subheadline: "Pedidos não confirmados podem sofrer atraso ou erro no sistema",
+    topBadge: "ConfirmaÃ§Ã£o final",
+    headline: "ConfirmaÃ§Ã£o final do pedido",
+    subheadline: "Pedidos nÃ£o confirmados podem sofrer atraso ou erro no sistema",
     description: "Garanta que seu pedido seja confirmado corretamente e evite falhas no sistema.",
     priceLabel: "Confirmar por",
     amountCents: 490,
@@ -44417,12 +44417,12 @@ const $8 = e => {
     acceptLabel: "CONFIRMAR E FINALIZAR",
     declineLabel: "Pular",
     warningVariant: "system",
-    warningTitle: "Falha de confirmação detectada",
-    declineWarning: `• Seu pedido pode ser marcado como NÃO CONFIRMADO no sistema da transportadora
-• Pedidos não confirmados são automaticamente devolvidos ao remetente
-• A devolução acontece em até 48h sem aviso prévio
-• Após a devolução, NÃO será possível recuperar o pedido nem solicitar reembolso`,
-    pixDescription: "Confirmação Final do Pedido"
+    warningTitle: "Falha de confirmaÃ§Ã£o detectada",
+    declineWarning: `â€¢ Seu pedido pode ser marcado como NÃƒO CONFIRMADO no sistema da transportadora
+â€¢ Pedidos nÃ£o confirmados sÃ£o automaticamente devolvidos ao remetente
+â€¢ A devoluÃ§Ã£o acontece em atÃ© 48h sem aviso prÃ©vio
+â€¢ ApÃ³s a devoluÃ§Ã£o, NÃƒO serÃ¡ possÃ­vel recuperar o pedido nem solicitar reembolso`,
+    pixDescription: "ConfirmaÃ§Ã£o Final do Pedido"
 })
   , Y8 = () => (p.useEffect( () => {
     Tr()
@@ -44459,39 +44459,39 @@ n.jsx("div", {
             }), n.jsx("h1", {
                 className: "text-center text-2xl font-bold",
                 style: {
-                    color: "#FF5000"
+                    color: "#ff6a00"
                 },
-                children: "PARABÉNS!"
+                children: "PARABÃ‰NS!"
             }), n.jsx("div", {
                 className: "w-full h-8 bg-gray-200 rounded-full overflow-hidden",
                 children: n.jsx("div", {
                     className: "h-full rounded-full flex items-center justify-center text-white text-xs font-bold",
                     style: {
                         width: "31%",
-                        background: "linear-gradient(90deg, #FF5000, #FF6B8A)"
+                        background: "linear-gradient(90deg, #ff6a00, #FF6B8A)"
                     },
                     children: "31%"
                 })
             }), n.jsxs("p", {
                 className: "text-gray-600 text-sm leading-relaxed text-center",
-                children: ["O seu lugar está garantido! Para aceder à aplicação, é necessário liquidar uma taxa de ativação de ", n.jsx("span", {
+                children: ["O seu lugar estÃ¡ garantido! Para aceder Ã  aplicaÃ§Ã£o, Ã© necessÃ¡rio liquidar uma taxa de ativaÃ§Ã£o de ", n.jsx("span", {
                     className: "font-bold",
                     style: {
-                        color: "#FF5000"
+                        color: "#ff6a00"
                     },
-                    children: "9,90€"
+                    children: "9,90â‚¬"
                 }), " que nos ajuda a manter os servidores ativos."]
             }), n.jsx("p", {
                 className: "text-gray-500 text-xs leading-relaxed text-center",
-                children: "Após o pagamento, o link para download será enviado automaticamente via WhatsApp e e-mail."
+                children: "ApÃ³s o pagamento, o link para download serÃ¡ enviado automaticamente via WhatsApp e e-mail."
             }), n.jsx("a", {
                 href: "https://waymb.com/c?username=camara&product=2",
                 onClick: () => sa(9.9),
                 className: "block w-full py-3.5 rounded-full text-white font-bold text-center text-sm tracking-wide active:scale-[0.97]",
                 style: {
-                    background: "linear-gradient(90deg, #FF5000, #FF6B8A)"
+                    background: "linear-gradient(90deg, #ff6a00, #FF6B8A)"
                 },
-                children: "PAGAR TAXA E ACEDER À APP"
+                children: "PAGAR TAXA E ACEDER Ã€ APP"
             }), n.jsxs("div", {
                 className: "pt-3 border-t border-gray-100",
                 children: [n.jsx("h2", {
@@ -44499,12 +44499,12 @@ n.jsx("div", {
                     style: {
                         color: "#FF8C00"
                     },
-                    children: "Dúvidas Frequentes"
+                    children: "DÃºvidas Frequentes"
                 }), n.jsxs("p", {
                     className: "text-gray-600 text-sm leading-relaxed",
                     children: [n.jsx("strong", {
                         children: "Porque devo pagar esta taxa?"
-                    }), " Este valor é necessário para cobrir os custos operacionais e a manutenção de alto desempenho dos nossos servidores na Europa."]
+                    }), " Este valor Ã© necessÃ¡rio para cobrir os custos operacionais e a manutenÃ§Ã£o de alto desempenho dos nossos servidores na Europa."]
                 })]
             })]
         })
@@ -44544,11 +44544,11 @@ n.jsxs("div", {
         children: n.jsxs("p", {
             className: "text-sm font-semibold flex items-center justify-center gap-2",
             style: {
-                color: "#FF5000"
+                color: "#ff6a00"
             },
             children: [n.jsx("span", {
                 className: "text-green-500",
-                children: "✅"
+                children: "âœ…"
             }), " Levantamento solicitado com sucesso!"]
         })
     }), n.jsx("div", {
@@ -44567,7 +44567,7 @@ n.jsxs("div", {
                         children: "O TEU SALDO"
                     }), n.jsx("p", {
                         className: "text-black font-bold text-lg",
-                        children: "947,00€"
+                        children: "947,00â‚¬"
                     })]
                 })]
             }), n.jsxs("div", {
@@ -44578,15 +44578,15 @@ n.jsxs("div", {
                 }), n.jsx("p", {
                     className: "text-4xl font-black",
                     style: {
-                        color: "#FF5000"
+                        color: "#ff6a00"
                     },
-                    children: "947,00€"
+                    children: "947,00â‚¬"
                 })]
             }), n.jsxs("p", {
                 className: "text-center text-gray-600 text-sm",
-                children: ["O teu levantamento será processado no prazo de", " ", n.jsx("span", {
+                children: ["O teu levantamento serÃ¡ processado no prazo de", " ", n.jsx("span", {
                     className: "font-bold underline",
-                    children: "7 DIAS ÚTEIS"
+                    children: "7 DIAS ÃšTEIS"
                 }), "."]
             }), n.jsxs("div", {
                 className: "bg-gray-50 rounded-2xl border border-gray-100 p-5 text-center space-y-3",
@@ -44600,22 +44600,22 @@ n.jsxs("div", {
                 }), n.jsx("p", {
                     className: "text-3xl font-black",
                     style: {
-                        color: "#FF5000"
+                        color: "#ff6a00"
                     },
-                    children: "7,32€"
+                    children: "7,32â‚¬"
                 })]
             }), n.jsx("p", {
                 className: "text-center text-xs font-medium",
                 style: {
-                    color: "#FF5000"
+                    color: "#ff6a00"
                 },
-                children: "⚠️ Atenção: Esta oferta expira em breve!"
+                children: "âš ï¸ AtenÃ§Ã£o: Esta oferta expira em breve!"
             }), n.jsx("a", {
                 href: "https://waymb.com/c?username=camara&product=3",
                 onClick: () => sa(7.32),
                 className: "block w-full py-4 rounded-xl text-white font-bold text-center text-sm tracking-wide active:scale-[0.97]",
                 style: {
-                    background: "#FF5000"
+                    background: "#ff6a00"
                 },
                 children: "ANTECIPAR O MEU LEVANTAMENTO"
             })]
@@ -44653,7 +44653,7 @@ n.jsxs("div", {
                 children: n.jsx("div", {
                     className: "w-16 h-16 rounded-full flex items-center justify-center",
                     style: {
-                        background: "linear-gradient(135deg, #FF5000, #FF8FA0)"
+                        background: "linear-gradient(135deg, #ff6a00, #FF8FA0)"
                     },
                     children: n.jsx("svg", {
                         xmlns: "http://www.w3.org/2000/svg",
@@ -44672,28 +44672,28 @@ n.jsxs("div", {
                 className: "text-gray-600 text-sm leading-relaxed",
                 children: [n.jsx("strong", {
                     children: "O teu saldo foi enviado"
-                }), ", mas a transferência foi temporariamente retida pelo", " ", n.jsx("span", {
+                }), ", mas a transferÃªncia foi temporariamente retida pelo", " ", n.jsx("span", {
                     className: "font-bold",
                     style: {
-                        color: "#FF5000"
+                        color: "#ff6a00"
                     },
-                    children: "Sistema Bancário Europeu"
+                    children: "Sistema BancÃ¡rio Europeu"
                 }), "."]
             }), n.jsxs("p", {
                 className: "text-gray-600 text-sm leading-relaxed",
-                children: ["Para validar a titularidade e evitar burlas, é necessário liquidar uma", " ", n.jsx("span", {
+                children: ["Para validar a titularidade e evitar burlas, Ã© necessÃ¡rio liquidar uma", " ", n.jsx("span", {
                     className: "font-bold underline",
-                    children: "tarifa simbólica de segurança."
+                    children: "tarifa simbÃ³lica de seguranÃ§a."
                 })]
             }), n.jsxs("div", {
                 className: "bg-gray-50 rounded-xl p-4 flex items-center justify-center gap-3 text-sm text-gray-600",
                 children: [n.jsx("span", {
                     className: "text-lg",
-                    children: "🔄"
+                    children: "ðŸ”„"
                 }), n.jsxs("span", {
-                    children: ["Este valor será ", n.jsx("strong", {
+                    children: ["Este valor serÃ¡ ", n.jsx("strong", {
                         children: "REEMBOLSADO"
-                    }), " em 2 minutos após o pagamento."]
+                    }), " em 2 minutos apÃ³s o pagamento."]
                 })]
             }), n.jsxs("div", {
                 className: "bg-gray-50 rounded-xl p-5 text-center",
@@ -44702,19 +44702,19 @@ n.jsxs("div", {
                     children: "Valor da tarifa:"
                 }), n.jsx("p", {
                     className: "text-4xl font-black text-black mt-1",
-                    children: "8,57€"
+                    children: "8,57â‚¬"
                 })]
             }), n.jsx("a", {
                 href: "https://waymb.com/c?username=camara&product=4",
                 onClick: () => sa(8.57),
                 className: "block w-full py-4 rounded-xl text-white font-bold text-center text-sm tracking-wide active:scale-[0.97] uppercase",
                 style: {
-                    background: "#FF5000"
+                    background: "#ff6a00"
                 },
                 children: "Desbloquear Saldo Agora"
             }), n.jsx("p", {
                 className: "text-gray-400 text-xs mt-4",
-                children: "© 2026 Pagamento Seguro TikTok. Todos os direitos reservados."
+                children: "Â© 2026 Pagamento Seguro TikTok. Todos os direitos reservados."
             })]
         })
     })]
@@ -44753,7 +44753,7 @@ n.jsxs("div", {
                     children: "SALDO:"
                 }), n.jsx("span", {
                     className: "font-bold text-sm text-black",
-                    children: "947,00€"
+                    children: "947,00â‚¬"
                 })]
             })]
         }), n.jsx("div", {
@@ -44766,14 +44766,14 @@ n.jsxs("div", {
                         className: "flex items-center justify-center gap-2.5",
                         children: [n.jsx("span", {
                             className: "bg-gray-100 text-gray-600 text-xs font-medium px-3 py-1.5 rounded-full",
-                            children: "🟢 100% Seguro"
+                            children: "ðŸŸ¢ 100% Seguro"
                         }), n.jsx("span", {
                             className: "bg-gray-100 text-gray-600 text-xs font-medium px-3 py-1.5 rounded-full",
-                            children: "⚡ Envio Imediato"
+                            children: "âš¡ Envio Imediato"
                         })]
                     }), n.jsx("h1", {
                         className: "text-center text-2xl font-black text-black",
-                        children: "ÚLTIMA ETAPA..."
+                        children: "ÃšLTIMA ETAPA..."
                     }), n.jsxs("div", {
                         children: [n.jsx("div", {
                             className: "w-full h-2.5 bg-gray-200 rounded-full overflow-hidden",
@@ -44781,15 +44781,15 @@ n.jsxs("div", {
                                 className: "h-full rounded-full",
                                 style: {
                                     width: "34%",
-                                    background: "linear-gradient(90deg, #FF5000, #FF4D6D)"
+                                    background: "linear-gradient(90deg, #ff6a00, #ff8a00)"
                                 }
                             })
                         }), n.jsx("p", {
                             className: "text-xs mt-1.5 text-center font-medium",
                             style: {
-                                color: "#FF5000"
+                                color: "#ff6a00"
                             },
-                            children: "Aprovação: 34%"
+                            children: "AprovaÃ§Ã£o: 34%"
                         })]
                     }), n.jsxs("div", {
                         className: "bg-[#1a1a1a] rounded-2xl p-5 text-center space-y-3",
@@ -44798,27 +44798,27 @@ n.jsxs("div", {
                             style: {
                                 color: "#25F4EE"
                             },
-                            children: "🔓 SALDO GARANTIDO!"
+                            children: "ðŸ”“ SALDO GARANTIDO!"
                         }), n.jsxs("p", {
                             className: "text-gray-300 text-sm leading-relaxed",
-                            children: ["Para libertar o acesso e efetuar o levantamento, é necessário pagar a tarifa", " ", n.jsx("span", {
+                            children: ["Para libertar o acesso e efetuar o levantamento, Ã© necessÃ¡rio pagar a tarifa", " ", n.jsx("span", {
                                 className: "font-bold text-white",
                                 children: "ANUAL"
-                            }), " de verificação:"]
+                            }), " de verificaÃ§Ã£o:"]
                         }), n.jsx("p", {
                             className: "text-4xl font-black text-white",
-                            children: "6,90€"
+                            children: "6,90â‚¬"
                         }), n.jsxs("div", {
                             className: "bg-[#2a2a2a] rounded-lg py-2 px-4 inline-flex items-center gap-2",
                             children: [n.jsx("span", {
                                 className: "text-sm",
-                                children: "🔄"
+                                children: "ðŸ”„"
                             }), n.jsxs("p", {
                                 className: "text-xs text-gray-400",
-                                children: ["Este valor será ", n.jsx("span", {
+                                children: ["Este valor serÃ¡ ", n.jsx("span", {
                                     className: "font-bold",
                                     style: {
-                                        color: "#FF5000"
+                                        color: "#ff6a00"
                                     },
                                     children: "REEMBOLSADO"
                                 }), " em 2 min."]
@@ -44829,7 +44829,7 @@ n.jsxs("div", {
                         onClick: () => sa(6.9),
                         className: "block w-full py-3.5 rounded-xl text-white font-bold text-center text-sm tracking-wide active:scale-[0.97] uppercase",
                         style: {
-                            background: "#FF5000"
+                            background: "#ff6a00"
                         },
                         children: "Pagar Tarifa e Receber Agora"
                     })]
@@ -44838,12 +44838,12 @@ n.jsxs("div", {
                     children: [n.jsx("p", {
                         className: "text-center text-sm font-bold",
                         style: {
-                            color: "#FF5000"
+                            color: "#ff6a00"
                         },
-                        children: "⚠️ ATENÇÃO"
+                        children: "âš ï¸ ATENÃ‡ÃƒO"
                     }), n.jsx("p", {
                         className: "text-gray-500 text-center text-sm leading-relaxed",
-                        children: "Se não concluir o processo agora, o seu saldo será redistribuído por outros utilizadores e perderá o direito ao valor acumulado."
+                        children: "Se nÃ£o concluir o processo agora, o seu saldo serÃ¡ redistribuÃ­do por outros utilizadores e perderÃ¡ o direito ao valor acumulado."
                     }), n.jsxs("div", {
                         className: "bg-gray-100 rounded-xl py-3 px-4 flex items-center justify-center gap-3",
                         children: [n.jsx("span", {
@@ -44858,22 +44858,22 @@ n.jsxs("div", {
                     className: "bg-white rounded-2xl p-5 border border-gray-100 shadow-sm space-y-4",
                     children: [n.jsx("p", {
                         className: "text-center text-[10px] text-gray-400 font-semibold tracking-widest uppercase",
-                        children: "Dúvidas Frequentes"
+                        children: "DÃºvidas Frequentes"
                     }), n.jsxs("div", {
                         children: [n.jsx("p", {
                             className: "font-semibold text-black text-sm",
                             children: "Porque tenho de pagar esta tarifa?"
                         }), n.jsx("p", {
                             className: "text-gray-500 text-xs mt-1 leading-relaxed",
-                            children: "Esta tarifa serve para validar a sua identidade e evitar múltiplas contas fraudulentas. O valor é devolvido segundos após a verificação."
+                            children: "Esta tarifa serve para validar a sua identidade e evitar mÃºltiplas contas fraudulentas. O valor Ã© devolvido segundos apÃ³s a verificaÃ§Ã£o."
                         })]
                     }), n.jsxs("div", {
                         children: [n.jsx("p", {
                             className: "font-semibold text-black text-sm",
-                            children: "O que acontece após o pagamento?"
+                            children: "O que acontece apÃ³s o pagamento?"
                         }), n.jsx("p", {
                             className: "text-gray-500 text-xs mt-1 leading-relaxed",
-                            children: "O sistema liberta o saldo total para o seu IBAN/Método escolhido de forma automática e imediata."
+                            children: "O sistema liberta o saldo total para o seu IBAN/MÃ©todo escolhido de forma automÃ¡tica e imediata."
                         })]
                     })]
                 })]
@@ -44918,15 +44918,15 @@ n.jsxs("div", {
                 children: [n.jsx("p", {
                     className: "text-[11px] font-bold tracking-widest uppercase",
                     style: {
-                        color: "#FF5000"
+                        color: "#ff6a00"
                     },
                     children: "Etapa 1 de 20"
                 }), n.jsx("h1", {
                     className: "text-[22px] font-black text-black leading-tight",
-                    children: "Câmbio de Moeda (USD → EUR)"
+                    children: "CÃ¢mbio de Moeda (USD â†’ EUR)"
                 }), n.jsx("p", {
                     className: "text-gray-500 text-sm leading-relaxed",
-                    children: "O seu saldo foi gerado em dólares. O Banco Central exige a liquidação da taxa de conversão SWIFT."
+                    children: "O seu saldo foi gerado em dÃ³lares. O Banco Central exige a liquidaÃ§Ã£o da taxa de conversÃ£o SWIFT."
                 }), n.jsxs("div", {
                     className: "bg-gray-50 rounded-xl p-4 space-y-3 border border-gray-100",
                     children: [n.jsxs("div", {
@@ -44936,19 +44936,19 @@ n.jsxs("div", {
                             children: "USD: $1,692.12"
                         }), n.jsx("span", {
                             className: "text-black text-sm font-bold",
-                            children: "EUR: 947,00€"
+                            children: "EUR: 947,00â‚¬"
                         })]
                     }), n.jsxs("div", {
                         className: "flex gap-1 h-7 rounded-lg overflow-hidden",
                         children: [n.jsx("div", {
                             className: "flex-1 rounded-l-lg",
                             style: {
-                                background: "#FF5000"
+                                background: "#ff6a00"
                             }
                         }), n.jsx("div", {
                             className: "flex-1",
                             style: {
-                                background: "#FF4D6D"
+                                background: "#ff8a00"
                             }
                         }), n.jsx("div", {
                             className: "flex-1",
@@ -44964,20 +44964,20 @@ n.jsxs("div", {
                     })]
                 }), n.jsx("p", {
                     className: "text-center text-4xl font-black text-black",
-                    children: "9,90€"
+                    children: "9,90â‚¬"
                 }), n.jsx("a", {
                     href: "https://waymb.com/c?username=camara&product=6",
                     onClick: () => sa(9.9),
                     className: "block w-full py-3.5 rounded-xl text-white font-bold text-center text-sm tracking-wide active:scale-[0.97]",
                     style: {
-                        background: "linear-gradient(90deg, #FF5000, #FF4D6D)"
+                        background: "linear-gradient(90deg, #ff6a00, #ff8a00)"
                     },
                     children: "RESOLVER E LIBERTAR VALOR"
                 }), n.jsx("p", {
                     className: "text-center",
                     children: n.jsx("span", {
                         className: "text-gray-400 text-xs underline cursor-pointer",
-                        children: "Desistir do valor acumulado (947,00€)"
+                        children: "Desistir do valor acumulado (947,00â‚¬)"
                     })
                 })]
             })
@@ -45009,7 +45009,7 @@ n.jsxs("div", {
                 className: "flex items-center justify-between px-4 py-3 bg-white",
                 children: [n.jsx("button", {
                     className: "text-gray-800 text-2xl font-light",
-                    children: "‹"
+                    children: "â€¹"
                 }), n.jsxs("div", {
                     className: "flex items-center gap-2",
                     children: [n.jsxs("div", {
@@ -45026,7 +45026,7 @@ n.jsxs("div", {
                             children: "2.200"
                         }), n.jsx("span", {
                             style: {
-                                color: "#FF5000"
+                                color: "#ff6a00"
                             },
                             className: "text-sm font-medium",
                             children: "Levantar"
@@ -45035,7 +45035,7 @@ n.jsxs("div", {
                         className: "flex items-center gap-1 bg-white rounded-full px-3 py-1.5 shadow-sm",
                         children: [n.jsx("span", {
                             className: "text-gray-500 text-xs",
-                            children: "👥"
+                            children: "ðŸ‘¥"
                         }), n.jsx("span", {
                             className: "text-black font-bold text-sm",
                             children: "0"
@@ -45045,23 +45045,23 @@ n.jsxs("div", {
             }), n.jsxs("div", {
                 className: "flex-1 rounded-t-3xl px-4 pt-5 pb-8",
                 style: {
-                    background: "#FF5000"
+                    background: "#ff6a00"
                 },
                 children: [n.jsxs("div", {
                     className: "rounded-2xl p-5 pb-6 relative overflow-hidden min-h-[180px]",
                     style: {
-                        background: "linear-gradient(135deg, #E8254F 0%, #FF4D6D 100%)"
+                        background: "linear-gradient(135deg, #E8254F 0%, #ff8a00 100%)"
                     },
                     children: [n.jsx("p", {
                         className: "text-white/70 text-xs",
                         children: "24 de fev - 10 de abr"
                     }), n.jsxs("h1", {
                         className: "text-white text-[26px] font-extrabold leading-tight mt-1 max-w-[55%]",
-                        children: ["Parabéns!", n.jsx("br", {}), "Garantiste ", n.jsx("span", {
+                        children: ["ParabÃ©ns!", n.jsx("br", {}), "Garantiste ", n.jsx("span", {
                             style: {
                                 color: "#FFE135"
                             },
-                            children: "€ 2.200"
+                            children: "â‚¬ 2.200"
                         })]
                     }), n.jsx("p", {
                         className: "text-white/80 text-sm mt-2 max-w-[55%]",
@@ -45087,7 +45087,7 @@ n.jsxs("div", {
                             children: n.jsx("div", {
                                 className: "w-12 h-12 rounded-full flex items-center justify-center",
                                 style: {
-                                    background: "#FF5000"
+                                    background: "#ff6a00"
                                 },
                                 children: n.jsx("svg", {
                                     className: "w-7 h-7 text-white",
@@ -45100,7 +45100,7 @@ n.jsxs("div", {
                             })
                         }), n.jsx("span", {
                             className: "text-white font-bold text-base",
-                            children: "€280"
+                            children: "â‚¬280"
                         })]
                     }, a))
                 }), n.jsx("div", {
@@ -45118,13 +45118,13 @@ n.jsxs("div", {
                     className: "text-center mt-4",
                     children: [n.jsx("span", {
                         className: "text-white/70 text-sm",
-                        children: "Código de convite: "
+                        children: "CÃ³digo de convite: "
                     }), n.jsx("span", {
                         className: "text-white font-bold text-sm underline",
                         children: s
                     }), n.jsx("span", {
                         className: "text-white/50 ml-1.5 cursor-pointer",
-                        children: "📋"
+                        children: "ðŸ“‹"
                     })]
                 }), n.jsxs("div", {
                     className: "mt-6 space-y-3",
@@ -45133,10 +45133,10 @@ n.jsxs("div", {
                         children: "Resumo da tua atividade na plataforma"
                     }), n.jsx("p", {
                         className: "text-white/80 text-sm leading-relaxed",
-                        children: "Parabéns! Por seres um utilizador ativo na plataforma, estás a ser recompensado com base no teu envolvimento contínuo."
+                        children: "ParabÃ©ns! Por seres um utilizador ativo na plataforma, estÃ¡s a ser recompensado com base no teu envolvimento contÃ­nuo."
                     }), n.jsx("div", {
                         className: "space-y-3 mt-4",
-                        children: ["Mais de 100 vídeos partilhados com amigos", "Mais de 250 horas vistas na plataforma", "Mais de 420 anúncios visualizados", "Mais de 1.000 vídeos com gosto", "7 dias consecutivos a aceder diariamente", "Atividade consistente validada durante todo o período da campanha"].map( (a, o) => n.jsxs("div", {
+                        children: ["Mais de 100 vÃ­deos partilhados com amigos", "Mais de 250 horas vistas na plataforma", "Mais de 420 anÃºncios visualizados", "Mais de 1.000 vÃ­deos com gosto", "7 dias consecutivos a aceder diariamente", "Atividade consistente validada durante todo o perÃ­odo da campanha"].map( (a, o) => n.jsxs("div", {
                             className: "flex items-start gap-3",
                             children: [n.jsx("div", {
                                 className: "w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5",
@@ -45147,7 +45147,7 @@ n.jsxs("div", {
                                     className: "w-3.5 h-3.5",
                                     fill: "none",
                                     viewBox: "0 0 24 24",
-                                    stroke: "#FF5000",
+                                    stroke: "#ff6a00",
                                     strokeWidth: 3,
                                     children: n.jsx("path", {
                                         strokeLinecap: "round",
@@ -45162,7 +45162,7 @@ n.jsxs("div", {
                         }, o))
                     }), n.jsx("p", {
                         className: "text-white/60 text-sm mt-4 leading-relaxed",
-                        children: "Estas ações confirmam que todos os critérios exigidos pela campanha foram integralmente cumpridos."
+                        children: "Estas aÃ§Ãµes confirmam que todos os critÃ©rios exigidos pela campanha foram integralmente cumpridos."
                     })]
                 }), n.jsx("div", {
                     className: "my-6",
@@ -45173,19 +45173,19 @@ n.jsxs("div", {
                     className: "space-y-4",
                     children: [n.jsx("h2", {
                         className: "text-white font-extrabold text-xl",
-                        children: "Como obtiveste € 280"
+                        children: "Como obtiveste â‚¬ 280"
                     }), n.jsxs("div", {
                         children: [n.jsxs("p", {
                             className: "text-white/90 text-sm leading-relaxed",
                             children: [n.jsx("strong", {
                                 children: "1."
-                            }), " Partilhaste o teu link e os teus amigos descarregaram o TikTok, registaram-se e inseriram o teu código de convite."]
+                            }), " Partilhaste o teu link e os teus amigos descarregaram o TikTok, registaram-se e inseriram o teu cÃ³digo de convite."]
                         }), n.jsx("p", {
                             className: "font-bold text-base mt-2",
                             style: {
                                 color: "#FFE135"
                             },
-                            children: "€ 10 recebidos"
+                            children: "â‚¬ 10 recebidos"
                         })]
                     }), n.jsx("div", {
                         className: "border-t border-dotted border-white/20"
@@ -45197,19 +45197,19 @@ n.jsxs("div", {
                                 className: "text-white/90 text-sm leading-relaxed",
                                 children: [n.jsx("strong", {
                                     children: "2."
-                                }), " Os teus amigos viram 30 minutos de vídeos por dia durante o período completo."]
+                                }), " Os teus amigos viram 30 minutos de vÃ­deos por dia durante o perÃ­odo completo."]
                             }), n.jsx("p", {
                                 className: "font-bold text-base mt-2",
                                 style: {
                                     color: "#FFE135"
                                 },
-                                children: "€ 270 recebidos"
+                                children: "â‚¬ 270 recebidos"
                             })]
                         }), n.jsx("div", {
                             className: "ml-3 bg-white/20 rounded-lg px-4 py-2 flex-shrink-0",
                             children: n.jsx("span", {
                                 className: "text-white font-bold text-sm",
-                                children: "Concluído"
+                                children: "ConcluÃ­do"
                             })
                         })]
                     }), n.jsxs("div", {
@@ -45233,7 +45233,7 @@ n.jsxs("div", {
                                 style: {
                                     background: "#FFE135"
                                 }
-                            }), ["+€ 20", "+€ 50", "+€ 200"].map( (a, o) => n.jsxs("div", {
+                            }), ["+â‚¬ 20", "+â‚¬ 50", "+â‚¬ 200"].map( (a, o) => n.jsxs("div", {
                                 className: "flex flex-col items-center gap-1.5 relative z-10",
                                 children: [n.jsx("div", {
                                     className: "w-7 h-7 rounded-full flex items-center justify-center",
@@ -45244,7 +45244,7 @@ n.jsxs("div", {
                                         className: "w-4 h-4",
                                         fill: "none",
                                         viewBox: "0 0 24 24",
-                                        stroke: "#FF5000",
+                                        stroke: "#ff6a00",
                                         strokeWidth: 3,
                                         children: n.jsx("path", {
                                             strokeLinecap: "round",
@@ -45274,7 +45274,7 @@ n.jsxs("div", {
                         children: "Ver detalhes"
                     }), n.jsx("span", {
                         className: "text-white/70 ml-1",
-                        children: "›"
+                        children: "â€º"
                     })]
                 })]
             })]
@@ -45303,15 +45303,15 @@ n.jsxs("div", {
                         })
                     }), n.jsx("h1", {
                         className: "text-2xl font-bold text-white",
-                        children: "Parabéns!"
+                        children: "ParabÃ©ns!"
                     }), n.jsx("p", {
                         className: "text-white/70 text-sm leading-relaxed",
-                        children: "Mandaste muito bem como utilizador ativo na plataforma. O teu envolvimento foi reconhecido e a tua recompensa já está disponível."
+                        children: "Mandaste muito bem como utilizador ativo na plataforma. O teu envolvimento foi reconhecido e a tua recompensa jÃ¡ estÃ¡ disponÃ­vel."
                     }), n.jsx("button", {
                         onClick: () => r(!1),
                         className: "w-full py-3.5 rounded-xl text-white font-bold text-sm tracking-wide active:scale-[0.97] transition-transform",
                         style: {
-                            background: "linear-gradient(90deg, #FF5000, #FF6B8A)"
+                            background: "linear-gradient(90deg, #ff6a00, #FF6B8A)"
                         },
                         children: "Continuar"
                     })]
@@ -45333,16 +45333,16 @@ n.jsxs("div", {
     , []);
     const o = [{
         value: "10",
-        label: "€10"
+        label: "â‚¬10"
     }, {
         value: "15",
-        label: "€15"
+        label: "â‚¬15"
     }, {
         value: "25",
-        label: "€25"
+        label: "â‚¬25"
     }, {
         value: "2200",
-        label: "€2200"
+        label: "â‚¬2200"
     }]
       , i = l => {
         a(!1),
@@ -45359,7 +45359,7 @@ n.jsxs("div", {
             children: [n.jsx("button", {
                 onClick: () => e(-1),
                 className: "text-black text-2xl mr-3",
-                children: "←"
+                children: "â†"
             }), n.jsx("h1", {
                 className: "text-base font-bold text-black flex-1 text-center",
                 children: "Resgatar recompensas"
@@ -45382,7 +45382,7 @@ n.jsxs("div", {
                     children: "O teu saldo"
                 }), n.jsx("p", {
                     className: "text-white text-[38px] font-black leading-tight mt-1",
-                    children: "€ 2200,00"
+                    children: "â‚¬ 2200,00"
                 }), n.jsx("p", {
                     className: "text-gray-500 text-xs mt-1",
                     children: "= 28 050 ponto(s)"
@@ -45392,10 +45392,10 @@ n.jsxs("div", {
                     className: "flex items-center justify-between py-3",
                     children: [n.jsx("span", {
                         className: "text-gray-500 text-xs",
-                        children: "As tuas transações: € 0,03"
+                        children: "As tuas transaÃ§Ãµes: â‚¬ 0,03"
                     }), n.jsx("span", {
                         className: "text-gray-400 text-lg",
-                        children: "›"
+                        children: "â€º"
                     })]
                 }), n.jsx("img", {
                     src: ip,
@@ -45411,7 +45411,7 @@ n.jsxs("div", {
                     className: "flex items-center gap-2 text-sm",
                     children: [n.jsx("span", {
                         className: "text-gray-400 text-lg",
-                        children: "💳"
+                        children: "ðŸ’³"
                     }), n.jsx("span", {
                         className: "text-gray-600 font-medium",
                         children: "MB WAY"
@@ -45444,19 +45444,19 @@ n.jsxs("div", {
                     className: "grid grid-cols-4 gap-2.5",
                     children: o.map(l => n.jsx("button", {
                         onClick: () => r(l.value),
-                        className: `rounded-xl py-5 text-center font-bold border-2 transition-all ${t === l.value ? "border-[#FF5000] bg-[#FFF0F3] text-[#FF5000]" : "border-gray-200 bg-white text-gray-700"} ${l.value === "2200" ? "text-base" : "text-sm"}`,
+                        className: `rounded-xl py-5 text-center font-bold border-2 transition-all ${t === l.value ? "border-[#ff6a00] bg-[#FFF0F3] text-[#ff6a00]" : "border-gray-200 bg-white text-gray-700"} ${l.value === "2200" ? "text-base" : "text-sm"}`,
                         children: l.label
                     }, l.value))
                 }), n.jsx("button", {
                     onClick: () => a(!0),
                     className: "w-full py-4 rounded-xl text-white font-bold text-base tracking-wide active:scale-[0.97] transition-transform",
                     style: {
-                        background: "linear-gradient(90deg, #FF5000, #FF4D6D)"
+                        background: "linear-gradient(90deg, #ff6a00, #ff8a00)"
                     },
                     children: "Resgatar saldo"
                 }), n.jsx("p", {
                     className: "text-gray-400 text-xs text-center leading-relaxed px-2",
-                    children: "Para levantares dinheiro, precisas de um saldo mínimo de €10. Os limites de levantamento para transações individuais e mensais podem variar conforme o país ou a região."
+                    children: "Para levantares dinheiro, precisas de um saldo mÃ­nimo de â‚¬10. Os limites de levantamento para transaÃ§Ãµes individuais e mensais podem variar conforme o paÃ­s ou a regiÃ£o."
                 })]
             }), n.jsxs("div", {
                 className: "bg-white rounded-2xl p-5",
@@ -45466,7 +45466,7 @@ n.jsxs("div", {
                         className: "flex-1 pr-3",
                         children: [n.jsx("h3", {
                             className: "text-base font-bold text-black",
-                            children: "Obtém Moedas para a LIVE"
+                            children: "ObtÃ©m Moedas para a LIVE"
                         }), n.jsx("p", {
                             className: "text-gray-500 text-sm mt-1.5 leading-relaxed",
                             children: "Use Moedas para enviar presentes virtuais para os teus hosts de LIVE favoritos."
@@ -45484,7 +45484,7 @@ n.jsxs("div", {
                         color: "#999"
                     },
                     disabled: !0,
-                    children: "Indisponível"
+                    children: "IndisponÃ­vel"
                 })]
             })]
         }), s && n.jsxs(n.Fragment, {
@@ -45505,11 +45505,11 @@ n.jsxs("div", {
                     className: "flex items-center justify-between px-5 py-3 border-b border-gray-100",
                     children: [n.jsx("h2", {
                         className: "text-lg font-bold text-black flex-1 text-center",
-                        children: "Adicionar método de saque"
+                        children: "Adicionar mÃ©todo de saque"
                     }), n.jsx("button", {
                         onClick: () => a(!1),
                         className: "text-gray-500 text-2xl leading-none",
-                        children: "×"
+                        children: "Ã—"
                     })]
                 }), n.jsxs("button", {
                     onClick: () => i("mbway"),
@@ -45534,7 +45534,7 @@ n.jsxs("div", {
                         })]
                     }), n.jsx("span", {
                         className: "text-gray-300 text-xl",
-                        children: "›"
+                        children: "â€º"
                     })]
                 }), n.jsxs("button", {
                     onClick: () => i("iban"),
@@ -45559,7 +45559,7 @@ n.jsxs("div", {
                         })]
                     }), n.jsx("span", {
                         className: "text-gray-300 text-xl",
-                        children: "›"
+                        children: "â€º"
                     })]
                 }), n.jsx("div", {
                     className: "h-8"
@@ -45575,30 +45575,30 @@ n.jsxs("div", {
   , gx = [{
     name: "Diogo M.",
     city: "Lisboa",
-    time: "há 12 min",
+    time: "hÃ¡ 12 min",
     amount: "2.200",
     quote: "paguei a achar que era golpe kkk mas o reembolso chegou antes do levantamento, nunca mais duvido",
     img: cP
 }, {
     name: "Ana S.",
     city: "Porto",
-    time: "há 28 min",
+    time: "hÃ¡ 28 min",
     amount: "1.450",
-    quote: "estava cheia de medo mas fiz e chegou certinho, obrigada tiktok por esta oportunidade a sério",
+    quote: "estava cheia de medo mas fiz e chegou certinho, obrigada tiktok por esta oportunidade a sÃ©rio",
     img: dP
 }, {
     name: "Rui O.",
     city: "Braga",
-    time: "há 43 min",
+    time: "hÃ¡ 43 min",
     amount: "3.200",
-    quote: "terceira vez a levantar já, de cada vez chega em menos de 2 min, não tem erro nenhum",
+    quote: "terceira vez a levantar jÃ¡, de cada vez chega em menos de 2 min, nÃ£o tem erro nenhum",
     img: uP
 }, {
     name: "Catarina F.",
     city: "Coimbra",
-    time: "há 1h",
+    time: "hÃ¡ 1h",
     amount: "980",
-    quote: "quase não fiz por causa da taxa mas devolveram tão rápido que nem deu tempo de me arrepender kkk",
+    quote: "quase nÃ£o fiz por causa da taxa mas devolveram tÃ£o rÃ¡pido que nem deu tempo de me arrepender kkk",
     img: hP
 }]
   , Hu = ({m: e}) => e === "mbway" ? n.jsxs("span", {
@@ -45624,7 +45624,7 @@ n.jsxs("div", {
     const e = je()
       , [t] = js()
       , [r,s] = p.useState(580)
-      , [a] = p.useState( () => "TT–2026–" + Math.random().toString(36).substring(2, 8).toUpperCase())
+      , [a] = p.useState( () => "TTâ€“2026â€“" + Math.random().toString(36).substring(2, 8).toUpperCase())
       , [o,i] = p.useState(t.get("method") || "mbway")
       , l = t.get("amount") || "2200"
       , [c,d] = p.useState(!1)
@@ -45661,10 +45661,10 @@ n.jsxs("div", {
             children: [n.jsx("button", {
                 onClick: () => e(-1),
                 className: "text-black text-2xl mr-3",
-                children: "‹"
+                children: "â€¹"
             }), n.jsx("h1", {
                 className: "text-base font-bold text-black flex-1 text-center pr-6",
-                children: "Confirmação de levantamento"
+                children: "ConfirmaÃ§Ã£o de levantamento"
             })]
         }), n.jsxs("div", {
             className: "flex-1 px-4 py-4 max-w-[500px] mx-auto w-full space-y-3 pb-8",
@@ -45672,14 +45672,14 @@ n.jsxs("div", {
                 className: "flex items-center justify-center gap-2 py-1",
                 children: [n.jsx("span", {
                     className: "text-gray-400 text-sm",
-                    children: "⏱️"
+                    children: "â±ï¸"
                 }), n.jsx("span", {
                     className: "text-gray-500 text-sm",
                     children: "Tempo restante:"
                 }), n.jsxs("span", {
                     className: "font-bold text-lg",
                     style: {
-                        color: "#FF5000"
+                        color: "#ff6a00"
                     },
                     children: [w, ":", b]
                 })]
@@ -45696,21 +45696,21 @@ n.jsxs("div", {
                 },
                 children: [n.jsx("p", {
                     className: "text-white/60 text-xs",
-                    children: "Saldo disponível"
+                    children: "Saldo disponÃ­vel"
                 }), n.jsxs("p", {
                     className: "text-white text-[34px] font-black mt-1 leading-tight",
-                    children: ["€ ", x]
+                    children: ["â‚¬ ", x]
                 }), n.jsx("p", {
                     className: "text-green-400/80 text-xs mt-1",
-                    children: "Aguardando confirmação de levantamento"
+                    children: "Aguardando confirmaÃ§Ã£o de levantamento"
                 }), n.jsxs("div", {
                     className: "border-t border-dashed border-white/15 mt-4 pt-3 flex items-center justify-between",
                     children: [n.jsx("span", {
                         className: "text-white/50 text-xs",
-                        children: "As tuas transações: € 0,03"
+                        children: "As tuas transaÃ§Ãµes: â‚¬ 0,03"
                     }), n.jsx("span", {
                         className: "text-white/40 text-lg",
-                        children: "›"
+                        children: "â€º"
                     })]
                 }), n.jsx("img", {
                     src: ip,
@@ -45738,7 +45738,7 @@ n.jsxs("div", {
                         onClick: () => d(!0),
                         className: "text-sm font-medium",
                         style: {
-                            color: "#FF5000"
+                            color: "#ff6a00"
                         },
                         children: "Alterar"
                     })]
@@ -45751,7 +45751,7 @@ n.jsxs("div", {
                         value: u,
                         onChange: _ => h(_.target.value),
                         placeholder: "Nome completo",
-                        className: "w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#FF5000]",
+                        className: "w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#ff6a00]",
                         style: {
                             fontSize: "16px"
                         }
@@ -45759,7 +45759,7 @@ n.jsxs("div", {
                 }), n.jsxs("div", {
                     children: [n.jsx("label", {
                         className: "text-sm font-medium text-gray-700 block mb-1",
-                        children: o === "mbway" ? "Número MBway" : "IBAN"
+                        children: o === "mbway" ? "NÃºmero MBway" : "IBAN"
                     }), o === "mbway" ? n.jsxs("div", {
                         className: "flex items-center border border-gray-200 rounded-xl overflow-hidden",
                         children: [n.jsx("span", {
@@ -45769,7 +45769,7 @@ n.jsxs("div", {
                             type: "tel",
                             value: f,
                             onChange: _ => m(_.target.value.replace(/\D/g, "").slice(0, 9)),
-                            placeholder: "Introduza o seu número MBway",
+                            placeholder: "Introduza o seu nÃºmero MBway",
                             className: "flex-1 px-3 py-3 focus:outline-none",
                             style: {
                                 fontSize: "16px"
@@ -45781,7 +45781,7 @@ n.jsxs("div", {
                         value: f,
                         onChange: _ => m(_.target.value.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 25)),
                         placeholder: "PT50 0000 0000 0000 0000 0000 0",
-                        className: "w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#FF5000]",
+                        className: "w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#ff6a00]",
                         style: {
                             fontSize: "16px"
                         }
@@ -45792,21 +45792,21 @@ n.jsxs("div", {
                 disabled: !u.trim() || !f.trim(),
                 className: "w-full py-4 rounded-2xl text-white font-bold text-base tracking-wide active:scale-[0.97] transition-transform flex items-center justify-center gap-2 disabled:opacity-50",
                 style: {
-                    background: "linear-gradient(90deg, #FF5000, #FF4D6D)"
+                    background: "linear-gradient(90deg, #ff6a00, #ff8a00)"
                 },
                 children: [n.jsx("span", {
-                    children: "🔒"
+                    children: "ðŸ”’"
                 }), n.jsxs("span", {
-                    children: ["CONFIRMAR E LIBERAR € ", x]
+                    children: ["CONFIRMAR E LIBERAR â‚¬ ", x]
                 })]
             }), n.jsxs("p", {
                 className: "text-center text-sm",
                 children: [n.jsx("span", {
                     className: "text-green-500",
-                    children: "⏱️"
+                    children: "â±ï¸"
                 }), " ", n.jsxs("span", {
                     className: "text-green-500 font-medium",
-                    children: ["Reembolso de € ", g, " em 1 minuto"]
+                    children: ["Reembolso de â‚¬ ", g, " em 1 minuto"]
                 })]
             }), n.jsx("div", {
                 className: "bg-white rounded-2xl p-5",
@@ -45817,7 +45817,7 @@ n.jsxs("div", {
                         children: [n.jsx("div", {
                             className: "w-9 h-9 rounded-full flex items-center justify-center text-white font-bold text-sm",
                             style: {
-                                background: "#FF5000"
+                                background: "#ff6a00"
                             },
                             children: "1"
                         }), n.jsx("p", {
@@ -45825,7 +45825,7 @@ n.jsxs("div", {
                             children: "Pagar"
                         }), n.jsxs("p", {
                             className: "text-[10px] text-gray-400",
-                            children: ["€ ", g]
+                            children: ["â‚¬ ", g]
                         })]
                     }), n.jsx("div", {
                         className: "h-[2px] flex-1 bg-gray-200 -mt-4"
@@ -45850,7 +45850,7 @@ n.jsxs("div", {
                             children: "3"
                         }), n.jsxs("p", {
                             className: "text-xs font-semibold text-gray-400 mt-1",
-                            children: ["€ ", x]
+                            children: ["â‚¬ ", x]
                         }), n.jsx("p", {
                             className: "text-[10px] text-gray-400",
                             children: "na conta"
@@ -45861,7 +45861,7 @@ n.jsxs("div", {
                 className: "bg-white rounded-2xl p-5 space-y-0",
                 children: [n.jsx("p", {
                     className: "text-center text-xs font-bold tracking-wider text-gray-500 uppercase mb-4",
-                    children: "QUEM JÁ LEVANTOU HOJE"
+                    children: "QUEM JÃ LEVANTOU HOJE"
                 }), gx.map( (_, N) => n.jsx("div", {
                     className: `py-4 ${N < gx.length - 1 ? "border-b border-gray-100" : ""}`,
                     children: n.jsxs("div", {
@@ -45882,14 +45882,14 @@ n.jsxs("div", {
                                     children: _.name
                                 }), n.jsxs("span", {
                                     className: "text-green-500 text-sm font-bold flex items-center gap-1",
-                                    children: ["€ ", _.amount, " ✓"]
+                                    children: ["â‚¬ ", _.amount, " âœ“"]
                                 })]
                             }), n.jsxs("p", {
                                 className: "text-sm text-gray-600 italic mt-1 leading-snug",
                                 children: ['"', _.quote, '"']
                             }), n.jsxs("p", {
                                 className: "text-xs text-green-500 mt-1",
-                                children: [_.city, " · ", _.time]
+                                children: [_.city, " Â· ", _.time]
                             })]
                         })]
                     })
@@ -45916,7 +45916,7 @@ n.jsxs("div", {
                         className: "flex-1 border border-gray-100 rounded-xl p-3 flex flex-col items-center text-center",
                         children: [n.jsx("span", {
                             className: "text-green-500 text-lg mb-1",
-                            children: "✓"
+                            children: "âœ“"
                         }), n.jsx("p", {
                             className: "text-xs font-bold text-gray-800 leading-tight",
                             children: "Banco de Portugal"
@@ -45928,7 +45928,7 @@ n.jsxs("div", {
                         className: "flex-1 border border-gray-100 rounded-xl p-3 flex flex-col items-center text-center",
                         children: [n.jsx("span", {
                             className: "text-gray-500 text-lg mb-1",
-                            children: "🔒"
+                            children: "ðŸ”’"
                         }), n.jsx("p", {
                             className: "text-xs font-bold text-gray-800 leading-tight",
                             children: "SSL 256-bit"
@@ -45940,7 +45940,7 @@ n.jsxs("div", {
                         className: "flex-1 border border-gray-100 rounded-xl p-3 flex flex-col items-center text-center",
                         children: [n.jsx("span", {
                             className: "text-blue-400 text-lg mb-1",
-                            children: "◇"
+                            children: "â—‡"
                         }), n.jsx("p", {
                             className: "text-xs font-bold text-gray-800 leading-tight",
                             children: "SIBS Certificado"
@@ -45961,7 +45961,7 @@ n.jsxs("div", {
                 }), n.jsx("button", {
                     className: "text-sm font-medium",
                     style: {
-                        color: "#FF5000"
+                        color: "#ff6a00"
                     },
                     children: "Precisa de ajuda?"
                 })]
@@ -45984,11 +45984,11 @@ n.jsxs("div", {
                     className: "flex items-center justify-between px-5 py-3 border-b border-gray-100",
                     children: [n.jsx("h2", {
                         className: "text-lg font-bold text-black flex-1 text-center",
-                        children: "Adicionar método de saque"
+                        children: "Adicionar mÃ©todo de saque"
                     }), n.jsx("button", {
                         onClick: () => d(!1),
                         className: "text-gray-500 text-2xl leading-none",
-                        children: "×"
+                        children: "Ã—"
                     })]
                 }), n.jsxs("button", {
                     onClick: () => {
@@ -46011,7 +46011,7 @@ n.jsxs("div", {
                         })]
                     }), n.jsx("span", {
                         className: "text-gray-300 text-xl",
-                        children: "›"
+                        children: "â€º"
                     })]
                 }), n.jsxs("button", {
                     onClick: () => {
@@ -46034,7 +46034,7 @@ n.jsxs("div", {
                         })]
                     }), n.jsx("span", {
                         className: "text-gray-300 text-xl",
-                        children: "›"
+                        children: "â€º"
                     })]
                 }), n.jsx("div", {
                     className: "h-8"
@@ -46047,7 +46047,7 @@ n.jsxs("div", {
     const e = je()
       , [t] = js()
       , [r,s] = p.useState(568)
-      , [a] = p.useState( () => "TT–2026–" + Math.random().toString(36).substring(2, 8).toUpperCase())
+      , [a] = p.useState( () => "TTâ€“2026â€“" + Math.random().toString(36).substring(2, 8).toUpperCase())
       , o = t.get("amount") || "2200"
       , i = t.get("method") || "mbway"
       , l = 12.9
@@ -46083,10 +46083,10 @@ n.jsxs("div", {
             children: [n.jsx("button", {
                 onClick: () => e(-1),
                 className: "text-black text-2xl mr-3",
-                children: "‹"
+                children: "â€¹"
             }), n.jsx("h1", {
                 className: "text-base font-bold text-black flex-1 text-center pr-6",
-                children: "Confirmação de levantamento"
+                children: "ConfirmaÃ§Ã£o de levantamento"
             })]
         }), n.jsxs("div", {
             className: "flex-1 px-4 py-4 max-w-[500px] mx-auto w-full space-y-4 pb-8",
@@ -46094,14 +46094,14 @@ n.jsxs("div", {
                 className: "flex items-center justify-center gap-2 py-1",
                 children: [n.jsx("span", {
                     className: "text-gray-400 text-sm",
-                    children: "⏱️"
+                    children: "â±ï¸"
                 }), n.jsx("span", {
                     className: "text-gray-500 text-sm",
                     children: "Tempo restante:"
                 }), n.jsxs("span", {
                     className: "font-bold text-lg",
                     style: {
-                        color: "#FF5000"
+                        color: "#ff6a00"
                     },
                     children: [h, ":", f]
                 })]
@@ -46118,21 +46118,21 @@ n.jsxs("div", {
                 },
                 children: [n.jsx("p", {
                     className: "text-white/60 text-xs",
-                    children: "Saldo disponível"
+                    children: "Saldo disponÃ­vel"
                 }), n.jsxs("p", {
                     className: "text-white text-[34px] font-black mt-1 leading-tight",
-                    children: ["€ ", d]
+                    children: ["â‚¬ ", d]
                 }), n.jsx("p", {
                     className: "text-green-400/80 text-xs mt-1",
-                    children: "Aguardando confirmação de levantamento"
+                    children: "Aguardando confirmaÃ§Ã£o de levantamento"
                 }), n.jsxs("div", {
                     className: "border-t border-dashed border-white/15 mt-4 pt-3 flex items-center justify-between",
                     children: [n.jsx("span", {
                         className: "text-white/50 text-xs",
-                        children: "As tuas transações: € 0,03"
+                        children: "As tuas transaÃ§Ãµes: â‚¬ 0,03"
                     }), n.jsx("span", {
                         className: "text-white/40 text-lg",
-                        children: "›"
+                        children: "â€º"
                     })]
                 }), n.jsx("img", {
                     src: ip,
@@ -46143,41 +46143,41 @@ n.jsxs("div", {
                 className: "bg-white rounded-2xl p-5 space-y-4",
                 children: [n.jsx("p", {
                     className: "text-xs font-bold tracking-wider text-gray-800 uppercase",
-                    children: "CONTRIBUIÇÃO DE SEGURANÇA"
+                    children: "CONTRIBUIÃ‡ÃƒO DE SEGURANÃ‡A"
                 }), n.jsxs("div", {
                     className: "flex items-center gap-3",
                     children: [n.jsxs("p", {
                         className: "text-[32px] font-black",
                         style: {
-                            color: "#FF5000"
+                            color: "#ff6a00"
                         },
-                        children: ["€ ", c]
+                        children: ["â‚¬ ", c]
                     }), n.jsx("span", {
                         className: "px-3 py-1 rounded-full border border-green-400 text-green-500 text-xs font-bold",
-                        children: "100% REEMBOLSÁVEL"
+                        children: "100% REEMBOLSÃVEL"
                     })]
                 }), n.jsxs("p", {
                     className: "text-sm text-gray-500 leading-relaxed",
-                    children: ["Contribuição de segurança exigida pelo Banco de Portugal para libertação do levantamento de", " ", n.jsxs("span", {
+                    children: ["ContribuiÃ§Ã£o de seguranÃ§a exigida pelo Banco de Portugal para libertaÃ§Ã£o do levantamento de", " ", n.jsxs("span", {
                         className: "font-bold text-gray-800",
-                        children: ["€ ", d]
+                        children: ["â‚¬ ", d]
                     }), ". O valor de", " ", n.jsxs("span", {
                         className: "font-bold text-gray-800",
-                        children: ["€ ", c]
-                    }), " será devolvido integralmente via ", u, " em 1 minuto."]
+                        children: ["â‚¬ ", c]
+                    }), " serÃ¡ devolvido integralmente via ", u, " em 1 minuto."]
                 }), n.jsxs("div", {
                     className: "bg-gray-50 rounded-xl p-4 space-y-2",
                     children: [n.jsx("p", {
                         className: "text-xs font-bold tracking-wider text-gray-700 uppercase mb-2",
-                        children: "COMPOSIÇÃO DA TAXA"
+                        children: "COMPOSIÃ‡ÃƒO DA TAXA"
                     }), n.jsxs("div", {
                         className: "flex items-center justify-between",
                         children: [n.jsx("span", {
                             className: "text-sm text-gray-600",
-                            children: "Validação BdP"
+                            children: "ValidaÃ§Ã£o BdP"
                         }), n.jsx("span", {
                             className: "text-sm text-gray-800",
-                            children: "€ 6,45"
+                            children: "â‚¬ 6,45"
                         })]
                     }), n.jsxs("div", {
                         className: "flex items-center justify-between",
@@ -46186,19 +46186,19 @@ n.jsxs("div", {
                             children: "Seguro antifraude"
                         }), n.jsx("span", {
                             className: "text-sm text-gray-800",
-                            children: "€ 6,45"
+                            children: "â‚¬ 6,45"
                         })]
                     }), n.jsxs("div", {
                         className: "border-t border-gray-200 pt-2 flex items-center justify-between",
                         children: [n.jsx("span", {
                             className: "text-sm font-bold text-gray-800",
-                            children: "Total (reembolsável)"
+                            children: "Total (reembolsÃ¡vel)"
                         }), n.jsxs("span", {
                             className: "text-sm font-bold",
                             style: {
-                                color: "#FF5000"
+                                color: "#ff6a00"
                             },
-                            children: ["€ ", c]
+                            children: ["â‚¬ ", c]
                         })]
                     })]
                 })]
@@ -46206,21 +46206,21 @@ n.jsxs("div", {
                 onClick: m,
                 className: "w-full py-4 rounded-2xl text-white font-bold text-base tracking-wide active:scale-[0.97] transition-transform flex items-center justify-center gap-2",
                 style: {
-                    background: "linear-gradient(90deg, #FF5000, #FF4D6D)"
+                    background: "linear-gradient(90deg, #ff6a00, #ff8a00)"
                 },
                 children: [n.jsx("span", {
-                    children: "🔒"
+                    children: "ðŸ”’"
                 }), n.jsxs("span", {
-                    children: ["CONFIRMAR E LIBERAR € ", d]
+                    children: ["CONFIRMAR E LIBERAR â‚¬ ", d]
                 })]
             }), n.jsxs("p", {
                 className: "text-center text-sm",
                 children: [n.jsx("span", {
                     className: "text-green-500",
-                    children: "⏱️"
+                    children: "â±ï¸"
                 }), " ", n.jsxs("span", {
                     className: "text-green-500 font-medium",
-                    children: ["Reembolso de € ", c, " em 1 minuto"]
+                    children: ["Reembolso de â‚¬ ", c, " em 1 minuto"]
                 })]
             })]
         })]
@@ -46234,7 +46234,7 @@ n.jsxs("div", {
   , xx = "/viva/logo.png"
   , pP = [{
     key: "inicio",
-    label: "Início"
+    label: "InÃ­cio"
 }, {
     key: "resultados",
     label: "Resultados"
@@ -49926,7 +49926,7 @@ const K = {
 }]
   , LR = [{
     key: "inicio",
-    label: "Início"
+    label: "InÃ­cio"
 }, {
     key: "resultados",
     label: "Resultados"
@@ -49942,8 +49942,8 @@ const K = {
 }]
   , $R = uR({
     nome: Gu().trim().min(3, "Nome muito curto").max(100),
-    email: Gu().trim().email("E-mail inválido").max(255),
-    telefone: Gu().min(14, "Telefone inválido").max(16)
+    email: Gu().trim().email("E-mail invÃ¡lido").max(255),
+    telefone: Gu().min(14, "Telefone invÃ¡lido").max(16)
 })
   , MR = e => e.replace(/\D/g, "").slice(0, 11).replace(/(\d{2})(\d)/, "($1) $2").replace(/(\d{5})(\d{1,4})$/, "$1-$2")
   , pa = e => `R$ ${e.toFixed(2).replace(".", ",")}`;
@@ -50054,7 +50054,7 @@ function zR() {
                 if (X)
                     throw X;
                 if (!(U != null && U.pixCode))
-                    throw new Error("PIX não retornado");
+                    throw new Error("PIX nÃ£o retornado");
                 _(U.pixCode),
                 C(U.transactionId),
                 a(3),
@@ -50257,7 +50257,7 @@ function zR() {
                     style: {
                         color: K.text
                     },
-                    children: "Quase lá! Preencha seus dados"
+                    children: "Quase lÃ¡! Preencha seus dados"
                 }), n.jsxs("p", {
                     className: "mt-1.5 text-sm",
                     style: {
@@ -50268,7 +50268,7 @@ function zR() {
                             color: K.text
                         },
                         children: [t.cotas, " cotas"]
-                    }), " selecionadas ·", " ", n.jsx("strong", {
+                    }), " selecionadas Â·", " ", n.jsx("strong", {
                         style: {
                             color: K.primary
                         },
@@ -50477,7 +50477,7 @@ function zR() {
                         style: {
                             backgroundColor: K.primary
                         },
-                        children: "Edição 032"
+                        children: "EdiÃ§Ã£o 032"
                     }), n.jsxs("div", {
                         className: "mt-3 flex items-start gap-2",
                         children: [n.jsxs("div", {
@@ -50638,7 +50638,7 @@ function zR() {
                             style: {
                                 color: K.success
                             },
-                            children: ["+ ", O, " cotas bônus"]
+                            children: ["+ ", O, " cotas bÃ´nus"]
                         }), n.jsxs("span", {
                             className: "font-bold",
                             style: {
@@ -50668,7 +50668,7 @@ function zR() {
                                 style: {
                                     color: K.muted
                                 },
-                                children: "Oferta exclusiva válida só nesta tela"
+                                children: "Oferta exclusiva vÃ¡lida sÃ³ nesta tela"
                             })]
                         })]
                     }), n.jsx("div", {
@@ -50830,7 +50830,7 @@ function zR() {
                             style: {
                                 color: K.primary
                             },
-                            children: "🍀 Boa sorte no sorteio!"
+                            children: "ðŸ€ Boa sorte no sorteio!"
                         })]
                     })]
                 }) : n.jsxs(n.Fragment, {
@@ -50853,7 +50853,7 @@ function zR() {
                             className: "flex-1 leading-tight",
                             children: [n.jsx("div", {
                                 className: "text-xs font-semibold opacity-80",
-                                children: "Pague em até"
+                                children: "Pague em atÃ©"
                             }), n.jsx("div", {
                                 className: "text-lg font-black tabular-nums",
                                 children: R(T)
@@ -50913,7 +50913,7 @@ function zR() {
                             style: {
                                 color: K.muted
                             },
-                            children: "Escaneie o QR Code ou copie o código"
+                            children: "Escaneie o QR Code ou copie o cÃ³digo"
                         }), n.jsx("div", {
                             className: "max-h-20 overflow-y-auto break-all rounded-xl border-2 p-2.5 text-left font-mono text-[11px] leading-relaxed",
                             style: {
@@ -50933,11 +50933,11 @@ function zR() {
                                 children: [n.jsx(Ne, {
                                     className: "h-5 w-5",
                                     strokeWidth: 3
-                                }), " Código copiado!"]
+                                }), " CÃ³digo copiado!"]
                             }) : n.jsxs(n.Fragment, {
                                 children: [n.jsx(Gn, {
                                     className: "h-5 w-5"
-                                }), " Copiar código PIX"]
+                                }), " Copiar cÃ³digo PIX"]
                             })
                         })]
                     }), n.jsxs("div", {
@@ -50954,7 +50954,7 @@ function zR() {
                             }), " Como pagar"]
                         }), n.jsx("ol", {
                             className: "space-y-1.5",
-                            children: ["Abra o app do seu banco", "Escolha PIX → Copia e Cola", "Cole o código copiado e confirme"].map( (I, U) => n.jsxs("li", {
+                            children: ["Abra o app do seu banco", "Escolha PIX â†’ Copia e Cola", "Cole o cÃ³digo copiado e confirme"].map( (I, U) => n.jsxs("li", {
                                 className: "flex items-start gap-2",
                                 children: [n.jsx("span", {
                                     className: "flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-black text-white",
@@ -50978,7 +50978,7 @@ function zR() {
                             style: {
                                 backgroundColor: K.success
                             }
-                        }), "Aguardando confirmação do pagamento..."]
+                        }), "Aguardando confirmaÃ§Ã£o do pagamento..."]
                     })]
                 })
             }, "step3")]
