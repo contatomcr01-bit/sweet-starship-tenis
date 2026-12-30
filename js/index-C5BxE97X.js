@@ -39107,7 +39107,7 @@ function nl({product: e}) {
             setTimeout( () => S(!1), 2500);
             return
         }
-        ee("buy_now", e.route),
+        ee("buy_now", e.route);
         return null
     }
       , q = () => o(E => E === 0 ? r.length - 1 : E - 1)
