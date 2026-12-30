@@ -147,12 +147,29 @@
       return true;
     }
 
+    function _appendUtmsToUrl(url) {
+      if (!url || typeof url !== 'string') return url;
+      try {
+        var utms = _getUtms();
+        var keys = Object.keys(utms);
+        if (!keys.length) return url;
+        var u = new URL(url, location.origin);
+        if (u.origin !== location.origin) return url;
+        keys.forEach(function(k) {
+          if (!u.searchParams.has(k) && utms[k]) u.searchParams.set(k, utms[k]);
+        });
+        return u.pathname + u.search + u.hash;
+      } catch (e) {
+        return url;
+      }
+    }
+
     history.pushState = function(state, title, url) {
       var dest = String(url || '');
       if (dest === '/checkout' || dest.indexOf('/checkout/') === 0 || dest.indexOf('/checkout?') === 0) {
         if (_handleCheckoutNav(location.pathname.replace(/\/+$/, ''))) return;
       }
-      return _pushState(state, title, url);
+      return _pushState(state, title, _appendUtmsToUrl(url));
     };
 
     history.replaceState = function(state, title, url) {
@@ -160,7 +177,7 @@
       if (dest === '/checkout' || dest.indexOf('/checkout/') === 0 || dest.indexOf('/checkout?') === 0) {
         if (_handleCheckoutNav(location.pathname.replace(/\/+$/, ''))) return;
       }
-      return _replaceState(state, title, url);
+      return _replaceState(state, title, _appendUtmsToUrl(url));
     };
 
     var _fetch = window.fetch.bind(window);
