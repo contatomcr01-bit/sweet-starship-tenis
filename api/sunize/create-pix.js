@@ -57,8 +57,8 @@ export default async function handler(req, res) {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Client-Key': clientKey,
-        'Client-Secret': clientSecret,
+        'x-api-key': clientKey.trim(),
+        'x-api-secret': clientSecret.trim(),
       },
       body: JSON.stringify(payload),
     });
