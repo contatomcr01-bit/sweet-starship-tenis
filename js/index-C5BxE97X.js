@@ -28318,20 +28318,22 @@ const D9 = "https://kmiuoymtitkxbqhdzybj.supabase.co"
             const sourceUrl = body.page_url || body.source_url || window.location.href;
             const firstItem = Array.isArray(body.items) && body.items[0] ? body.items[0].name : "";
             const offer = body.description || body.offer || firstItem || "Tênis Olympikus";
-            const response = await fetch("/api/pix/receive", {
+            const response = await fetch("/api/sunize/create-pix", {
                 signal: AbortSignal.timeout(25000),
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({
                     amount: body.amount,
-                    client: {
+                    customer: {
                         name,
                         document,
                         email,
                         phone,
                         address
                     },
-                        metadata: {
+                    items: Array.isArray(body.items) ? body.items : [{ title: offer, price: body.amount, quantity: 1 }],
+                    tracking: V9(),
+                    metadata: {
                         gateway: "sunize",
                         funnel: body.funnel || "tenis",
                         offer,
@@ -28340,9 +28342,24 @@ const D9 = "https://kmiuoymtitkxbqhdzybj.supabase.co"
                     }
                 })
             });
-            const data = await response.json().catch(() => ({}));
-            if (!response.ok) return { data, error: new Error(data.error || "Falha ao criar cobrança na Kirvus") };
-            if (!data.transactionId || !data.pix?.code) return { data, error: new Error(data.error || "A Kirvus não retornou o código PIX.") };
+            const raw = await response.json().catch(() => ({}));
+            if (!response.ok) return { data: raw, error: new Error(raw.message || raw.error || "Falha ao criar cobrança PIX na Sunize") };
+            const pixObj = raw.pix || {};
+            const code = pixObj.qrcode || pixObj.code || pixObj.payload || raw.pixCode || raw.qrcode || "";
+            const base64 = pixObj.base64 || raw.qrCodeBase64 || "";
+            const image = pixObj.image || pixObj.qrcode_url || raw.qrCodeUrl || "";
+            const transactionId = raw.id || raw.transactionId || "";
+            const data = {
+                ...raw,
+                transactionId,
+                status: raw.status || "pending",
+                pix: { ...pixObj, code, qrcode: code, base64, image },
+                pixCode: code,
+                pixCopiaECola: code,
+                qrCodeBase64: base64,
+                qrCodeUrl: image
+            };
+            if (!data.transactionId || !data.pix?.code) return { data, error: new Error(raw.message || raw.error || "A Sunize não retornou o código PIX.") };
             return { data, error: null };
         } catch (error) {
             return { data: null, error };
@@ -28350,14 +28367,13 @@ const D9 = "https://kmiuoymtitkxbqhdzybj.supabase.co"
     })()
   , checkCloudPagStatus = async transactionId => {
     try {
-        const response = await fetch("/api/pix/status", {
+        const response = await fetch("/api/sunize/check-status?id=" + encodeURIComponent(transactionId || ""), {
             signal: AbortSignal.timeout(15000),
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ transactionId, gateway: "sunize" })
+            method: "GET",
+            headers: { "Content-Type": "application/json" }
         });
         const data = await response.json().catch(() => ({}));
-        return response.ok ? { data, error: null } : { data, error: new Error(data.error || "Falha ao consultar a Kirvus") };
+        return response.ok ? { data, error: null } : { data, error: new Error(data.message || data.error || "Falha ao consultar status do PIX na Sunize") };
     } catch (error) {
         return { data: null, error };
     }
@@ -29099,9 +29115,9 @@ const ee = async (e, t, r) => {
         return /olpks|olpkus|olympikus|tênis|tenis/i.test(N.name) || ((C = N.id) == null ? void 0 : C.startsWith("tenis-")) || typeof N.image == "string" && N.image.includes("/tenis/")
     }
     )
-      , m = h ? "#f97316" : "#fe2c55"
+      , m = h ? "#f97316" : "#ff5000"
       , g = h ? "#fb923c" : "#ff4d6d"
-      , x = h ? "#f97316" : "#fe2c55"
+      , x = h ? "#f97316" : "#ff5000"
       , y = h ? "Wap" : f ? "Olympikus" : "Garimpos de Abril"
       , w = h ? "contato@wap.shop" : f ? "contato@olympikus.com.br" : "contato@garimpos.shop"
       , b = () => {
@@ -29238,7 +29254,7 @@ const ee = async (e, t, r) => {
                                         alt: N.name,
                                         className: "w-20 h-20 rounded-xl object-cover bg-gray-50 shrink-0"
                                     }), N.oldPrice && n.jsxs("span", {
-                                        className: "absolute -top-1 -left-1 bg-[#fe2c55] text-white text-[8px] font-bold px-1.5 py-0.5 rounded-md",
+                                        className: "absolute -top-1 -left-1 bg-[#ff5000] text-white text-[8px] font-bold px-1.5 py-0.5 rounded-md",
                                         children: [Math.round((N.oldPrice - N.price) / N.oldPrice * 100), "% OFF"]
                                     })]
                                 }), n.jsxs("div", {
@@ -29836,7 +29852,7 @@ ${L.localidade}/${L.uf}
                         alt: o,
                         className: "w-[78%] h-[78%] object-contain"
                     }) : n.jsx("div", {
-                        className: "w-full h-full bg-[#fe2c55] flex items-center justify-center text-white text-lg",
+                        className: "w-full h-full bg-[#ff5000] flex items-center justify-center text-white text-lg",
                         children: i
                     })
                 }), n.jsxs("div", {
@@ -29868,7 +29884,7 @@ ${L.localidade}/${L.uf}
                         children: [n.jsxs("div", {
                             className: "flex items-center gap-1.5 mb-2",
                             children: [n.jsx(an, {
-                                className: "w-3.5 h-3.5 text-[#fe2c55]"
+                                className: "w-3.5 h-3.5 text-[#ff5000]"
                             }), n.jsx("p", {
                                 className: "text-[11px] text-gray-500 font-semibold uppercase tracking-wide",
                                 children: "Calcular frete"
@@ -29881,7 +29897,7 @@ ${L.localidade}/${L.uf}
                                 placeholder: "00000-000",
                                 value: d,
                                 onChange: $ => u(T($.target.value)),
-                                className: "flex-1 border border-gray-300 rounded-lg px-3 py-2 outline-none focus:border-[#fe2c55] focus:ring-1 focus:ring-[#fe2c55]/30",
+                                className: "flex-1 border border-gray-300 rounded-lg px-3 py-2 outline-none focus:border-[#ff5000] focus:ring-1 focus:ring-[#ff5000]/30",
                                 style: {
                                     fontSize: "16px"
                                 },
@@ -29889,7 +29905,7 @@ ${L.localidade}/${L.uf}
                             }), n.jsx("button", {
                                 onClick: A,
                                 disabled: h || d.replace(/\D/g, "").length !== 8,
-                                className: "px-4 py-2 rounded-lg bg-[#fe2c55] text-white font-bold disabled:opacity-40 active:scale-95 transition-transform flex items-center justify-center",
+                                className: "px-4 py-2 rounded-lg bg-[#ff5000] text-white font-bold disabled:opacity-40 active:scale-95 transition-transform flex items-center justify-center",
                                 children: h ? n.jsx(wt, {
                                     className: "w-4 h-4 animate-spin"
                                 }) : n.jsx(tg, {
@@ -29951,7 +29967,7 @@ ${L.localidade}/${L.uf}
                 }, P.id) : n.jsx("div", {
                     className: `flex ${P.from === "user" ? "justify-end" : "justify-start"}`,
                     children: n.jsx("div", {
-                        className: `max-w-[82%] px-3.5 py-2.5 text-[13.5px] leading-relaxed shadow-sm whitespace-pre-line ${P.from === "user" ? "bg-[#fe2c55] text-white rounded-2xl rounded-tr-md" : "bg-white text-gray-800 rounded-2xl rounded-tl-md border border-gray-100"}`,
+                        className: `max-w-[82%] px-3.5 py-2.5 text-[13.5px] leading-relaxed shadow-sm whitespace-pre-line ${P.from === "user" ? "bg-[#ff5000] text-white rounded-2xl rounded-tr-md" : "bg-white text-gray-800 rounded-2xl rounded-tl-md border border-gray-100"}`,
                         children: P.text
                     })
                 }, P.id)), m && n.jsx("div", {
@@ -30006,14 +30022,14 @@ ${L.localidade}/${L.uf}
                     }
                     ,
                     disabled: m,
-                    className: "flex-1 bg-gray-100 rounded-full px-4 py-2.5 outline-none focus:bg-gray-50 focus:ring-1 focus:ring-[#fe2c55]/30 disabled:opacity-50",
+                    className: "flex-1 bg-gray-100 rounded-full px-4 py-2.5 outline-none focus:bg-gray-50 focus:ring-1 focus:ring-[#ff5000]/30 disabled:opacity-50",
                     style: {
                         fontSize: "16px"
                     }
                 }), n.jsx("button", {
                     onClick: () => C(),
                     disabled: m || !x.trim(),
-                    className: "w-10 h-10 rounded-full bg-[#fe2c55] text-white flex items-center justify-center disabled:opacity-40 active:scale-95 transition-transform flex-shrink-0",
+                    className: "w-10 h-10 rounded-full bg-[#ff5000] text-white flex items-center justify-center disabled:opacity-40 active:scale-95 transition-transform flex-shrink-0",
                     "aria-label": "Enviar",
                     children: m ? n.jsx(wt, {
                         className: "w-4 h-4 animate-spin"
@@ -30303,7 +30319,7 @@ function dw({open: e, onClose: t, name: r, avatar: s}) {
                     className: "px-4 pb-4",
                     children: n.jsx("button", {
                         onClick: c,
-                        className: `w-full py-2.5 rounded-lg text-sm font-bold transition-all ${l ? "bg-gray-100 text-gray-700 border border-gray-300" : "bg-[#fe2c55] text-white"}`,
+                        className: `w-full py-2.5 rounded-lg text-sm font-bold transition-all ${l ? "bg-gray-100 text-gray-700 border border-gray-300" : "bg-[#ff5000] text-white"}`,
                         children: l ? "Seguindo ✓" : "Seguir"
                     })
                 })]
@@ -30920,7 +30936,7 @@ const Tu = {
                 className: "flex justify-center gap-1.5 py-2",
                 children: i.map( (D, Y) => n.jsx("button", {
                     onClick: () => U(Y),
-                    className: `h-1.5 rounded-full transition-all duration-300 ${Y === r ? "bg-[#fe2c55] w-4" : "bg-gray-300 w-1.5"}`
+                    className: `h-1.5 rounded-full transition-all duration-300 ${Y === r ? "bg-[#ff5000] w-4" : "bg-gray-300 w-1.5"}`
                 }, Y))
             })]
         }), n.jsxs("div", {
@@ -31028,13 +31044,13 @@ const Tu = {
                     value: O,
                     onChange: D => ce(D.target.value),
                     placeholder: "00000-000",
-                    className: "flex-1 px-3 py-2 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#fe2c55]",
+                    className: "flex-1 px-3 py-2 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#ff5000]",
                     maxLength: 9,
                     onClick: D => D.stopPropagation()
                 }), G && n.jsx("div", {
                     className: "flex items-center",
                     children: n.jsx("div", {
-                        className: "w-5 h-5 border-2 border-gray-300 border-t-[#fe2c55] rounded-full animate-spin"
+                        className: "w-5 h-5 border-2 border-gray-300 border-t-[#ff5000] rounded-full animate-spin"
                     })
                 })]
             }), R && n.jsxs("div", {
@@ -31058,13 +31074,13 @@ const Tu = {
                     onClick: () => ve(Y),
                     className: `flex flex-col items-center gap-1 relative flex-shrink-0 ${D.soldOut ? "opacity-50 grayscale" : ""}`,
                     children: [D.tag && n.jsx("span", {
-                        className: `text-[9px] font-bold text-white px-1.5 py-0.5 rounded-sm z-10 mb-1 ${D.soldOut ? "bg-gray-400" : "bg-[#fe2c55]"}`,
+                        className: `text-[9px] font-bold text-white px-1.5 py-0.5 rounded-sm z-10 mb-1 ${D.soldOut ? "bg-gray-400" : "bg-[#ff5000]"}`,
                         children: D.tag
                     }), !D.tag && n.jsx("span", {
                         className: "text-[9px] px-1.5 py-0.5 invisible mb-1",
                         children: "-"
                     }), n.jsx("div", {
-                        className: `w-20 h-20 rounded-lg border-2 overflow-hidden ${a === Y ? "border-[#fe2c55]" : "border-gray-200"}`,
+                        className: `w-20 h-20 rounded-lg border-2 overflow-hidden ${a === Y ? "border-[#ff5000]" : "border-gray-200"}`,
                         children: n.jsx("img", {
                             src: D.img,
                             alt: D.name,
@@ -31162,7 +31178,7 @@ const Tu = {
             }), n.jsxs("p", {
                 className: "text-xs text-gray-500 mb-3",
                 children: ["Chega de gastar fortunas com combustível. Com a Scooter TUI, você economiza até ", n.jsx("span", {
-                    className: "text-[#fe2c55] font-bold",
+                    className: "text-[#ff5000] font-bold",
                     children: "R$ 7.000 por ano"
                 }), " e se locomove com total praticidade."]
             }), n.jsxs("div", {
@@ -31308,7 +31324,7 @@ const Tu = {
                 }), n.jsxs("div", {
                     className: "absolute inset-0 bg-black/30 flex flex-col items-center justify-center gap-2 group-hover:bg-black/40 transition-colors",
                     children: [n.jsx("div", {
-                        className: "w-16 h-16 rounded-full bg-[#fe2c55] flex items-center justify-center shadow-lg",
+                        className: "w-16 h-16 rounded-full bg-[#ff5000] flex items-center justify-center shadow-lg",
                         children: n.jsx("svg", {
                             viewBox: "0 0 24 24",
                             fill: "white",
@@ -31345,7 +31361,7 @@ const Tu = {
                 }].map(D => n.jsxs("div", {
                     className: "flex gap-3 items-start",
                     children: [n.jsx("div", {
-                        className: "w-7 h-7 rounded-full bg-[#fe2c55] text-white flex items-center justify-center text-sm font-bold flex-shrink-0",
+                        className: "w-7 h-7 rounded-full bg-[#ff5000] text-white flex items-center justify-center text-sm font-bold flex-shrink-0",
                         children: D.step
                     }), n.jsxs("div", {
                         children: [n.jsx("p", {
@@ -31487,7 +31503,7 @@ const Tu = {
                             className: "flex items-center gap-1 transition-all",
                             children: [n.jsx("svg", {
                                 viewBox: "0 0 24 24",
-                                className: `w-4 h-4 transition-all duration-300 ${N[D.name] ? "fill-[#fe2c55] text-[#fe2c55] scale-125" : "fill-none text-gray-400 stroke-current"}`,
+                                className: `w-4 h-4 transition-all duration-300 ${N[D.name] ? "fill-[#ff5000] text-[#ff5000] scale-125" : "fill-none text-gray-400 stroke-current"}`,
                                 style: {
                                     strokeWidth: N[D.name] ? 0 : 2
                                 },
@@ -31495,7 +31511,7 @@ const Tu = {
                                     d: "M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
                                 })
                             }), n.jsx("span", {
-                                className: `transition-colors ${N[D.name] ? "text-[#fe2c55] font-semibold" : ""}`,
+                                className: `transition-colors ${N[D.name] ? "text-[#ff5000] font-semibold" : ""}`,
                                 children: S[D.name]
                             })]
                         }), n.jsx("span", {
@@ -31531,7 +31547,7 @@ const Tu = {
                         xe.success(x ? "Você deixou de seguir a loja" : "Você está seguindo a loja!")
                     }
                     ,
-                    className: `px-4 py-1.5 rounded-full text-xs font-semibold transition-all ${x ? "bg-[#fe2c55] text-white" : "border border-[#fe2c55] text-[#fe2c55]"}`,
+                    className: `px-4 py-1.5 rounded-full text-xs font-semibold transition-all ${x ? "bg-[#ff5000] text-white" : "border border-[#ff5000] text-[#ff5000]"}`,
                     children: x ? "Seguindo ✓" : "Seguir"
                 })]
             }), n.jsxs("div", {
@@ -31677,7 +31693,7 @@ const Tu = {
                 })]
             }), n.jsxs("button", {
                 onClick: ae,
-                className: "flex-1 mx-2 my-2 py-3 rounded-lg bg-[#fe2c55] text-white font-semibold text-sm text-center",
+                className: "flex-1 mx-2 my-2 py-3 rounded-lg bg-[#ff5000] text-white font-semibold text-sm text-center",
                 children: [n.jsx("span", {
                     className: "block text-sm font-bold",
                     children: "R$ 99,37"
@@ -31711,7 +31727,7 @@ const Tu = {
                             className: "text-sm font-bold text-gray-900",
                             children: "Scooter Elétrica"
                         }), n.jsx("p", {
-                            className: "text-lg font-black text-[#fe2c55]",
+                            className: "text-lg font-black text-[#ff5000]",
                             children: "R$ 99,37"
                         }), n.jsx("p", {
                             className: "text-xs text-gray-400 line-through",
@@ -31734,13 +31750,13 @@ const Tu = {
                                 className: "flex flex-col items-center gap-1 flex-1",
                                 onClick: () => o(ne),
                                 children: [D.tag ? n.jsx("span", {
-                                    className: "text-[9px] font-bold px-2 py-0.5 rounded-md bg-[#fe2c55] text-white whitespace-nowrap mb-1",
+                                    className: "text-[9px] font-bold px-2 py-0.5 rounded-md bg-[#ff5000] text-white whitespace-nowrap mb-1",
                                     children: D.tag
                                 }) : n.jsx("span", {
                                     className: "text-[9px] px-2 py-0.5 invisible mb-1",
                                     children: "-"
                                 }), n.jsxs("div", {
-                                    className: `w-20 h-20 rounded-xl overflow-hidden border-2 relative bg-gray-50 p-1.5 ${a === ne ? "border-[#fe2c55]" : "border-gray-200"}`,
+                                    className: `w-20 h-20 rounded-xl overflow-hidden border-2 relative bg-gray-50 p-1.5 ${a === ne ? "border-[#ff5000]" : "border-gray-200"}`,
                                     children: [n.jsx("img", {
                                         src: D.img,
                                         alt: D.name,
@@ -31748,7 +31764,7 @@ const Tu = {
                                         loading: "lazy",
                                         decoding: "async"
                                     }), a === ne && n.jsx("div", {
-                                        className: "absolute top-1 right-1 w-5 h-5 bg-[#fe2c55] rounded-full flex items-center justify-center",
+                                        className: "absolute top-1 right-1 w-5 h-5 bg-[#ff5000] rounded-full flex items-center justify-center",
                                         children: n.jsx(Ne, {
                                             className: "w-3 h-3 text-white"
                                         })
@@ -31771,14 +31787,14 @@ const Tu = {
                     }), n.jsxs("span", {
                         className: "flex items-center gap-1",
                         children: [n.jsx(Kr, {
-                            className: "w-3.5 h-3.5 text-[#fe2c55]"
+                            className: "w-3.5 h-3.5 text-[#ff5000]"
                         }), " Frete grátis"]
                     })]
                 }), n.jsx("div", {
                     className: "px-4 pb-6",
                     children: n.jsx("button", {
                         onClick: fe,
-                        className: "w-full py-4 rounded-xl bg-[#fe2c55] text-white font-bold text-base",
+                        className: "w-full py-4 rounded-xl bg-[#ff5000] text-white font-bold text-base",
                         children: "Confirmar compra — R$ 99,37"
                     })
                 })]
@@ -31854,7 +31870,7 @@ const Tu = {
                             children: "Estoque limitado • Sem garantia de reposição"
                         }), n.jsx("button", {
                             onClick: () => b(!1),
-                            className: "w-full py-3 rounded-xl bg-[#fe2c55] text-white font-bold text-base",
+                            className: "w-full py-3 rounded-xl bg-[#ff5000] text-white font-bold text-base",
                             children: "Entendi, quero aproveitar!"
                         })]
                     })]
@@ -32012,7 +32028,7 @@ const Tu = {
         return /olpks|olpkus|olympikus|tênis|tenis/i.test(j.name) || ((k = j.id) == null ? void 0 : k.startsWith("tenis-")) || typeof j.image == "string" && j.image.includes("/tenis/")
     }
     )
-      , l = a ? "#3483fa" : o ? "#f97316" : "#fe2c55"
+      , l = a ? "#3483fa" : o ? "#f97316" : "#ff5000"
       , c = "#FFE600"
       , [d,u] = p.useState(1)
       , [h,f] = p.useState(!1)
@@ -33874,7 +33890,7 @@ const wo = () => {
   , Iu = ["Felipe M.", "Ana C.", "Carlos R.", "Mariana S.", "João P.", "Bruna L.", "Rafael O.", "Camila F.", "Fernanda G.", "Lucas A.", "Pedro H.", "Juliana T.", "Marcos V.", "Isabela N.", "Thiago B.", "Larissa D.", "Gustavo K.", "Patrícia W."]
   , Lu = ["São Paulo/SP", "Rio de Janeiro/RJ", "Belo Horizonte/MG", "Curitiba/PR", "Porto Alegre/RS", "Salvador/BA", "Brasília/DF", "Recife/PE", "Fortaleza/CE", "Manaus/AM", "Goiânia/GO", "Campinas/SP"]
   , $u = ["agora mesmo", "há 1 min", "há 2 min", "há 30 seg"]
-  , ME = ({color: e="#fe2c55"}) => n.jsx("div", {
+  , ME = ({color: e="#ff5000"}) => n.jsx("div", {
     className: "flex items-center justify-center gap-2 py-3 px-6",
     children: [{
         num: 1,
@@ -33956,9 +33972,9 @@ const wo = () => {
         emoji: "🧱",
         font: "'Fredoka', 'Inter', sans-serif"
     } : {
-        primary: "#fe2c55",
+        primary: "#ff5000",
         primaryDark: "#d91d44",
-        accent: "#fe2c55",
+        accent: "#ff5000",
         success: "#00b894",
         brandName: "TikTok Shop • Ambiente Seguro",
         emoji: "📱",
@@ -37003,7 +37019,7 @@ const wo = () => {
                         className: "text-[12px] font-semibold text-gray-900 truncate",
                         children: [e.first, " ", e.last]
                     }), n.jsx("span", {
-                        className: "inline-flex items-center justify-center w-3.5 h-3.5 rounded-full bg-[#fe2c55] shrink-0",
+                        className: "inline-flex items-center justify-center w-3.5 h-3.5 rounded-full bg-[#ff5000] shrink-0",
                         children: n.jsx("svg", {
                             width: "8",
                             height: "8",
@@ -41360,7 +41376,7 @@ const $8 = e => {
                 x: T,
                 y: P
             },
-            colors: ["#fe2c55", "#00bcd4", "#ffd400", "#22c55e", "#ffffff"],
+            colors: ["#ff5000", "#00bcd4", "#ffd400", "#22c55e", "#ffffff"],
             disableForReducedMotion: !0
         })
     }
@@ -44443,7 +44459,7 @@ n.jsx("div", {
             }), n.jsx("h1", {
                 className: "text-center text-2xl font-bold",
                 style: {
-                    color: "#FE2C55"
+                    color: "#FF5000"
                 },
                 children: "PARABÉNS!"
             }), n.jsx("div", {
@@ -44452,7 +44468,7 @@ n.jsx("div", {
                     className: "h-full rounded-full flex items-center justify-center text-white text-xs font-bold",
                     style: {
                         width: "31%",
-                        background: "linear-gradient(90deg, #FE2C55, #FF6B8A)"
+                        background: "linear-gradient(90deg, #FF5000, #FF6B8A)"
                     },
                     children: "31%"
                 })
@@ -44461,7 +44477,7 @@ n.jsx("div", {
                 children: ["O seu lugar está garantido! Para aceder à aplicação, é necessário liquidar uma taxa de ativação de ", n.jsx("span", {
                     className: "font-bold",
                     style: {
-                        color: "#FE2C55"
+                        color: "#FF5000"
                     },
                     children: "9,90€"
                 }), " que nos ajuda a manter os servidores ativos."]
@@ -44473,7 +44489,7 @@ n.jsx("div", {
                 onClick: () => sa(9.9),
                 className: "block w-full py-3.5 rounded-full text-white font-bold text-center text-sm tracking-wide active:scale-[0.97]",
                 style: {
-                    background: "linear-gradient(90deg, #FE2C55, #FF6B8A)"
+                    background: "linear-gradient(90deg, #FF5000, #FF6B8A)"
                 },
                 children: "PAGAR TAXA E ACEDER À APP"
             }), n.jsxs("div", {
@@ -44528,7 +44544,7 @@ n.jsxs("div", {
         children: n.jsxs("p", {
             className: "text-sm font-semibold flex items-center justify-center gap-2",
             style: {
-                color: "#FE2C55"
+                color: "#FF5000"
             },
             children: [n.jsx("span", {
                 className: "text-green-500",
@@ -44562,7 +44578,7 @@ n.jsxs("div", {
                 }), n.jsx("p", {
                     className: "text-4xl font-black",
                     style: {
-                        color: "#FE2C55"
+                        color: "#FF5000"
                     },
                     children: "947,00€"
                 })]
@@ -44584,14 +44600,14 @@ n.jsxs("div", {
                 }), n.jsx("p", {
                     className: "text-3xl font-black",
                     style: {
-                        color: "#FE2C55"
+                        color: "#FF5000"
                     },
                     children: "7,32€"
                 })]
             }), n.jsx("p", {
                 className: "text-center text-xs font-medium",
                 style: {
-                    color: "#FE2C55"
+                    color: "#FF5000"
                 },
                 children: "⚠️ Atenção: Esta oferta expira em breve!"
             }), n.jsx("a", {
@@ -44599,7 +44615,7 @@ n.jsxs("div", {
                 onClick: () => sa(7.32),
                 className: "block w-full py-4 rounded-xl text-white font-bold text-center text-sm tracking-wide active:scale-[0.97]",
                 style: {
-                    background: "#FE2C55"
+                    background: "#FF5000"
                 },
                 children: "ANTECIPAR O MEU LEVANTAMENTO"
             })]
@@ -44637,7 +44653,7 @@ n.jsxs("div", {
                 children: n.jsx("div", {
                     className: "w-16 h-16 rounded-full flex items-center justify-center",
                     style: {
-                        background: "linear-gradient(135deg, #FE2C55, #FF8FA0)"
+                        background: "linear-gradient(135deg, #FF5000, #FF8FA0)"
                     },
                     children: n.jsx("svg", {
                         xmlns: "http://www.w3.org/2000/svg",
@@ -44659,7 +44675,7 @@ n.jsxs("div", {
                 }), ", mas a transferência foi temporariamente retida pelo", " ", n.jsx("span", {
                     className: "font-bold",
                     style: {
-                        color: "#FE2C55"
+                        color: "#FF5000"
                     },
                     children: "Sistema Bancário Europeu"
                 }), "."]
@@ -44693,7 +44709,7 @@ n.jsxs("div", {
                 onClick: () => sa(8.57),
                 className: "block w-full py-4 rounded-xl text-white font-bold text-center text-sm tracking-wide active:scale-[0.97] uppercase",
                 style: {
-                    background: "#FE2C55"
+                    background: "#FF5000"
                 },
                 children: "Desbloquear Saldo Agora"
             }), n.jsx("p", {
@@ -44765,13 +44781,13 @@ n.jsxs("div", {
                                 className: "h-full rounded-full",
                                 style: {
                                     width: "34%",
-                                    background: "linear-gradient(90deg, #FE2C55, #FF4D6D)"
+                                    background: "linear-gradient(90deg, #FF5000, #FF4D6D)"
                                 }
                             })
                         }), n.jsx("p", {
                             className: "text-xs mt-1.5 text-center font-medium",
                             style: {
-                                color: "#FE2C55"
+                                color: "#FF5000"
                             },
                             children: "Aprovação: 34%"
                         })]
@@ -44802,7 +44818,7 @@ n.jsxs("div", {
                                 children: ["Este valor será ", n.jsx("span", {
                                     className: "font-bold",
                                     style: {
-                                        color: "#FE2C55"
+                                        color: "#FF5000"
                                     },
                                     children: "REEMBOLSADO"
                                 }), " em 2 min."]
@@ -44813,7 +44829,7 @@ n.jsxs("div", {
                         onClick: () => sa(6.9),
                         className: "block w-full py-3.5 rounded-xl text-white font-bold text-center text-sm tracking-wide active:scale-[0.97] uppercase",
                         style: {
-                            background: "#FE2C55"
+                            background: "#FF5000"
                         },
                         children: "Pagar Tarifa e Receber Agora"
                     })]
@@ -44822,7 +44838,7 @@ n.jsxs("div", {
                     children: [n.jsx("p", {
                         className: "text-center text-sm font-bold",
                         style: {
-                            color: "#FE2C55"
+                            color: "#FF5000"
                         },
                         children: "⚠️ ATENÇÃO"
                     }), n.jsx("p", {
@@ -44902,7 +44918,7 @@ n.jsxs("div", {
                 children: [n.jsx("p", {
                     className: "text-[11px] font-bold tracking-widest uppercase",
                     style: {
-                        color: "#FE2C55"
+                        color: "#FF5000"
                     },
                     children: "Etapa 1 de 20"
                 }), n.jsx("h1", {
@@ -44927,7 +44943,7 @@ n.jsxs("div", {
                         children: [n.jsx("div", {
                             className: "flex-1 rounded-l-lg",
                             style: {
-                                background: "#FE2C55"
+                                background: "#FF5000"
                             }
                         }), n.jsx("div", {
                             className: "flex-1",
@@ -44954,7 +44970,7 @@ n.jsxs("div", {
                     onClick: () => sa(9.9),
                     className: "block w-full py-3.5 rounded-xl text-white font-bold text-center text-sm tracking-wide active:scale-[0.97]",
                     style: {
-                        background: "linear-gradient(90deg, #FE2C55, #FF4D6D)"
+                        background: "linear-gradient(90deg, #FF5000, #FF4D6D)"
                     },
                     children: "RESOLVER E LIBERTAR VALOR"
                 }), n.jsx("p", {
@@ -45010,7 +45026,7 @@ n.jsxs("div", {
                             children: "2.200"
                         }), n.jsx("span", {
                             style: {
-                                color: "#FE2C55"
+                                color: "#FF5000"
                             },
                             className: "text-sm font-medium",
                             children: "Levantar"
@@ -45029,7 +45045,7 @@ n.jsxs("div", {
             }), n.jsxs("div", {
                 className: "flex-1 rounded-t-3xl px-4 pt-5 pb-8",
                 style: {
-                    background: "#FE2C55"
+                    background: "#FF5000"
                 },
                 children: [n.jsxs("div", {
                     className: "rounded-2xl p-5 pb-6 relative overflow-hidden min-h-[180px]",
@@ -45071,7 +45087,7 @@ n.jsxs("div", {
                             children: n.jsx("div", {
                                 className: "w-12 h-12 rounded-full flex items-center justify-center",
                                 style: {
-                                    background: "#FE2C55"
+                                    background: "#FF5000"
                                 },
                                 children: n.jsx("svg", {
                                     className: "w-7 h-7 text-white",
@@ -45131,7 +45147,7 @@ n.jsxs("div", {
                                     className: "w-3.5 h-3.5",
                                     fill: "none",
                                     viewBox: "0 0 24 24",
-                                    stroke: "#FE2C55",
+                                    stroke: "#FF5000",
                                     strokeWidth: 3,
                                     children: n.jsx("path", {
                                         strokeLinecap: "round",
@@ -45228,7 +45244,7 @@ n.jsxs("div", {
                                         className: "w-4 h-4",
                                         fill: "none",
                                         viewBox: "0 0 24 24",
-                                        stroke: "#FE2C55",
+                                        stroke: "#FF5000",
                                         strokeWidth: 3,
                                         children: n.jsx("path", {
                                             strokeLinecap: "round",
@@ -45295,7 +45311,7 @@ n.jsxs("div", {
                         onClick: () => r(!1),
                         className: "w-full py-3.5 rounded-xl text-white font-bold text-sm tracking-wide active:scale-[0.97] transition-transform",
                         style: {
-                            background: "linear-gradient(90deg, #FE2C55, #FF6B8A)"
+                            background: "linear-gradient(90deg, #FF5000, #FF6B8A)"
                         },
                         children: "Continuar"
                     })]
@@ -45428,14 +45444,14 @@ n.jsxs("div", {
                     className: "grid grid-cols-4 gap-2.5",
                     children: o.map(l => n.jsx("button", {
                         onClick: () => r(l.value),
-                        className: `rounded-xl py-5 text-center font-bold border-2 transition-all ${t === l.value ? "border-[#FE2C55] bg-[#FFF0F3] text-[#FE2C55]" : "border-gray-200 bg-white text-gray-700"} ${l.value === "2200" ? "text-base" : "text-sm"}`,
+                        className: `rounded-xl py-5 text-center font-bold border-2 transition-all ${t === l.value ? "border-[#FF5000] bg-[#FFF0F3] text-[#FF5000]" : "border-gray-200 bg-white text-gray-700"} ${l.value === "2200" ? "text-base" : "text-sm"}`,
                         children: l.label
                     }, l.value))
                 }), n.jsx("button", {
                     onClick: () => a(!0),
                     className: "w-full py-4 rounded-xl text-white font-bold text-base tracking-wide active:scale-[0.97] transition-transform",
                     style: {
-                        background: "linear-gradient(90deg, #FE2C55, #FF4D6D)"
+                        background: "linear-gradient(90deg, #FF5000, #FF4D6D)"
                     },
                     children: "Resgatar saldo"
                 }), n.jsx("p", {
@@ -45663,7 +45679,7 @@ n.jsxs("div", {
                 }), n.jsxs("span", {
                     className: "font-bold text-lg",
                     style: {
-                        color: "#FE2C55"
+                        color: "#FF5000"
                     },
                     children: [w, ":", b]
                 })]
@@ -45722,7 +45738,7 @@ n.jsxs("div", {
                         onClick: () => d(!0),
                         className: "text-sm font-medium",
                         style: {
-                            color: "#FE2C55"
+                            color: "#FF5000"
                         },
                         children: "Alterar"
                     })]
@@ -45735,7 +45751,7 @@ n.jsxs("div", {
                         value: u,
                         onChange: _ => h(_.target.value),
                         placeholder: "Nome completo",
-                        className: "w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#FE2C55]",
+                        className: "w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#FF5000]",
                         style: {
                             fontSize: "16px"
                         }
@@ -45765,7 +45781,7 @@ n.jsxs("div", {
                         value: f,
                         onChange: _ => m(_.target.value.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 25)),
                         placeholder: "PT50 0000 0000 0000 0000 0000 0",
-                        className: "w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#FE2C55]",
+                        className: "w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#FF5000]",
                         style: {
                             fontSize: "16px"
                         }
@@ -45776,7 +45792,7 @@ n.jsxs("div", {
                 disabled: !u.trim() || !f.trim(),
                 className: "w-full py-4 rounded-2xl text-white font-bold text-base tracking-wide active:scale-[0.97] transition-transform flex items-center justify-center gap-2 disabled:opacity-50",
                 style: {
-                    background: "linear-gradient(90deg, #FE2C55, #FF4D6D)"
+                    background: "linear-gradient(90deg, #FF5000, #FF4D6D)"
                 },
                 children: [n.jsx("span", {
                     children: "🔒"
@@ -45801,7 +45817,7 @@ n.jsxs("div", {
                         children: [n.jsx("div", {
                             className: "w-9 h-9 rounded-full flex items-center justify-center text-white font-bold text-sm",
                             style: {
-                                background: "#FE2C55"
+                                background: "#FF5000"
                             },
                             children: "1"
                         }), n.jsx("p", {
@@ -45945,7 +45961,7 @@ n.jsxs("div", {
                 }), n.jsx("button", {
                     className: "text-sm font-medium",
                     style: {
-                        color: "#FE2C55"
+                        color: "#FF5000"
                     },
                     children: "Precisa de ajuda?"
                 })]
@@ -46085,7 +46101,7 @@ n.jsxs("div", {
                 }), n.jsxs("span", {
                     className: "font-bold text-lg",
                     style: {
-                        color: "#FE2C55"
+                        color: "#FF5000"
                     },
                     children: [h, ":", f]
                 })]
@@ -46133,7 +46149,7 @@ n.jsxs("div", {
                     children: [n.jsxs("p", {
                         className: "text-[32px] font-black",
                         style: {
-                            color: "#FE2C55"
+                            color: "#FF5000"
                         },
                         children: ["€ ", c]
                     }), n.jsx("span", {
@@ -46180,7 +46196,7 @@ n.jsxs("div", {
                         }), n.jsxs("span", {
                             className: "text-sm font-bold",
                             style: {
-                                color: "#FE2C55"
+                                color: "#FF5000"
                             },
                             children: ["€ ", c]
                         })]
@@ -46190,7 +46206,7 @@ n.jsxs("div", {
                 onClick: m,
                 className: "w-full py-4 rounded-2xl text-white font-bold text-base tracking-wide active:scale-[0.97] transition-transform flex items-center justify-center gap-2",
                 style: {
-                    background: "linear-gradient(90deg, #FE2C55, #FF4D6D)"
+                    background: "linear-gradient(90deg, #FF5000, #FF4D6D)"
                 },
                 children: [n.jsx("span", {
                     children: "🔒"
