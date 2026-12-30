@@ -31896,26 +31896,12 @@ const Tu = {
     label: "Frete Grátis",
     description: "3 a 5 dias úteis",
     price: 0
-}, {
-    id: "full",
-    label: "Envio Full ⚡",
-    description: "Chega amanhã · Rastreio prioritário + Embalagem reforçada",
-    price: 9.87,
-    badge: "Mais escolhido 🔥",
-    highlight: !0
 }]
   , gE = [{
     id: "free",
     label: "Frete Grátis",
     description: "Entrega em 4 a 6 dias úteis",
     price: 0
-}, {
-    id: "full",
-    label: "Envio Full",
-    description: "Chega amanhã · Rastreio prioritário + Embalagem reforçada",
-    price: 9.78,
-    badge: "Mais escolhido ⚡",
-    highlight: !0
 }]
   , Ru = ["Felipe", "Ana", "Carlos", "Mariana", "João", "Bruna", "Rafael", "Camila", "Fernanda", "Lucas"]
   , Ou = ["Porto Alegre/RS", "São Paulo/SP", "Rio de Janeiro/RJ", "Belo Horizonte/MG", "Curitiba/PR", "Salvador/BA", "Brasília/DF"]
