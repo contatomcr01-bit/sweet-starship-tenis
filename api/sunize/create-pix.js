@@ -29,28 +29,49 @@ export default async function handler(req, res) {
 
   try {
     const body = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
-    const amountCents = Number.isInteger(body.amount)
-      ? body.amount
-      : Math.round(Number(body.amount || 0) * 100);
+    const rawAmount = Number(body.amount || 0);
+    const amount = Math.round(rawAmount * 100) / 100;
+
+    const rawPhone = String((body.customer && body.customer.phone) || '').replace(/\D/g, '');
+    const phone = rawPhone
+      ? (rawPhone.startsWith('55') ? `+${rawPhone}` : `+55${rawPhone}`)
+      : '+5511999999999';
+
+    const docDigits = String((body.customer && (body.customer.document || body.customer.cpf)) || '').replace(/\D/g, '');
+    const documentType = docDigits.length === 14 ? 'CNPJ' : 'CPF';
+
+    const forwardedFor = req.headers['x-forwarded-for'];
+    const clientIp = (Array.isArray(forwardedFor) ? forwardedFor[0] : String(forwardedFor || '')).split(',')[0].trim() || '127.0.0.1';
+
+    const rawItems = Array.isArray(body.items) && body.items.length > 0
+      ? body.items
+      : [{ id: 'tenis-1', title: 'Tênis Olympikus', price: amount, quantity: 1 }];
+
+    const items = rawItems.map((item, idx) => {
+      const itemPrice = Math.round(Number(item.price || amount) * 100) / 100;
+      return {
+        id: String(item.id || `item-${idx + 1}`),
+        title: String(item.title || item.name || 'Tênis Olympikus'),
+        description: String(item.description || item.title || item.name || 'Tênis Olympikus'),
+        price: itemPrice,
+        quantity: Math.max(1, Number(item.quantity || 1)),
+        is_physical: true,
+      };
+    });
 
     const payload = {
+      external_id: `pedido-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+      amount,
       payment_method: 'PIX',
-      amount: amountCents,
+      ip: clientIp,
+      items,
       customer: {
-        name: (body.customer && body.customer.name) || 'Cliente',
-        email: (body.customer && body.customer.email) || '',
-        phone: (body.customer && body.customer.phone) || '',
-        tax_id: (body.customer && body.customer.document) || '',
+        name: String((body.customer && body.customer.name) || 'Cliente').trim() || 'Cliente',
+        email: String((body.customer && body.customer.email) || 'cliente@email.com').trim() || 'cliente@email.com',
+        phone,
+        document_type: documentType,
+        document: docDigits,
       },
-      items: (body.items || []).map((item) => ({
-        title: item.title || item.name || 'Produto',
-        unit_price: Number.isInteger(item.price)
-          ? item.price
-          : Math.round(Number(item.price || 0) * 100),
-        quantity: Number(item.quantity || 1),
-      })),
-      metadata: body.metadata || {},
-      tracking: body.tracking || {},
     };
 
     const resp = await fetch(`${apiBase}/transactions`, {
