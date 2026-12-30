@@ -28332,7 +28332,20 @@ const D9 = "https://kmiuoymtitkxbqhdzybj.supabase.co"
                         address
                     },
                     items: Array.isArray(body.items) ? body.items : [{ title: offer, price: body.amount, quantity: 1 }],
-                    tracking: V9(),
+                    tracking: (() => {
+                        const out = {};
+                        try {
+                            const qs = new URLSearchParams(window.location.search);
+                            const ls = JSON.parse(localStorage.getItem("_utms") || "{}");
+                            const ss = JSON.parse(sessionStorage.getItem("_utms") || "{}");
+                            const f = V9() || {};
+                            ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "src", "sck", "ttclid"].forEach(k => {
+                                const v = qs.get(k) || ls[k] || ss[k] || f[k] || localStorage.getItem(k) || sessionStorage.getItem(k) || "";
+                                if (v) out[k] = v;
+                            });
+                        } catch {}
+                        return out;
+                    })(),
                     metadata: {
                         gateway: "sunize",
                         funnel: body.funnel || "tenis",

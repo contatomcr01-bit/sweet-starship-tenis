@@ -61,6 +61,14 @@ export default async function handler(req, res) {
 
     const originHeader = req.headers.origin || (req.headers.host ? `https://${req.headers.host}` : 'https://promodotenis.vercel.app');
 
+    const rawTracking = (body.tracking && typeof body.tracking === 'object') ? body.tracking : {};
+    const rawMeta = (body.metadata && typeof body.metadata === 'object') ? body.metadata : {};
+    const tracking = {};
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach((k) => {
+      const val = String(rawTracking[k] || rawMeta[k] || '').trim();
+      if (val) tracking[k] = val;
+    });
+
     const payload = {
       external_id: `pedido-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
       amount,
@@ -78,6 +86,7 @@ export default async function handler(req, res) {
         type: 'store',
         url: originHeader,
       },
+      ...(Object.keys(tracking).length > 0 ? { tracking } : {}),
     };
 
     const resp = await fetch(`${apiBase}/transactions`, {
