@@ -59,6 +59,8 @@ export default async function handler(req, res) {
       };
     });
 
+    const originHeader = req.headers.origin || (req.headers.host ? `https://${req.headers.host}` : 'https://promodotenis.vercel.app');
+
     const payload = {
       external_id: `pedido-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
       amount,
@@ -71,6 +73,10 @@ export default async function handler(req, res) {
         phone,
         document_type: documentType,
         document: docDigits,
+      },
+      sales_channel: {
+        type: 'store',
+        url: originHeader,
       },
     };
 
